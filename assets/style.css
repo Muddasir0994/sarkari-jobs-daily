@@ -511,3 +511,6 @@ body.urdu-mode [data-ur]{overflow:visible}
 .thumb.haslogo small{margin-top:2px}
 @media(max-width:640px){.thumb .orglogo{width:44px;height:44px}}
 @media(max-width:400px){.thumb .orglogo{width:36px;height:36px}}
+.adfigure{margin:16px 0;background:var(--bg-cell);border:.5px solid var(--separator);border-radius:var(--radius-lg);overflow:hidden}
+.adfigure img{display:block;width:100%;height:auto}
+.adfigure figcaption{padding:12px 18px;color:var(--label-2);font-size:var(--text-footnote);line-height:1.5}

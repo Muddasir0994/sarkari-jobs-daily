@@ -16,7 +16,9 @@
   "eduLevel": "Master",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.ppsc.gop.pk",
+  "adType": "page"
  },
  {
   "slug": "ppsc-probation-officer",
@@ -35,7 +37,9 @@
   "eduLevel": "Master",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.ppsc.gop.pk",
+  "adType": "page"
  },
  {
   "slug": "ppsc-junior-clerk",
@@ -54,7 +58,9 @@
   "eduLevel": "Inter",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.ppsc.gop.pk",
+  "adType": "page"
  },
  {
   "slug": "ppsc-ad-accounts",
@@ -73,7 +79,9 @@
   "eduLevel": "Master",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.ppsc.gop.pk",
+  "adType": "page"
  },
  {
   "slug": "rescue-1122-security",
@@ -92,7 +100,9 @@
   "eduLevel": "Inter",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.rescue.gov.pk/jobs/howtoapply.aspx",
+  "adType": "page"
  },
  {
   "slug": "navy-sailor-a2026",
@@ -111,7 +121,9 @@
   "eduLevel": "Matric",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.joinpaknavy.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "ajk-junior-clerk",
@@ -130,7 +142,9 @@
   "eduLevel": "Inter",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://nts.org.pk/Test&Products/Announced/12_26/AJK_ESED_Dec2026/AJK_ESED_Ad.pdf",
+  "adType": "pdf"
  },
  {
   "slug": "spsc-ad-09-2026",
@@ -149,7 +163,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.spsc.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "spsc-ad-10-2026",
@@ -168,7 +184,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.spsc.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "kp-police-constable",
@@ -187,7 +205,9 @@
   "eduLevel": "Matric",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://etea.edu.pk",
+  "adType": "page"
  },
  {
   "slug": "army-39-tcc",
@@ -206,7 +226,9 @@
   "eduLevel": "Inter",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.joinpakarmy.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "pmdfc-31-posts",
@@ -225,7 +247,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "epccd-green-credit",
@@ -244,7 +268,9 @@
   "eduLevel": "Master",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "national-job-portal",
@@ -263,7 +289,9 @@
   "eduLevel": "Matric",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://njp.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "fpsc-latest",
@@ -282,7 +310,9 @@
   "eduLevel": "Master",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.fpsc.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "punjab-police-jobs",
@@ -301,7 +331,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://punjabpolice.gov.pk/police-jobs-archive",
+  "adType": "page"
  },
  {
   "slug": "wapda-jobs",
@@ -320,7 +352,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.wapda.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "bank-jobs-pakistan",
@@ -339,7 +373,9 @@
   "eduLevel": "Bachelor",
   "source": "Official Portal",
   "posted": "2026-12-19",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.sbp.org.pk/careers/status.asp",
+  "adType": "page"
  },
  {
   "slug": "p4a-jobs-2026",
@@ -358,7 +394,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "pkli-nursing-14",
@@ -377,7 +415,9 @@
   "province": "Punjab",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.pkli.org.pk:440/",
+  "adType": "page"
  },
  {
   "slug": "cdc-punjab-directors",
@@ -396,7 +436,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://pshealthpunjab.gov.pk/home/jobs",
+  "adType": "page"
  },
  {
   "slug": "pesco-managers",
@@ -415,7 +457,9 @@
   "province": "KPK",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.pesco.com.pk",
+  "adType": "page"
  },
  {
   "slug": "pakistan-railways-senior-manager",
@@ -434,7 +478,9 @@
   "province": "Federal",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://njp.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "numl-lahore-admin",
@@ -453,7 +499,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://numl.edu.pk/jobs/all",
+  "adType": "page"
  },
  {
   "slug": "punjab-health-audit-8",
@@ -472,7 +520,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.pshealthpunjab.gov.pk/",
+  "adType": "page"
  },
  {
   "slug": "punjab-pd-board-4",
@@ -491,7 +541,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "bise-lahore-secretary",
@@ -510,7 +562,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://hed.punjab.gov.pk/node/1910",
+  "adType": "page"
  },
  {
   "slug": "opf-girls-college-15",
@@ -529,7 +583,9 @@
   "province": "Federal",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://opf.org.pk/jobs/requirement-of-teaching-and-non-teaching-staff-at-opf-girls-college-f-8-2-islamabad/",
+  "adType": "page"
  },
  {
   "slug": "pcb-assistant-coach",
@@ -567,7 +623,9 @@
   "province": "Punjab",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://nsic.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "wasa-lahore-12",
@@ -586,7 +644,9 @@
   "province": "Punjab",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jobs.punjab.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "federal-education-4",
@@ -605,7 +665,9 @@
   "province": "Federal",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://njp.gov.pk",
+  "adType": "page"
  },
  {
   "slug": "pakistan-digital-authority",
@@ -624,7 +686,9 @@
   "province": "Federal",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.njp.gov.pk/jobs/10809",
+  "adType": "page"
  },
  {
   "slug": "uet-lahore-22",
@@ -643,7 +707,9 @@
   "province": "Punjab",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://www.uet.edu.pk",
+  "adType": "page"
  },
  {
   "slug": "jinnah-cardiology-114",
@@ -662,7 +728,9 @@
   "province": "Punjab",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://jic.punjab.gov.pk/pdf/Recruitment_Advertisement.pdf",
+  "adType": "pdf"
  },
  {
   "slug": "army-603-workshop-19",
@@ -719,7 +787,9 @@
   "province": "Balochistan",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://bpsc.gob.pk/uploads/Jobs/1796814893.pdf",
+  "adType": "pdf"
  },
  {
   "slug": "basip-34-posts",
@@ -738,7 +808,9 @@
   "province": "Federal",
   "eduLevel": "Bachelor",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://ntas.org.pk/",
+  "adType": "page"
  },
  {
   "slug": "nts-own-hiring-5",
@@ -757,7 +829,9 @@
   "province": "Federal",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://nts.org.pk/Test&Products/Announced/12_26/NTS_Dec_2026/NTS.php",
+  "adType": "page"
  },
  {
   "slug": "etea-levies-torghar",
@@ -852,7 +926,9 @@
   "province": "Federal",
   "eduLevel": "Master",
   "source": "Official Portal",
-  "type": "Govt"
+  "type": "Govt",
+  "adUrl": "https://njp.gov.pk/jobs/10821",
+  "adType": "page"
  },
  {
   "slug": "qims-quetta-11",
@@ -978,7 +1054,9 @@
   "desc": "Teaching staff posts at University of Sargodha.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.su.edu.pk/downloads?tag_id=48",
+  "adType": "page"
  },
  {
   "slug": "frpmc-karachi-professor",
@@ -1251,7 +1329,9 @@
   "desc": "Specialist Procurement and Management Associate Social Media posts in Lahore.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://psdf.org.pk/career/specialist-procurement-2/",
+  "adType": "page"
  },
  {
   "slug": "piedmc-revenue-officer",
@@ -1293,7 +1373,9 @@
   "desc": "48 posts including branch managers, CISO and SME heads, email CV as per advertisement.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": true
+  "featured": true,
+  "adUrl": "https://www.bankajk.com/careers.php",
+  "adType": "page"
  },
  {
   "slug": "meezan-manager-complaints",
@@ -1314,7 +1396,9 @@
   "desc": "Manager Complaints post at Meezan Bank Head Office Karachi, job 11319.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/jobs/preview/11319/",
+  "adType": "page"
  },
  {
   "slug": "meezan-bso-batch22",
@@ -1335,7 +1419,9 @@
   "desc": "Fresh graduates batch, age 28 or less on 31 Dec 2026, 1200 plus branches.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11672/apply/section/2",
+  "adType": "page"
  },
  {
   "slug": "meezan-assistant-transaction-manager",
@@ -1356,7 +1442,9 @@
   "desc": "Transaction Solutions Department, minimum 2 years relevant experience.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/11660",
+  "adType": "page"
  },
  {
   "slug": "meezan-regional-transaction-manager-multan",
@@ -1377,7 +1465,9 @@
   "desc": "Regional Transaction Solutions team lead, Multan.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://fa-ewvh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/jobs",
+  "adType": "page"
  },
  {
   "slug": "nbp-branch-manager-ogi",
@@ -1398,7 +1488,9 @@
   "desc": "Branch Manager posts, apply online through official recruitment portal.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.sidathyder.com.pk/careers",
+  "adType": "page"
  },
  {
   "slug": "nbp-divisional-head-evp",
@@ -1406,7 +1498,7 @@
   "org": "National Bank of Pakistan",
   "category": "Bank Jobs",
   "posts": 1,
-  "lastDate": "2026-12-22",
+  "lastDate": "2026-12-18",
   "apply": "https://jobs.nbp.com.pk",
   "scale": "EVP",
   "location": "Karachi",
@@ -1419,7 +1511,9 @@
   "desc": "Divisional Head Service Quality Division, 15 years banking experience.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.sidathyder.com.pk/careers",
+  "adType": "page"
  },
  {
   "slug": "faysal-relationship-officer",
@@ -1440,7 +1534,9 @@
   "desc": "Relationship Officer permanent posts, no closing date printed, apply early.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.faysalbank.com/jobs/detail/jid/2011618",
+  "adType": "page"
  },
  {
   "slug": "faysal-manager-transaction-monitoring",
@@ -1461,7 +1557,9 @@
   "desc": "Manager Transaction Monitoring Unit, Karachi.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.faysalbank.com/jobs/detail/jid/2008702",
+  "adType": "page"
  },
  {
   "slug": "faysal-assistant-manager-collection",
@@ -1482,7 +1580,9 @@
   "desc": "Assistant Manager Collection and Recovery Analytics, 1 post.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.faysalbank.com/jobs/detail/jid/2012916",
+  "adType": "page"
  },
  {
   "slug": "ubl-branch-manager",
@@ -1503,7 +1603,9 @@
   "desc": "Branch Manager posts in UBL Branch Banking.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://ublcloud-iaanbv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UBL-Careers",
+  "adType": "page"
  },
  {
   "slug": "ubl-senior-relationship-manager",
@@ -1524,7 +1626,9 @@
   "desc": "Senior Relationship Manager posts, branch banking sales.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://ublcloud-iaanbv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UBL-Careers",
+  "adType": "page"
  },
  {
   "slug": "ubl-it-data-roles",
@@ -1532,7 +1636,7 @@
   "org": "United Bank Limited",
   "category": "IT/Software",
   "posts": 0,
-  "lastDate": "2027-01-31",
+  "lastDate": "2026-12-24",
   "apply": "https://www.ubldigital.com/careers",
   "scale": "Per post",
   "location": "Pakistan",
@@ -1545,7 +1649,9 @@
   "desc": "Multiple IT Group BI and Data roles, apply on UBL portal.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://ublcloud-iaanbv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UBL-Careers",
+  "adType": "page"
  },
  {
   "slug": "alfalah-branch-manager",
@@ -1566,7 +1672,9 @@
   "desc": "Branch Manager posts at Bank Alfalah.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.bankalfalah.com/careers/",
+  "adType": "page"
  },
  {
   "slug": "alfalah-rm-sales-cards",
@@ -1587,7 +1695,9 @@
   "desc": "Relationship Manager Sales for Cards division.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.bankalfalah.com/careers/",
+  "adType": "page"
  },
  {
   "slug": "alfalah-relationship-executive",
@@ -1608,7 +1718,9 @@
   "desc": "Relationship Executive posts, retail banking sales.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.bankalfalah.com/careers/",
+  "adType": "page"
  },
  {
   "slug": "alfalah-internship-pwd",
@@ -1629,7 +1741,9 @@
   "desc": "Internship opportunity for persons with disabilities.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.bankalfalah.com/careers/",
+  "adType": "page"
  },
  {
   "slug": "hbl-regional-manager-employee-banking",
@@ -1650,7 +1764,9 @@
   "desc": "Regional Manager Employee Banking posts, South and North regions.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.hblpeople.com",
+  "adType": "page"
  },
  {
   "slug": "district-courts-benazirabad-37",
@@ -1671,7 +1787,9 @@
   "desc": "Stenographer, Junior Clerk, Computer Operator, Driver, Chowkidar and more. Closing today.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://apply.sts.net.pk",
+  "adType": "page"
  },
  {
   "slug": "nfa-forensic-analyst",
@@ -1692,7 +1810,9 @@
   "desc": "Forensic Analyst Explosive, 5 plus years experience, age limit 35.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://njp.gov.pk/jobs/10789",
+  "adType": "page"
  },
  {
   "slug": "nfa-technical-office-assistant",
@@ -1713,7 +1833,9 @@
   "desc": "Technical Office Assistant, 2 plus years experience, age limit 30.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.njp.gov.pk/jobs/10785",
+  "adType": "page"
  },
  {
   "slug": "planning-office-boy-4",
@@ -1734,7 +1856,9 @@
   "desc": "Office Boy contract posts PPS-1, Islamabad.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.njp.gov.pk/jobs/10837",
+  "adType": "page"
  },
  {
   "slug": "planning-office-assistant-4",
@@ -1755,7 +1879,9 @@
   "desc": "Office Assistant contract posts, Islamabad.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://njp.gov.pk/jobs/10835",
+  "adType": "page"
  },
  {
   "slug": "planning-driver-dispatch",
@@ -1776,7 +1902,9 @@
   "desc": "Driver Dispatch Rider contract post PPS-2.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://njp.gov.pk/jobs/10836",
+  "adType": "page"
  },
  {
   "slug": "railways-revenue-assistant-8",
@@ -1797,7 +1925,9 @@
   "desc": "Revenue Assistant contract posts, Matric with 3 years Patwar Course, age 18-25 plus relaxation.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.njp.gov.pk/jobs/8479",
+  "adType": "page"
  },
  {
   "slug": "iom-community-mobilization-consultant",
@@ -1818,7 +1948,9 @@
   "desc": "International Consultant for Community Mobilization Toolkit development.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://pakistan.iom.int/careers",
+  "adType": "page"
  },
  {
   "slug": "icmdp-project-officer",
@@ -1839,7 +1971,9 @@
   "desc": "Project Officer Local Professional 2, Islamabad.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.icmpd.org/Home/JobOpeningDetails?jobOpeningId=1265",
+  "adType": "page"
  },
  {
   "slug": "unops-driver-islamabad",
@@ -1860,7 +1994,9 @@
   "desc": "Driver post in Islamabad, UNOPS.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.unops.org/careersmarketplace/JobDetail/Driver/5308",
+  "adType": "page"
  },
  {
   "slug": "fao-water-management-multan",
@@ -1881,7 +2017,9 @@
   "desc": "Water Management Specialist consultant, Multan.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602509",
+  "adType": "page"
  },
  {
   "slug": "unicef-senior-consultant-youth-policy",
@@ -1889,7 +2027,7 @@
   "org": "UNICEF Pakistan",
   "category": "Remote Jobs",
   "posts": 1,
-  "lastDate": "2027-01-15",
+  "lastDate": "2026-12-13",
   "apply": "https://jobs.unicef.org",
   "scale": "Consultant",
   "location": "Remote",
@@ -1902,7 +2040,9 @@
   "desc": "Senior Consultant National, Adolescent and Youth Policy, 5.5 months remote.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://jobs.unicef.org",
+  "adType": "page"
  },
  {
   "slug": "ilo-finance-admin-lahore",
@@ -1913,8 +2053,8 @@
   "lastDate": "2026-12-20",
   "apply": "https://jobs.ilo.org",
   "scale": "GS-6",
-  "location": "Lahore",
-  "city": "Lahore",
+  "location": "Karachi (project Islamabad/Lahore/Karachi)",
+  "city": "Karachi",
   "province": "Punjab",
   "education": "Bachelor Finance",
   "eduLevel": "Bachelor",
@@ -1923,7 +2063,9 @@
   "desc": "Finance and Administrative Assistant, Lahore office.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://jobs.ilo.org/job/Finance-and-Administrative-Assistant/13967-en_GB",
+  "adType": "page"
  },
  {
   "slug": "unodc-visibility-consultant",
@@ -1944,7 +2086,9 @@
   "desc": "National Consultant Programme Visibility and Outreach.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://careers.un.org/jobSearchDescription/288742?language=en",
+  "adType": "page"
  },
  {
   "slug": "rapiox-remote-qa-intern",
@@ -1965,7 +2109,9 @@
   "desc": "Fully remote internship for Pakistan applicants, real SaaS exposure, certificate.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.mustakbil.com/jobs/job/1439435",
+  "adType": "page"
  },
  {
   "slug": "najoomi-remote-developer-intern",
@@ -2007,7 +2153,9 @@
   "desc": "Private teaching jobs portal, subject teacher, lecturer aur school staff listings rozana check karein.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.rozee.pk/search/teaching-jobs-in-pakistan/?fpn=20",
+  "adType": "page"
  },
  {
   "slug": "private-hospital-portal",
@@ -2028,7 +2176,9 @@
   "desc": "Private hospital jobs portal, doctors, nurses, pharmacists aur technicians.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.rozee.pk",
+  "adType": "page"
  },
  {
   "slug": "private-jobs-portal",
@@ -2049,7 +2199,9 @@
   "desc": "Private sector jobs portal, sales, admin, accounts, IT aur customer support.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.rozee.pk",
+  "adType": "page"
  },
  {
   "slug": "mustakbil-private-jobs",
@@ -2070,7 +2222,9 @@
   "desc": "Private jobs, internships aur remote jobs listings Pakistan.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://www.mustakbil.com/jobs/pakistan",
+  "adType": "page"
  },
  {
   "slug": "oec-gulf-jobs",
@@ -2091,7 +2245,9 @@
   "desc": "Government overseas employment portal, Gulf aur doosray mumalik ki verified jobs yahan check karein. Agent ko paisay na dein.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://jobs.oec.gov.pk/",
+  "adType": "page"
  },
  {
   "slug": "beoe-overseas-jobs",
@@ -2112,6 +2268,8 @@
   "desc": "Overseas jobs aur promoter licence verification official portal.",
   "posted": "2026-12-19",
   "salary": "As per scale / company",
-  "featured": false
+  "featured": false,
+  "adUrl": "https://beoe.gov.pk/foreign-jobs",
+  "adType": "page"
  }
 ]

@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 105 active listings, 2023+ posts, 22 categories, updated 19 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 103 active listings, 2021+ posts, 22 categories, updated 19 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -268,7 +268,7 @@
 - Category: NGO
 - Vacancies: 1
 - Qualification: Bachelor Finance
-- Location: Lahore, Punjab
+- Location: Karachi (project Islamabad/Lahore/Karachi), Punjab
 - Scale: GS-6
 - Posted: 2026-12-19
 - Last date: 2026-12-20
@@ -332,20 +332,6 @@
 - Page: https://sarkarijobsdaily.live/job/basip-34-posts.html
 - Official apply: https://www.ntas.org.pk
 - Summary: 22 technical and 12 non-technical regular posts via NTAS.
-
-### National Bank Divisional Head Service Quality EVP Karachi
-- Organization: National Bank of Pakistan
-- Category: Bank Jobs
-- Vacancies: 1
-- Qualification: Graduation, Master preferred
-- Location: Karachi, Sindh
-- Scale: EVP
-- Posted: 2026-12-19
-- Last date: 2026-12-22
-- Source: NBP Advertisement
-- Page: https://sarkarijobsdaily.live/job/nbp-divisional-head-evp.html
-- Official apply: https://jobs.nbp.com.pk
-- Summary: Divisional Head Service Quality Division, 15 years banking experience.
 
 ### NTS Own Hiring - 5 Posts
 - Organization: National Testing Service
@@ -430,6 +416,20 @@
 - Page: https://sarkarijobsdaily.live/job/ubl-senior-relationship-manager.html
 - Official apply: https://www.ubldigital.com/careers
 - Summary: Senior Relationship Manager posts, branch banking sales.
+
+### UBL ITG Data Analysts, Data Engineers and Data Scientists
+- Organization: United Bank Limited
+- Category: IT/Software
+- Vacancies: Multiple
+- Qualification: Bachelor IT
+- Location: Pakistan, Sindh
+- Scale: Per post
+- Posted: 2026-12-19
+- Last date: 2026-12-24
+- Source: UBL Careers Portal
+- Page: https://sarkarijobsdaily.live/job/ubl-it-data-roles.html
+- Official apply: https://www.ubldigital.com/careers
+- Summary: Multiple IT Group BI and Data roles, apply on UBL portal.
 
 ### Bank Alfalah Branch Manager
 - Organization: Bank Alfalah
@@ -1341,20 +1341,6 @@
 - Official apply: https://www.joinpakarmy.gov.pk
 - Summary: Female Doctors through Short Service Regular Commission May 2027 entry.
 
-### UNICEF Senior Consultant Youth Policy Remote Pakistan
-- Organization: UNICEF Pakistan
-- Category: Remote Jobs
-- Vacancies: 1
-- Qualification: Master
-- Location: Remote, Federal
-- Scale: Consultant
-- Posted: 2026-12-19
-- Last date: 2027-01-15
-- Source: UNICEF Careers
-- Page: https://sarkarijobsdaily.live/job/unicef-senior-consultant-youth-policy.html
-- Official apply: https://jobs.unicef.org
-- Summary: Senior Consultant National, Adolescent and Youth Policy, 5.5 months remote.
-
 ### Najoomi Paid Software Developer Intern Remote Pakistan
 - Organization: Najoomi
 - Category: Remote Jobs
@@ -1438,20 +1424,6 @@
 - Page: https://sarkarijobsdaily.live/job/faysal-manager-transaction-monitoring.html
 - Official apply: https://www.faysalbank.com/careers
 - Summary: Manager Transaction Monitoring Unit, Karachi.
-
-### UBL ITG Data Analysts, Data Engineers and Data Scientists
-- Organization: United Bank Limited
-- Category: IT/Software
-- Vacancies: Multiple
-- Qualification: Bachelor IT
-- Location: Pakistan, Sindh
-- Scale: Per post
-- Posted: 2026-12-19
-- Last date: 2027-01-31
-- Source: UBL Careers Portal
-- Page: https://sarkarijobsdaily.live/job/ubl-it-data-roles.html
-- Official apply: https://www.ubldigital.com/careers
-- Summary: Multiple IT Group BI and Data roles, apply on UBL portal.
 
 ### Bank Alfalah Relationship Manager Sales Cards
 - Organization: Bank Alfalah
