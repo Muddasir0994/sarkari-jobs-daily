@@ -1,2 +1,5 @@
 # Sarkari Jobs Daily
-Latest government jobs in Pakistan with last dates and official apply links. Categories: PPSC, FPSC, Punjab Police, Army, Bank, WAPDA, Rescue 1122, National Job Portal.
+> Latest government jobs in Pakistan with official apply links, last dates, results, roll number slips, date sheets, past papers and syllabus.
+- Home: https://sarkarijobsdaily.live/
+- Categories: https://sarkarijobsdaily.live/categories.html
+- Results: https://sarkarijobsdaily.live/results.html
