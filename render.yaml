@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sarkari-jobs-daily
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    domains:
+      - sarkarijobsdaily.live
+      - www.sarkarijobsdaily.live
