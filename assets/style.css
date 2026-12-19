@@ -25,7 +25,7 @@ input,select,textarea{font-family:inherit}
 .mast-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:16px;padding-bottom:16px}
 .brand{display:flex;align-items:center;gap:12px;color:#123d24;min-width:0}
 .brand:hover{text-decoration:none}
-.brand img{flex:0 0 auto}
+.brand img{flex:0 0 auto}.brandlogo{width:460px;max-width:100%;height:auto;display:block;background:#fff}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .brandtext{font-size:32px;font-weight:bold;letter-spacing:-.5px;line-height:1.1;white-space:nowrap}
 .brandtext b{color:#0b6b3a}
 .brandtext small{display:block;font-size:14px;font-weight:normal;color:#555;margin-top:4px;letter-spacing:0;white-space:normal}
@@ -212,7 +212,7 @@ h1{font-size:22px}
 h2,.sechead{font-size:18px}
 .brandtext{font-size:24px}
 .brandtext small{font-size:12.5px}
-.brand img{width:42px;height:42px}
+.brandlogo{width:100%;max-width:420px}
 .toplinks{display:none}
 .introbox{padding:14px}
 .search button{padding:0 18px}
