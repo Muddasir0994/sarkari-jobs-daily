@@ -504,3 +504,10 @@ body.urdu-mode [data-ur]{overflow:visible}
  .urdu-tagline{font-size:1.15rem;line-height:2.25}
  body.urdu-mode h1[data-ur]{line-height:2}
 }
+/* organization logos */
+.thumb.haslogo{background:#fff;padding:8px}
+.thumb .orglogo{width:52px;height:52px;object-fit:contain;display:block}
+.thumb.big .orglogo{width:64px;height:64px}
+.thumb.haslogo small{margin-top:2px}
+@media(max-width:640px){.thumb .orglogo{width:44px;height:44px}}
+@media(max-width:400px){.thumb .orglogo{width:36px;height:36px}}
