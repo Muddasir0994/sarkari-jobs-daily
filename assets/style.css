@@ -246,3 +246,14 @@ h2,.sechead{font-size:18px}
 .cv{padding:18px}
 }
 @media print{.topbar,.masthead,.navbar,footer,.floatwa,.cvform{display:none}main{border:0}}
+.badge.expired{color:#fff;background:#8a1f1f;padding:2px 8px;font-weight:bold}
+.expiredwarn{background:#fdecec;border:1px solid #d88;color:#7a1414;padding:12px 14px;margin:14px 0;font-size:15px}
+.is-expired{opacity:.75}
+.applyofficial{background:#0a7a42;font-size:17px}
+.applytop{margin:12px 0 4px}
+.expiredbtn{background:#8a1f1f;border-color:#6d1717;cursor:default}
+.eligbox{border:1px solid #bcd6c4;background:#f2f7f3;padding:6px 16px 12px;margin:16px 0}
+.deadline-strip{border-top:1px solid #d8dcd4;padding-top:8px;line-height:1.9}
+.alertpref{padding:0 12px 6px}
+.alertpref label{display:block;font-size:13px;font-weight:bold;margin:8px 0}
+.alertpref select{width:100%;padding:7px;margin-top:3px}
