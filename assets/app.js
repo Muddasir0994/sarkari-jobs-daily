@@ -8,7 +8,9 @@ function filter(){let grid=$('#jobGrid');if(!grid)return;let q=($('#q')?.value||
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
 // Urdu toggle
 const urduMap={};document.querySelectorAll('[data-ur]').forEach(e=>urduMap[e.textContent]=e.dataset.ur);
-document.getElementById('urduBtn')?.addEventListener('click',function(){let on=document.body.classList.toggle('urdu-mode');document.querySelectorAll('[data-ur]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.textContent;e.textContent=on?e.dataset.ur:e.dataset.en});this.textContent=on?'English':'اردو'});
+function setUrdu(on){document.body.classList.toggle('urdu-mode',on);document.querySelectorAll('[data-ur]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.textContent;e.textContent=on?e.dataset.ur:e.dataset.en;if(on){e.setAttribute('lang','ur');e.setAttribute('dir','rtl')}else{e.removeAttribute('lang');e.removeAttribute('dir')}});let b=document.getElementById('urduBtn');if(b){b.textContent=on?'English':'اردو';b.setAttribute('aria-pressed',on);if(on){b.removeAttribute('lang');b.removeAttribute('dir')}else{b.setAttribute('lang','ur');b.setAttribute('dir','rtl')}}try{localStorage.urduMode=on?'1':'0'}catch(e){}}
+document.getElementById('urduBtn')?.addEventListener('click',function(){setUrdu(!document.body.classList.contains('urdu-mode'))});
+try{if(localStorage.urduMode==='1')setUrdu(true)}catch(e){}
 // list view
 document.getElementById('viewBtn')?.addEventListener('click',function(){let g=document.getElementById('jobGrid');g.classList.toggle('compact');this.textContent=g.classList.contains('compact')?'Full View':'Compact View'});
 // city filter hook into existing filter via search override

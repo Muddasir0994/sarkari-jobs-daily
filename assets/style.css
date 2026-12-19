@@ -20,6 +20,7 @@
  --radius-sm:10px; --radius-md:14px; --radius-lg:22px; --radius-pill:999px;
  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px; --space-6:24px; --space-8:32px;
  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ --font-urdu:"Jameel Noori Nastaleeq","Noto Nastaliq Urdu","Noto Naskh Arabic",serif;
  --text-large-title:2.125rem; --text-title-1:1.75rem; --text-title-2:1.375rem; --text-title-3:1.25rem;
  --text-headline:1.0625rem; --text-body:1.0625rem; --text-callout:1rem; --text-subhead:.9375rem;
  --text-footnote:.8125rem; --text-caption-1:.75rem; --text-caption-2:.6875rem;
@@ -444,3 +445,23 @@ footer{background:var(--bg-2);border-top:.5px solid var(--separator);color:var(-
  .filters label{flex:1 1 100%}
 }
 @media print{.topbar,.masthead,.navbar,footer,.floatwa,.cvform{display:none}body{background:#fff;color:#000}main{padding:0}}
+
+
+/* Urdu Nastaleeq: Jameel Noori Nastaleeq when installed on device,
+   otherwise licence-safe Noto Nastaliq Urdu webfont (Google Fonts). */
+:lang(ur),[lang="ur"],.urdu,.urdu-tagline,#urduBtn,
+body.urdu-mode [data-ur]{
+ font-family:var(--font-urdu);
+ direction:rtl;unicode-bidi:isolate;
+ letter-spacing:0;text-transform:none;
+}
+.urdu-tagline{font-size:1.35rem;line-height:2.3;color:var(--accent-text);
+ font-weight:600;margin:2px auto 6px;text-align:center}
+#urduBtn{font-size:1.05rem;line-height:1.9;padding-top:2px;padding-bottom:2px}
+body.urdu-mode nav a[data-ur]{font-size:1.05rem;line-height:2.1;padding-top:4px;padding-bottom:4px}
+body.urdu-mode h1[data-ur]{line-height:1.95;padding:10px 0 14px;font-weight:700}
+body.urdu-mode [data-ur]{overflow:visible}
+@media(max-width:640px){
+ .urdu-tagline{font-size:1.15rem;line-height:2.25}
+ body.urdu-mode h1[data-ur]{line-height:2}
+}
