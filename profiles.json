@@ -1,0 +1,16 @@
+{
+  "_instructions": "Official Sarkari Jobs Daily profiles only. When a profile is live and verified, set its url, status to live, and verified to true, then run build.py and deploy.py. build.py adds only verified https URLs to Organization schema sameAs. Never add personal accounts, planned usernames, or another brand's channel.",
+  "profiles": {
+    "facebook": {"label": "Facebook Page", "url": "", "status": "pending", "verified": false},
+    "whatsappChannel": {"label": "WhatsApp Channel", "url": "", "status": "pending", "verified": false},
+    "pinterest": {"label": "Pinterest", "url": "", "status": "pending", "verified": false},
+    "linkedin": {"label": "LinkedIn Company Page", "url": "", "status": "pending", "verified": false},
+    "medium": {"label": "Medium", "url": "", "status": "pending", "verified": false},
+    "quora": {"label": "Quora", "url": "", "status": "pending", "verified": false},
+    "blogger": {"label": "Blogger", "url": "", "status": "pending", "verified": false},
+    "wordpress": {"label": "WordPress.com", "url": "", "status": "pending", "verified": false},
+    "x": {"label": "X", "url": "", "status": "pending", "verified": false},
+    "instagram": {"label": "Instagram", "url": "", "status": "pending", "verified": false},
+    "youtube": {"label": "YouTube", "url": "", "status": "pending", "verified": false}
+  }
+}
