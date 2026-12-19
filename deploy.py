@@ -27,5 +27,5 @@ for f in files:
 print("files",len(tree))
 s,nt=api("POST",f"/repos/{OWNER}/{REPO}/git/trees",{"base_tree":base,"tree":tree});print("tree",s,nt.get("sha","")[:8] if isinstance(nt,dict) else nt)
 if s not in (200,201):sys.exit(1)
-s,nc=api("POST",f"/repos/{OWNER}/{REPO}/git/commits",{"message":"Responsive fix all devices, plain newspaper portal design, remove AI look","tree":nt["sha"],"parents":[head]});print("commit",s,nc.get("sha","")[:8] if isinstance(nc,dict) else nc)
+s,nc=api("POST",f"/repos/{OWNER}/{REPO}/git/commits",{"message":"Apple-inspired clean design: frosted sticky nav, rounded cards, system font, responsive all devices","tree":nt["sha"],"parents":[head]});print("commit",s,nc.get("sha","")[:8] if isinstance(nc,dict) else nc)
 s,out=api("PATCH",f"/repos/{OWNER}/{REPO}/git/refs/heads/main",{"sha":nc["sha"]});print("update",s)
