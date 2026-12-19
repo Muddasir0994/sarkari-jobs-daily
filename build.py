@@ -147,7 +147,7 @@ for j in all_jobs:
  <p class="note">Note: Ye information hai, official advertisement lazmi parhein. Kisi ko job ke liye paisay na dein. Ghalti nazar aye to <a href="/report-incorrect-job.html">Report Incorrect Job</a> par batayein.</p>
  <h2>Related Jobs</h2>{grid(related)}{ad}</section><script>window.JOB={json.dumps({"title":j["title"],"org":j["org"],"last":j["lastDate"],"posts":j["posts"]})}</script>'''
 
- (ROOT/"job"/f"{j['slug']}.html").write_text(page((j["title"] if "2026" in j["title"] or "2027" in j["title"] else j["title"]+" 2026-2027")+f" - {j['posts'] or 'Multiple'} Posts, Apply Online",f"{j['title']} at {j['org']}, {j['location']}. {j['posts'] or 'Multiple'} vacancies, qualification {j['education']}, last date {j['lastDate']}. Official advertisement and apply link.",b,f"/job/{j['slug']}.html",jschema,f"/assets/og/{j['slug']}.png")); urls.append(f"/job/{j['slug']}.html")
+ (ROOT/"job"/f"{j['slug']}.html").write_text(page((j["title"] if "2026" in j["title"] or "2027" in j["title"] else j["title"]+" 2026-2027")+("" if "Posts" in j["title"] else f" - {j['posts'] or 'Multiple'} Posts")+", Apply Online",f"{j['title']} at {j['org']}, {j['location']}. {j['posts'] or 'Multiple'} vacancies, qualification {j['education']}, last date {j['lastDate']}. Official advertisement and apply link.",b,f"/job/{j['slug']}.html",jschema,f"/assets/og/{j['slug']}.png")); urls.append(f"/job/{j['slug']}.html")
 # listing helper
 def listing(fn,title,desc,lst,extra=""):
  cnt=f'<p><b>{len(lst)} listings</b> · Updated {VERIFIED}</p>' if lst is not None else ''
