@@ -29,7 +29,7 @@ def card(j):
 def grid(lst): return '<div class="joblist">'+''.join(card(j) for j in lst)+'</div>' if lst else '<p>Abhi is section mein koi job nahi, rozana check karein.</p>'
 total_posts=sum(j['posts'] for j in jobs); closing=[j for j in jobs if 0<=days(j)<=7]; featured=sorted([j for j in jobs if j.get('featured')],key=days)[:6]
 cat_icons={}
-cat_html="".join(f'<a class="catrow" href="/category/{slug(c)}.html">{esc(c)} Jobs <span>({sum(1 for j in jobs if j["category"]==c)})</span></a>' for c in cats)
+cat_html="".join(f'<a class="catrow" href="/category/{slug(c)}.html"><span class="catname">{esc(c if c.endswith("Jobs") else c+" Jobs")}</span><span>({sum(1 for j in jobs if j["category"]==c)})</span></a>' for c in cats)
 options=lambda vals: "".join(f'<option>{esc(v)}</option>' for v in sorted(set(vals)))
 cities=["Lahore","Karachi","Islamabad","Rawalpindi","Faisalabad","Multan","Peshawar","Quetta"]
 city_html="".join(f'<a href="/city/{slug(c)}.html">{c} <span>({sum(1 for j in jobs if j["city"]==c)})</span></a>' for c in cities)
@@ -67,10 +67,11 @@ for j in jobs:
  (ROOT/"job"/f"{j['slug']}.html").write_text(page(j["title"]+" Apply Online | Sarkari Jobs Daily",j["desc"]+" Last date "+j["lastDate"],b,f"/job/{j['slug']}.html",jschema)); urls.append(f"/job/{j['slug']}.html")
 # listing helper
 def listing(fn,title,desc,lst,extra=""):
- b=f'<section class="wrap"><p class="crumb"><a href="/">Home</a> &raquo; {esc(title)}</p><h1>{esc(title)}</h1><p>{esc(desc)}</p><p><b>{len(lst)} listings</b> · Updated 19 December 2026</p>{extra}{grid(sorted(lst,key=days))}</section>'
+ cnt=f'<p><b>{len(lst)} listings</b> · Updated 19 December 2026</p>' if lst is not None else ''
+ b=f'<section class="wrap"><p class="crumb"><a href="/">Home</a> &raquo; {esc(title)}</p><h1>{esc(title)}</h1><p>{esc(desc)}</p>{cnt}{extra}{grid(sorted(lst,key=days)) if lst is not None else ""}</section>'
  (ROOT/fn).parent.mkdir(parents=True,exist_ok=True); (ROOT/fn).write_text(page(title+" | Sarkari Jobs Daily",desc,b,"/"+fn)); urls.append("/"+fn)
 for c in cats: listing(f"category/{slug(c)}.html",f"{c} Jobs in Pakistan 2026-2027",f"Latest {c} jobs with last dates and official apply links.",[j for j in jobs if j["category"]==c])
-listing("categories.html","Job Categories","Browse jobs by category, city, province and education.",[],f'<div class="box"><div class="catlist">{cat_html}</div></div><h2>By City</h2><div class="linklist">{city_html}</div>')
+listing("categories.html","Job Categories","Browse jobs by category, city, province and education.",None,f'<div class="box"><div class="catlist">{cat_html}</div></div><h2>By City</h2><div class="linklist">{city_html}</div>')
 for c in cities: listing(f"city/{slug(c)}.html",f"Jobs in {c} 2026-2027",f"Latest sarkari, private and bank jobs in {c}.",[j for j in jobs if j["city"]==c])
 for p in ["Punjab","Sindh","KPK","Balochistan","Federal"]: listing(f"province/{slug(p)}.html",f"{p} Jobs 2026-2027",f"Latest jobs in {p} province.",[j for j in jobs if j["province"]==p])
 for e in ["Matric","Inter","Bachelor","Master"]: listing(f"education/{slug(e)}.html",f"{e} Base Jobs 2026-2027",f"Jobs for {e} education holders in Pakistan.",[j for j in jobs if j["eduLevel"]==e])
