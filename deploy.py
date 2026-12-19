@@ -18,9 +18,9 @@ files=[]
 for p in sorted(ROOT.rglob("*")):
  if p.is_file() and p.suffix in (".html",".css",".js",".json",".xml",".txt",".svg",".md",".py",".webmanifest",".yaml") and p.name not in ("build_new.py",):
   files.append(p.relative_to(ROOT).as_posix())
-tree=[{"path":f,"mode":"100644","type":"blob","content":(ROOT/f).read_text(errors="surrogateescape")} for f in files]
+tree=[{"path":"category/bank.html","mode":"100644","type":"blob","sha":None},{"path":"category/it.html","mode":"100644","type":"blob","sha":None}]+[{"path":f,"mode":"100644","type":"blob","content":(ROOT/f).read_text(errors="surrogateescape")} for f in files]
 print("files",len(tree))
 s,nt=api("POST",f"/repos/{OWNER}/{REPO}/git/trees",{"base_tree":base,"tree":tree});print("tree",s,nt.get("sha","")[:8] if isinstance(nt,dict) else nt)
 if s not in (200,201):sys.exit(1)
-s,nc=api("POST",f"/repos/{OWNER}/{REPO}/git/commits",{"message":"Sarkari Jobs Daily full advance: 105 jobs private bank NGO remote, tools, city pages, Urdu toggle, competitor patterns","tree":nt["sha"],"parents":[head]});print("commit",s,nc.get("sha","")[:8] if isinstance(nc,dict) else nc)
+s,nc=api("POST",f"/repos/{OWNER}/{REPO}/git/commits",{"message":"Redesign: classic newspaper portal style, no gradients or glass, list rows, masthead, sidebar","tree":nt["sha"],"parents":[head]});print("commit",s,nc.get("sha","")[:8] if isinstance(nc,dict) else nc)
 s,out=api("PATCH",f"/repos/{OWNER}/{REPO}/git/refs/heads/main",{"sha":nc["sha"]});print("update",s)
