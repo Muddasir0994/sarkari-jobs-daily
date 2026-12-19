@@ -514,3 +514,5 @@ body.urdu-mode [data-ur]{overflow:visible}
 .adfigure{margin:16px 0;background:var(--bg-cell);border:.5px solid var(--separator);border-radius:var(--radius-lg);overflow:hidden}
 .adfigure img{display:block;width:100%;height:auto}
 .adfigure figcaption{padding:12px 18px;color:var(--label-2);font-size:var(--text-footnote);line-height:1.5}
+
+.joblist article{content-visibility:auto;contain-intrinsic-size:auto 180px}img{max-width:100%}@media(max-width:640px){.joblist article{contain-intrinsic-size:auto 260px}}
