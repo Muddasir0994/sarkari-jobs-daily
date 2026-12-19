@@ -79,9 +79,9 @@ p,li,td,th{overflow-wrap:break-word}
 /* masthead: content layer, standard material, no glass */
 .masthead{background:var(--bg)}
 .mast-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:22px}
-.brand{display:flex;align-items:center;gap:14px;color:var(--label);min-width:0;min-height:44px}
+.brand{display:block;flex:0 1 auto;min-width:0;min-height:44px}
 .brand:hover{text-decoration:none}
-.brandlogo{width:60px;height:60px;flex:0 0 auto;border-radius:var(--radius-md);box-shadow:var(--shadow);background:#fff}
+.brandlogo{display:block;width:min(420px,100%);height:auto;background:#fff;border-radius:var(--radius-md);padding:6px 10px;box-sizing:border-box}
 .brandtext{font-size:1.875rem;font-weight:700;letter-spacing:-.025em;line-height:1.1;min-width:0}
 .brandtext b{color:var(--accent-text);font-weight:700}
 .brandtext small{display:block;font-size:var(--text-subhead);font-weight:400;letter-spacing:0;color:var(--label-2);margin-top:3px}
@@ -362,8 +362,8 @@ footer{background:var(--bg-2);border-top:.5px solid var(--separator);color:var(-
  .mast-in{flex-direction:column;align-items:stretch;gap:16px;padding-top:20px}
  .brand{justify-content:center;text-align:left}
  .mastsearch{flex:none;width:100%}
- .brandlogo{width:54px;height:54px}
- .brandtext{font-size:1.5625rem}
+ .brand{align-self:center;width:min(520px,100%)}
+ .brandlogo{width:100%}
  .card{grid-template-columns:64px minmax(0,1fr);gap:12px 16px}
  .thumb{width:64px;height:64px}
  .thumb small{display:none}
@@ -410,9 +410,7 @@ footer{background:var(--bg-2);border-top:.5px solid var(--separator);color:var(-
 }
 /* 480 / 430 / 390 mobile */
 @media(max-width:480px){
- .brandlogo{width:48px;height:48px}
- .brandtext{font-size:1.375rem}
- .brandtext small{font-size:var(--text-footnote)}
+ .brandlogo{padding:4px 6px}
  .card{grid-template-columns:52px minmax(0,1fr)}
  .thumb{width:52px;height:52px}
  .thumb span{font-size:1.0625rem}
@@ -432,10 +430,7 @@ footer{background:var(--bg-2);border-top:.5px solid var(--separator);color:var(-
  body{font-size:var(--text-callout)}
  .wrap,main>.wrap{padding-left:12px;padding-right:12px}
  .topbar{font-size:var(--text-caption-2)}
- .brand{gap:10px}
- .brandlogo{width:44px;height:44px}
- .brandtext{font-size:1.25rem}
- .brandtext small{font-size:var(--text-caption-1)}
+ .brandlogo{padding:3px 4px}
  .introbox{padding:24px 16px}
  .card{grid-template-columns:44px minmax(0,1fr);padding:14px;gap:8px 12px}
  .thumb{width:44px;height:44px}
