@@ -72,3 +72,6 @@ services:
       - type: redirect
         source: /backlinks-profiles/*
         destination: /404.html
+      - type: redirect
+        source: /distribution/*
+        destination: /404.html
