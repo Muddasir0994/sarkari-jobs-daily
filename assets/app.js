@@ -82,3 +82,13 @@ if(window.JOB&&JOB.last<today){var d=document.querySelector('.detail');if(d&&!do
 document.querySelectorAll('.applyofficial').forEach(function(a){var s=document.createElement('span');s.className='btn big expiredbtn';s.textContent='Expired, Apply Band Hai';a.replaceWith(s)})}})();
 // Report incorrect job form -> email
 document.getElementById('reportForm')?.addEventListener('submit',function(e){e.preventDefault();var body='Job: '+document.getElementById('rJob').value+'\nGhalti: '+document.getElementById('rWhat').value+'\nSahi maloomat: '+document.getElementById('rFix').value;location.href='mailto:hameedmuddasir0786@gmail.com?subject='+encodeURIComponent('Report Incorrect Job')+'&body='+encodeURIComponent(body)});
+
+// Homepage pagination: pehle 30 cards, Load More se baqi (SEO ke liye tamam links HTML mein rehte hain)
+(function(){var grid=document.getElementById('jobGrid');if(!grid)return;var LIMIT=30,shown=LIMIT;
+var btn=document.createElement('button');btn.id='loadMore';btn.className='loadmore';btn.textContent='Mazeed Jobs Dekhein';grid.after(btn);
+function apply(){var cards=[...grid.querySelectorAll('.card')];var visible=cards.filter(c=>c.style.display!=='none');
+cards.forEach(c=>c.classList.remove('paged-out'));visible.slice(shown).forEach(c=>{c.classList.add('paged-out');c.style.display='none'});
+btn.style.display=visible.length>shown?'':'none';btn.textContent='Mazeed Jobs Dekhein ('+(visible.length-shown)+' baqi)'}
+btn.addEventListener('click',function(){shown+=30;[...grid.querySelectorAll('.paged-out')].forEach(c=>c.style.display='');apply()});
+var origFilter=window.filter;document.addEventListener('input',function(e){if(['q','fCat','fCity','fProv','fEdu','fScale','fSoon','fSaved','sort'].includes(e.target.id)){shown=LIMIT;setTimeout(apply,0)}});
+apply();})();

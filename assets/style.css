@@ -9,7 +9,7 @@
 :root{
  color-scheme:light dark;
  --bg:#fff; --bg-2:#f2f2f7; --bg-grouped:#f2f2f7; --bg-cell:#fff; --bg-elevated:#f2f2f7;
- --label:#1d1d1f; --label-2:rgba(60,60,67,.73); --placeholder:rgba(60,60,67,.76);
+ --label:#1d1d1f; --label-2:rgba(60,60,67,.82); --placeholder:rgba(60,60,67,.76);
  --separator:rgba(60,60,67,.29); --fill:rgba(120,120,128,.2); --fill-2:rgba(120,120,128,.12);
  --accent:#0a7a42; --accent-fill:#006400; --accent-fill-hover:#0a7a42; --accent-text:#006400;
  --accent-tint:rgba(10,122,66,.1); --red:#d70015; --red-tint:rgba(215,0,21,.08);
@@ -34,7 +34,7 @@
 @media(prefers-color-scheme:dark){
  :root{
   --bg:#000; --bg-2:#1c1c1e; --bg-grouped:#000; --bg-cell:#1c1c1e; --bg-elevated:#1c1c1e;
-  --label:#fff; --label-2:rgba(235,235,245,.6); --placeholder:rgba(235,235,245,.6);
+  --label:#fff; --label-2:rgba(235,235,245,.72); --placeholder:rgba(235,235,245,.6);
   --separator:rgba(84,84,88,.6); --fill:rgba(120,120,128,.36); --fill-2:rgba(120,120,128,.24);
   --accent:#30d158; --accent-fill:#0a7a42; --accent-fill-hover:#0e8f4d; --accent-text:#30d158;
   --accent-tint:rgba(48,209,88,.16); --red:#ff6961; --red-tint:rgba(255,69,58,.16);
@@ -670,3 +670,9 @@ table td:first-child,table th:first-child{width:250px}
 .introbox{padding-bottom:28px}
 @media(min-width:901px) and (max-width:1100px){#mainNav .navitem{border-top:0}}
 @media(max-width:900px){.mastsearch{flex:none;width:100%}}
+
+/* skip link, table scroll, load more (2026-12-20 audit) */
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent-fill);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+@media(max-width:640px){.table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.table th{width:130px}}
+.loadmore{display:block;margin:18px auto;padding:12px 28px;border:0;border-radius:999px;background:var(--accent-fill);color:#fff;font-weight:600;min-height:44px}

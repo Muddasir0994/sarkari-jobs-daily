@@ -23,6 +23,9 @@ services:
       - path: /*
         name: Strict-Transport-Security
         value: max-age=31536000; includeSubDomains
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'"
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=604800
