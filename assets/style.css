@@ -504,14 +504,15 @@ body.urdu-mode [data-ur]{overflow:visible}
  .urdu-tagline{font-size:1.15rem;line-height:2.25}
  body.urdu-mode h1[data-ur]{line-height:2}
 }
-/* organization logos: every logo in the same fixed box, same visual size */
-.thumb.haslogo{background:#fff;padding:6px;flex:0 0 auto}
-.thumb .orglogo{width:54px;height:54px;min-width:54px;min-height:54px;object-fit:contain;object-position:center;display:block;margin:0 auto}
-.thumb.big .orglogo{width:72px;height:72px;min-width:72px;min-height:72px}
-.thumb.haslogo small{margin-top:1px;font-size:10px;line-height:1.15;max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-@media(max-width:900px){.thumb .orglogo{width:50px;height:50px;min-width:50px;min-height:50px}}
-@media(max-width:640px){.thumb .orglogo{width:46px;height:46px;min-width:46px;min-height:46px}.thumb.big .orglogo{width:64px;height:64px;min-width:64px;min-height:64px}}
-@media(max-width:400px){.thumb .orglogo{width:40px;height:40px;min-width:40px;min-height:40px}}
+/* organization logos: white box, big and clear, same fixed size for every logo */
+.thumb.haslogo{background:#fff;padding:3px;flex:0 0 auto;border:1px solid #d8d8de}
+.thumb .orglogo{width:72px;height:72px;min-width:72px;min-height:72px;object-fit:contain;object-position:center;display:block;margin:0 auto;background:#fff}
+.thumb.big .orglogo{width:80px;height:80px;min-width:80px;min-height:80px}
+.thumb.haslogo small{display:none}
+@media(max-width:900px){.thumb .orglogo{width:64px;height:64px;min-width:64px;min-height:64px}}
+@media(max-width:640px){.thumb .orglogo{width:58px;height:58px;min-width:58px;min-height:58px}.thumb.big .orglogo{width:72px;height:72px;min-width:72px;min-height:72px}}
+@media(max-width:480px){.thumb .orglogo{width:47px;height:47px;min-width:47px;min-height:47px}}
+@media(max-width:400px){.thumb .orglogo{width:39px;height:39px;min-width:39px;min-height:39px}}
 .adfigure{margin:16px 0;background:var(--bg-cell);border:.5px solid var(--separator);border-radius:var(--radius-lg);overflow:hidden}
 .adfigure img{display:block;width:100%;height:auto}
 .adfigure figcaption{padding:12px 18px;color:var(--label-2);font-size:var(--text-footnote);line-height:1.5}
