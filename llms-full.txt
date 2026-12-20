@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 107 active listings, 2002+ posts, 22 categories, updated 20 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 115 active listings, 2182+ posts, 23 categories, updated 20 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -26,6 +26,7 @@
 - https://sarkarijobsdaily.live/category/gulf-jobs.html
 - https://sarkarijobsdaily.live/category/health.html
 - https://sarkarijobsdaily.live/category/internships.html
+- https://sarkarijobsdaily.live/category/islamic-jobs.html
 - https://sarkarijobsdaily.live/category/it-software.html
 - https://sarkarijobsdaily.live/category/judiciary.html
 - https://sarkarijobsdaily.live/category/national-job-portal.html
@@ -67,6 +68,7 @@
 - https://sarkarijobsdaily.live/fpsc-jobs.html
 - https://sarkarijobsdaily.live/fpsc-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/govt-job-cv-tips.html
+- https://sarkarijobsdaily.live/gulf-work-visa-guide-pakistan.html
 - https://sarkarijobsdaily.live/how-to-apply-fpsc-jobs.html
 - https://sarkarijobsdaily.live/how-to-apply-ppsc-jobs.html
 - https://sarkarijobsdaily.live/interview-tips-pakistan.html
@@ -80,6 +82,7 @@
 - https://sarkarijobsdaily.live/job/army-39-tcc.html
 - https://sarkarijobsdaily.live/job/army-603-workshop-19.html
 - https://sarkarijobsdaily.live/job/army-female-doctors-captain.html
+- https://sarkarijobsdaily.live/job/asf-public-school-college-karachi-teachers.html
 - https://sarkarijobsdaily.live/job/bank-ajk-48.html
 - https://sarkarijobsdaily.live/job/bank-jobs-pakistan.html
 - https://sarkarijobsdaily.live/job/basip-34-posts.html
@@ -98,6 +101,7 @@
 - https://sarkarijobsdaily.live/job/faysal-manager-transaction-monitoring.html
 - https://sarkarijobsdaily.live/job/faysal-relationship-officer.html
 - https://sarkarijobsdaily.live/job/federal-education-4.html
+- https://sarkarijobsdaily.live/job/foundation-university-islamabad-software-engineer-accountant.html
 - https://sarkarijobsdaily.live/job/fpsc-latest.html
 - https://sarkarijobsdaily.live/job/frpmc-karachi-professor.html
 - https://sarkarijobsdaily.live/job/hbl-regional-manager-employee-banking.html
@@ -105,6 +109,8 @@
 - https://sarkarijobsdaily.live/job/ilo-finance-admin-lahore.html
 - https://sarkarijobsdaily.live/job/iom-community-mobilization-consultant.html
 - https://sarkarijobsdaily.live/job/jinnah-cardiology-114.html
+- https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html
+- https://sarkarijobsdaily.live/job/kohsar-university-murree-imam.html
 - https://sarkarijobsdaily.live/job/kp-police-constable.html
 - https://sarkarijobsdaily.live/job/meezan-assistant-transaction-manager.html
 - https://sarkarijobsdaily.live/job/meezan-bso-batch22.html
@@ -113,6 +119,7 @@
 - https://sarkarijobsdaily.live/job/mohtasib-balochistan-clerk-6.html
 - https://sarkarijobsdaily.live/job/mti-nowshera-doctors-nurses.html
 - https://sarkarijobsdaily.live/job/mti-nowshera-it.html
+- https://sarkarijobsdaily.live/job/municipal-corporation-khuzdar-khateeb-pesh-imam.html
 - https://sarkarijobsdaily.live/job/municipal-sanghar-77.html
 - https://sarkarijobsdaily.live/job/mustakbil-private-jobs.html
 - https://sarkarijobsdaily.live/job/najoomi-remote-developer-intern.html
@@ -126,7 +133,9 @@
 - https://sarkarijobsdaily.live/job/nsic-sargodha-206.html
 - https://sarkarijobsdaily.live/job/nts-own-hiring-5.html
 - https://sarkarijobsdaily.live/job/numl-lahore-admin.html
+- https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html
 - https://sarkarijobsdaily.live/job/oec-gulf-jobs.html
+- https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html
 - https://sarkarijobsdaily.live/job/ombudsman-balochistan-4.html
 - https://sarkarijobsdaily.live/job/opf-girls-college-15.html
 - https://sarkarijobsdaily.live/job/p4a-jobs-2026.html
@@ -165,6 +174,7 @@
 - https://sarkarijobsdaily.live/job/railways-revenue-assistant-8.html
 - https://sarkarijobsdaily.live/job/rapiox-remote-qa-intern.html
 - https://sarkarijobsdaily.live/job/rescue-1122-security.html
+- https://sarkarijobsdaily.live/job/samba-bank-branch-manager-2026.html
 - https://sarkarijobsdaily.live/job/siddeeq-public-school-teaching-interns.html
 - https://sarkarijobsdaily.live/job/sindh-wildlife-194.html
 - https://sarkarijobsdaily.live/job/spsc-ad-09-2026.html
@@ -389,6 +399,20 @@
 - Official apply: https://pakistan.iom.int/careers
 - Summary: International Consultant for Community Mobilization Toolkit development.
 
+### Block Mason Riyadh Saudi Arabia OEC Gulf Job
+- Organization: Overseas Employment Corporation OEC
+- Category: Gulf Jobs
+- Vacancies: 100
+- Qualification: Check official OEC listing
+- Location: Riyadh, Saudi Arabia, Gulf
+- Scale: Gulf Work Visa
+- Posted: 20 December 2026
+- Last date: 2026-12-24
+- Source: OEC Official Portal jobs.oec.gov.pk
+- Page: https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html
+- Official apply: https://jobs.oec.gov.pk
+- Summary: OEC official portal par Riyadh Saudi Arabia ke liye Block Mason ki 100 posts hain, salary SAR 1,050 mahana, closing 24 December 2026. Apply sirf official OEC portal se karein, kisi agent ko paisay na dein, pehle demand aur licence verify karein.
+
 ### WASA Lahore - 12 Posts
 - Organization: Water and Sanitation Agency Lahore
 - Category: Engineering
@@ -473,6 +497,20 @@
 - Official apply: https://www.bankalfalah.com/careers
 - Summary: Branch Manager posts at Bank Alfalah.
 
+### Warehouse Worker UAE OEC Gulf Job
+- Organization: Overseas Employment Corporation OEC
+- Category: Gulf Jobs
+- Vacancies: 40
+- Qualification: Check official OEC listing
+- Location: United Arab Emirates, Gulf
+- Scale: Gulf Work Visa
+- Posted: 20 December 2026
+- Last date: 2026-12-25
+- Source: OEC Official Portal jobs.oec.gov.pk
+- Page: https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html
+- Official apply: https://jobs.oec.gov.pk
+- Summary: OEC official portal par UAE ke liye Warehouse Worker ki 40 posts hain, salary AED 1,000 mahana, closing 25 December 2026. UAE work visa ke liye Police Character Certificate bhi chahiye hota hai. Apply sirf official OEC portal se karein.
+
 ### Pakistan Navy Sailor Batch A-2026
 - Organization: Pakistan Navy
 - Category: Army
@@ -543,6 +581,34 @@
 - Official apply: https://www.fao.org/employment/en
 - Summary: Water Management Specialist consultant, Multan.
 
+### کوہسار یونیورسٹی مری امام مسجد
+- Organization: Kohsar University Murree
+- Category: Islamic Jobs
+- Vacancies: 1
+- Qualification: سند درس نظامی یا سند فضل عربی، قرأت میں مہارت
+- Location: مری، پنجاب, Punjab
+- Scale: DPL 89 days
+- Posted: 20 December 2026
+- Last date: 2026-12-26
+- Source: Kohsar University Murree Advertisement
+- Page: https://sarkarijobsdaily.live/job/kohsar-university-murree-imam.html
+- Official apply: https://jobs.pak.net.pk/latest-jobs-in-pakistan/job-posts-at-kohsar-university-murree-1bkwsS/position/imam-position-in-kohsar-university-1mJeBQ
+- Summary: کوہسار یونیورسٹی مری میں امام کی آسامی DPL بنیاد پر 89 دن کے لیے ہے، صرف پنجاب ڈومیسائل والے درخواست دیں۔ اہلیت سند درس نظامی یا سند فضل عربی اور قرأت میں مہارت ہے۔ درخواستیں 26 دسمبر 2026 تک ڈپٹی رجسٹرار HR کوہسار یونیورسٹی مری پہنچ جائیں۔
+
+### خواجہ فرید یونیورسٹی اسلامیات وزٹنگ لیکچرر
+- Organization: Khwaja Fareed University KFUEIT
+- Category: Islamic Jobs
+- Vacancies: Multiple
+- Qualification: اسلامیات میں ایم ایس یا ایم فل فرسٹ ڈویژن، اسسٹنٹ پروفیسر کے لیے پی ایچ ڈی
+- Location: رحیم یار خان اور راجن پور, Punjab
+- Scale: Visiting Faculty Spring 2027
+- Posted: 20 December 2026
+- Last date: 2026-12-27
+- Source: KFUEIT Official E-Portal
+- Page: https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html
+- Official apply: https://eportal.kfueit.edu.pk
+- Summary: خواجہ فرید یونیورسٹی رحیم یار خان میں بہار 2027 کے لیے اسلامیات سمیت مختلف شعبوں میں وزٹنگ فیکلٹی چاہیے۔ لیکچرر کے لیے متعلقہ مضمون میں ایم ایس یا ایم فل فرسٹ ڈویژن اور اسسٹنٹ پروفیسر کے لیے پی ایچ ڈی لازم ہے۔ آن لائن درخواست کی آخری تاریخ 27 دسمبر 2026 اور انٹرویو 28 دسمبر 2026 ہے۔
+
 ### OPF Girls College Islamabad - 15 Posts
 - Organization: Overseas Pakistanis Foundation
 - Category: Education
@@ -584,6 +650,48 @@
 - Page: https://sarkarijobsdaily.live/job/nfa-technical-office-assistant.html
 - Official apply: https://www.njp.gov.pk/jobs/10785
 - Summary: Technical Office Assistant, 2 plus years experience, age limit 30.
+
+### میونسپل کارپوریشن خضدار خطیب اور پیش امام
+- Organization: Municipal Corporation Khuzdar
+- Category: Islamic Jobs
+- Vacancies: 2
+- Qualification: ایف ایس سی اور حافظ قرآن
+- Location: خضدار، بلوچستان, Balochistan
+- Scale: BPS-09 and BPS-07
+- Posted: 20 December 2026
+- Last date: 2026-12-28
+- Source: Municipal Corporation Khuzdar Advertisement 17 December 2026
+- Page: https://sarkarijobsdaily.live/job/municipal-corporation-khuzdar-khateeb-pesh-imam.html
+- Official apply: https://asami.pk/jobs/municipal-corporation-khuzdar-khateeb-pesh-imam-jobs-2026/
+- Summary: میونسپل کارپوریشن خضدار میں خطیب BPS-09 کی ایک اور پیش امام BPS-07 کی ایک آسامی ہے۔ اہلیت ایف ایس سی کے ساتھ حافظ قرآن ہے، صرف ضلع خضدار کے ڈومیسائل والے درخواست دیں۔ آخری تاریخ 28 دسمبر 2026 ہے اور زبانی امتحان یا انٹرویو 8 جنوری 2027 کو بلدیہ ریسٹ ہاؤس خضدار میں ہوگا۔
+
+### ASF Public School and College Karachi Teachers and Support Staff
+- Organization: ASF Public School and College Karachi
+- Category: Private Teaching
+- Vacancies: 35
+- Qualification: Master, Graduate, Montessori Diploma, Middle
+- Location: B-280 Old Area Airport, Karachi, Sindh
+- Scale: Private
+- Posted: 20 December 2026
+- Last date: 2026-12-28
+- Source: ASF Public School Advertisement, Dawn 13 December 2026
+- Page: https://sarkarijobsdaily.live/job/asf-public-school-college-karachi-teachers.html
+- Official apply: https://jobspoint360.com/asf-public-school-and-college-karachi-jobs-2026/
+- Summary: ASF Public School and College Karachi mein College, High School, Middle, Junior aur Pre School teachers aur sanitary workers chahiye. Pay Rs 28,000 se Rs 45,000 mahana section ke hisab se hai. Application Principal ko post ya hath se 28 December 2026 tak pohanchani hai, online form nahi hai.
+
+### Foundation University Islamabad Software Engineer and Accountant
+- Organization: Foundation University Islamabad
+- Category: Private Jobs
+- Vacancies: 2
+- Qualification: BS Computer Science IT, Bachelor Accounting Finance Commerce
+- Location: Defence Avenue Phase 1 DHA Islamabad, Federal
+- Scale: PS-5 and PS-4
+- Posted: 20 December 2026
+- Last date: 2026-12-28
+- Source: Foundation University Islamabad Official Careers
+- Page: https://sarkarijobsdaily.live/job/foundation-university-islamabad-software-engineer-accountant.html
+- Official apply: https://www.fui.edu.pk/fui-careers
+- Summary: Foundation University Islamabad ko Software Engineer PS-5 aur Accountant PS-4 chahiye, har post 1 hai. Prescribed form official FUI careers se download kar ke Manager Admin and HR ko 28 December 2026 tak bhejna hai.
 
 ### SPSC Advertisement 09/2026 - 62 Posts
 - Organization: Sindh Public Service Commission
@@ -668,6 +776,20 @@
 - Page: https://sarkarijobsdaily.live/job/bank-ajk-48.html
 - Official apply: https://bankajk.com
 - Summary: 48 posts including branch managers, CISO and SME heads, email CV as per advertisement.
+
+### Samba Bank Branch Manager Multiple Cities
+- Organization: Samba Bank
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Graduation, preferably Business Studies
+- Location: Multiple Cities, Pakistan, Sindh
+- Scale: Permanent
+- Posted: 20 December 2026
+- Last date: 2026-12-31
+- Source: Samba Bank Official Careers
+- Page: https://sarkarijobsdaily.live/job/samba-bank-branch-manager-2026.html
+- Official apply: https://www.samba.com.pk/career
+- Summary: Samba Bank ko multiple cities ke liye Branch Manager chahiye. Graduation aur 5 se 7 saal branch banking experience lazmi hai. Apply official careers page se ya careers@samba.com.pk par 31 December 2026 tak karein.
 
 ### The Prep School Female Teaching Interns Rawalpindi Islamabad
 - Organization: The Prep School

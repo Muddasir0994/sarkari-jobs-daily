@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 107 active listings, 2002+ posts, 22 categories, updated 20 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 115 active listings, 2182+ posts, 23 categories, updated 20 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -26,6 +26,7 @@
 - https://sarkarijobsdaily.live/category/gulf-jobs.html
 - https://sarkarijobsdaily.live/category/health.html
 - https://sarkarijobsdaily.live/category/internships.html
+- https://sarkarijobsdaily.live/category/islamic-jobs.html
 - https://sarkarijobsdaily.live/category/it-software.html
 - https://sarkarijobsdaily.live/category/judiciary.html
 - https://sarkarijobsdaily.live/category/national-job-portal.html
@@ -67,6 +68,7 @@
 - https://sarkarijobsdaily.live/fpsc-jobs.html
 - https://sarkarijobsdaily.live/fpsc-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/govt-job-cv-tips.html
+- https://sarkarijobsdaily.live/gulf-work-visa-guide-pakistan.html
 - https://sarkarijobsdaily.live/how-to-apply-fpsc-jobs.html
 - https://sarkarijobsdaily.live/how-to-apply-ppsc-jobs.html
 - https://sarkarijobsdaily.live/interview-tips-pakistan.html
@@ -110,26 +112,34 @@
 - [BASIP Bureau of Aircraft Safety - 34 Posts](https://sarkarijobsdaily.live/job/basip-34-posts.html): Ministry of Defence, 34 posts, Graduation / Technical, Pakistan, last date 2026-12-22, official apply https://www.ntas.org.pk
 - [NTS Own Hiring - 5 Posts](https://sarkarijobsdaily.live/job/nts-own-hiring-5.html): National Testing Service, 5 posts, Graduation to Masters, Islamabad, last date 2026-12-23, official apply https://www.nts.org.pk
 - [IOM International Consultant Community Mobilization Toolkit Pakistan](https://sarkarijobsdaily.live/job/iom-community-mobilization-consultant.html): IOM Pakistan, 1 posts, Master, Islamabad, last date 2026-12-23, official apply https://pakistan.iom.int/careers
+- [Block Mason Riyadh Saudi Arabia OEC Gulf Job](https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html): Overseas Employment Corporation OEC, 100 posts, Check official OEC listing, Riyadh, Saudi Arabia, last date 2026-12-24, official apply https://jobs.oec.gov.pk
 - [WASA Lahore - 12 Posts](https://sarkarijobsdaily.live/job/wasa-lahore-12.html): Water and Sanitation Agency Lahore, 12 posts, Engineering / Graduation, Punjab, last date 2026-12-24, official apply https://wasa.punjab.gov.pk
 - [QIMS Quetta Finance, Admin and Technical Staff - 11 Posts](https://sarkarijobsdaily.live/job/qims-quetta-11.html): Quetta Institute of Medical Sciences, 11 posts, Bachelor to Master, Quetta, last date 2026-12-24, official apply https://qims.edu.pk
 - [UBL Branch Manager Branch Banking](https://sarkarijobsdaily.live/job/ubl-branch-manager.html): United Bank Limited, Multiple posts, Bachelor to Master, Pakistan, last date 2026-12-24, official apply https://www.ubldigital.com/careers
 - [UBL Senior Relationship Manager Branch Banking](https://sarkarijobsdaily.live/job/ubl-senior-relationship-manager.html): United Bank Limited, Multiple posts, Bachelor, Pakistan, last date 2026-12-24, official apply https://www.ubldigital.com/careers
 - [UBL ITG Data Analysts, Data Engineers and Data Scientists](https://sarkarijobsdaily.live/job/ubl-it-data-roles.html): United Bank Limited, Multiple posts, Bachelor IT, Pakistan, last date 2026-12-24, official apply https://www.ubldigital.com/careers
 - [Bank Alfalah Branch Manager](https://sarkarijobsdaily.live/job/alfalah-branch-manager.html): Bank Alfalah, Multiple posts, Bachelor to Master, Pakistan, last date 2026-12-24, official apply https://www.bankalfalah.com/careers
+- [Warehouse Worker UAE OEC Gulf Job](https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html): Overseas Employment Corporation OEC, 40 posts, Check official OEC listing, United Arab Emirates, last date 2026-12-25, official apply https://jobs.oec.gov.pk
 - [Pakistan Navy Sailor Batch A-2026](https://sarkarijobsdaily.live/job/navy-sailor-a2026.html): Pakistan Navy, Multiple posts, Matric Science, Pakistan, last date 2026-12-25, official apply https://www.joinpaknavy.gov.pk
 - [AJK Junior Clerk via NTS - 67 Posts](https://sarkarijobsdaily.live/job/ajk-junior-clerk.html): AJK Government / NTS, 67 posts, Intermediate, AJK, last date 2026-12-25, official apply https://www.nts.org.pk
 - [ETEA Torghar Levies Force Posts](https://sarkarijobsdaily.live/job/etea-levies-torghar.html): KP Government / ETEA, 7 posts, Matric, KP, last date 2026-12-25, official apply https://etea.edu.pk
 - [Meezan Bank Manager Complaints Service Quality Karachi](https://sarkarijobsdaily.live/job/meezan-manager-complaints.html): Meezan Bank, 1 posts, Bachelor to Master, Karachi, last date 2026-12-25, official apply https://www.meezanbank.com/careers
 - [FAO Water Management Specialist Multan](https://sarkarijobsdaily.live/job/fao-water-management-multan.html): FAO Pakistan, 1 posts, Master Agriculture, Multan, last date 2026-12-25, official apply https://www.fao.org/employment/en
+- [کوہسار یونیورسٹی مری امام مسجد](https://sarkarijobsdaily.live/job/kohsar-university-murree-imam.html): Kohsar University Murree, 1 posts, سند درس نظامی یا سند فضل عربی، قرأت میں مہارت, مری، پنجاب, last date 2026-12-26, official apply https://jobs.pak.net.pk/latest-jobs-in-pakistan/job-posts-at-kohsar-university-murree-1bkwsS/position/imam-position-in-kohsar-university-1mJeBQ
+- [خواجہ فرید یونیورسٹی اسلامیات وزٹنگ لیکچرر](https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html): Khwaja Fareed University KFUEIT, Multiple posts, اسلامیات میں ایم ایس یا ایم فل فرسٹ ڈویژن، اسسٹنٹ پروفیسر کے لیے پی ایچ ڈی, رحیم یار خان اور راجن پور, last date 2026-12-27, official apply https://eportal.kfueit.edu.pk
 - [OPF Girls College Islamabad - 15 Posts](https://sarkarijobsdaily.live/job/opf-girls-college-15.html): Overseas Pakistanis Foundation, 15 posts, Matric to Masters, Islamabad, last date 2026-12-27, official apply https://www.opf.org.pk
 - [National Forensics Agency Forensic Analyst Explosive Islamabad](https://sarkarijobsdaily.live/job/nfa-forensic-analyst.html): National Forensics Agency, 1 posts, Master Science, Islamabad, last date 2026-12-27, official apply https://www.njp.gov.pk/jobs/10789
 - [National Forensics Agency Technical Office Assistant Islamabad](https://sarkarijobsdaily.live/job/nfa-technical-office-assistant.html): National Forensics Agency, 1 posts, Bachelor, Islamabad, last date 2026-12-27, official apply https://www.njp.gov.pk/jobs/10785
+- [میونسپل کارپوریشن خضدار خطیب اور پیش امام](https://sarkarijobsdaily.live/job/municipal-corporation-khuzdar-khateeb-pesh-imam.html): Municipal Corporation Khuzdar, 2 posts, ایف ایس سی اور حافظ قرآن, خضدار، بلوچستان, last date 2026-12-28, official apply https://asami.pk/jobs/municipal-corporation-khuzdar-khateeb-pesh-imam-jobs-2026/
+- [ASF Public School and College Karachi Teachers and Support Staff](https://sarkarijobsdaily.live/job/asf-public-school-college-karachi-teachers.html): ASF Public School and College Karachi, 35 posts, Master, Graduate, Montessori Diploma, Middle, B-280 Old Area Airport, Karachi, last date 2026-12-28, official apply https://jobspoint360.com/asf-public-school-and-college-karachi-jobs-2026/
+- [Foundation University Islamabad Software Engineer and Accountant](https://sarkarijobsdaily.live/job/foundation-university-islamabad-software-engineer-accountant.html): Foundation University Islamabad, 2 posts, BS Computer Science IT, Bachelor Accounting Finance Commerce, Defence Avenue Phase 1 DHA Islamabad, last date 2026-12-28, official apply https://www.fui.edu.pk/fui-careers
 - [SPSC Advertisement 09/2026 - 62 Posts](https://sarkarijobsdaily.live/job/spsc-ad-09-2026.html): Sindh Public Service Commission, 62 posts, Graduation, post-wise, Sindh, last date 2026-12-28, official apply https://www.spsc.gov.pk
 - [Jinnah Institute of Cardiology Lahore - 114 Posts](https://sarkarijobsdaily.live/job/jinnah-cardiology-114.html): Health Department Punjab, 114 posts, Medical / Nursing / Technical, Punjab, last date 2026-12-28, official apply https://jobs.punjab.gov.pk
 - [Pak Army 603 Base Workshop EME Lahore - 19 Civilian Posts](https://sarkarijobsdaily.live/job/army-603-workshop-19.html): Pakistan Army, 19 posts, Matric / Technical, Punjab, last date 2026-12-28, official apply https://www.joinpakarmy.gov.pk
 - [National Bank Branch Manager OG-I](https://sarkarijobsdaily.live/job/nbp-branch-manager-ogi.html): National Bank of Pakistan, Multiple posts, Graduation, Pakistan, last date 2026-12-28, official apply https://jobs.nbp.com.pk
 - [Pakistan Digital Authority Senior Roles](https://sarkarijobsdaily.live/job/pakistan-digital-authority.html): Pakistan Digital Authority, 5 posts, Masters IT, Islamabad, last date 2026-12-30, official apply https://njp.gov.pk
 - [Bank of AJK - 48 Posts Branch Managers and Heads](https://sarkarijobsdaily.live/job/bank-ajk-48.html): Bank of Azad Jammu and Kashmir, 48 posts, Bachelor to Master, AJK, last date 2026-12-30, official apply https://bankajk.com
+- [Samba Bank Branch Manager Multiple Cities](https://sarkarijobsdaily.live/job/samba-bank-branch-manager-2026.html): Samba Bank, Multiple posts, Graduation, preferably Business Studies, Multiple Cities, Pakistan, last date 2026-12-31, official apply https://www.samba.com.pk/career
 - [The Prep School Female Teaching Interns Rawalpindi Islamabad](https://sarkarijobsdaily.live/job/the-prep-school-female-interns.html): The Prep School, Multiple posts, MA/BS English, BSc/BS Maths, BSc/BS Science, Graduation/BS Urdu, Rawalpindi aur Islamabad different locations, last date 2026-12-31, official apply https://www.siddeeqeen.edu.pk/registration/
 - [Siddeeq Public School Teaching Interns Rawalpindi Islamabad](https://sarkarijobsdaily.live/job/siddeeq-public-school-teaching-interns.html): Siddeeq Public School, Multiple posts, MSc/BS Maths, Physics, Chemistry, Biological Sciences, Computer Science, MA/BS English, Urdu, Rawalpindi Satellite Town, Islamabad PWD Housing Society, Pakistan Sweet Home Cadet College, last date 2026-12-31, official apply https://www.siddeeqeen.edu.pk/registration/
 - [SPSC Assistant Engineers - 39 Posts](https://sarkarijobsdaily.live/job/spsc-ad-10-2026.html): Sindh Public Service Commission, 39 posts, BE Engineering, Sindh, last date 2026-12-31, official apply https://www.spsc.gov.pk
