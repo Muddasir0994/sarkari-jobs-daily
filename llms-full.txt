@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 102 active listings, 1984+ posts, 22 categories, updated 20 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Founder/editor: M Muddasir Hameed. 105 active listings, 2002+ posts, 22 categories, updated 20 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -77,6 +77,7 @@
 - https://sarkarijobsdaily.live/job/basip-34-posts.html
 - https://sarkarijobsdaily.live/job/beoe-overseas-jobs.html
 - https://sarkarijobsdaily.live/job/bise-lahore-secretary.html
+- https://sarkarijobsdaily.live/job/bop-regional-business-head.html
 - https://sarkarijobsdaily.live/job/bpsc-ad-10-2026.html
 - https://sarkarijobsdaily.live/job/cdc-punjab-directors.html
 - https://sarkarijobsdaily.live/job/chotiari-reservoir-10.html
@@ -107,6 +108,7 @@
 - https://sarkarijobsdaily.live/job/municipal-sanghar-77.html
 - https://sarkarijobsdaily.live/job/mustakbil-private-jobs.html
 - https://sarkarijobsdaily.live/job/najoomi-remote-developer-intern.html
+- https://sarkarijobsdaily.live/job/national-grid-gip-2027.html
 - https://sarkarijobsdaily.live/job/national-job-portal.html
 - https://sarkarijobsdaily.live/job/navy-sailor-a2026.html
 - https://sarkarijobsdaily.live/job/nbp-branch-manager-ogi.html
@@ -145,6 +147,7 @@
 - https://sarkarijobsdaily.live/job/private-teaching-portal.html
 - https://sarkarijobsdaily.live/job/psdf-lahore-2.html
 - https://sarkarijobsdaily.live/job/pseb-ic-design-6.html
+- https://sarkarijobsdaily.live/job/psw-karachi-4-posts.html
 - https://sarkarijobsdaily.live/job/punjab-archaeology-10.html
 - https://sarkarijobsdaily.live/job/punjab-health-audit-8.html
 - https://sarkarijobsdaily.live/job/punjab-pd-board-4.html
@@ -192,6 +195,20 @@
 - https://sarkarijobsdaily.live/tools.html
 
 ## All active jobs with structured facts
+### National Grid Graduate Internship Program GIP 2027 - 13 Posts
+- Organization: National Grid Pakistan
+- Category: Internships
+- Vacancies: 13
+- Qualification: BE/BSc Electrical/Electronics, B.Tech (Honors), or DAE Electrical/Electronic Technology
+- Location: Attock, Islamabad, Khyber Agency, Peshawar, Nowshera, Charsadda districts, Federal
+- Scale: Development Fellow, 1 year non-extendable
+- Posted: 2026-12-20
+- Last date: 2026-12-20
+- Source: National Grid Official Website
+- Page: https://sarkarijobsdaily.live/job/national-grid-gip-2027.html
+- Official apply: https://docs.google.com/forms/d/e/1FAIpQLSca9G7QrIpyNaWFMGszh2O18bv7fFmdDP889p1nnvG2GBy5aw/viewform
+- Summary: National Grid Pakistan Graduate Internship Program (GIP) 2027 mein Development Fellow ki 13 posts hain, ek saal ke liye, extend nahi hoga. Aaj 20 December 2026 last date hai, official advertisement PDF is page par laga hai, apply foran official portal se karein.
+
 ### Ministry of Federal Education - Assistant and Driver 4 Posts
 - Organization: Ministry of Federal Education
 - Category: Education
@@ -275,6 +292,20 @@
 - Page: https://sarkarijobsdaily.live/job/unodc-visibility-consultant.html
 - Official apply: https://careers.un.org
 - Summary: National Consultant Programme Visibility and Outreach.
+
+### Bank of Punjab Regional Business Head - Branch Banking
+- Organization: The Bank of Punjab
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Minimum Bachelor degree, HEC recognized university
+- Location: Multiple locations, Punjab
+- Scale: Band-5 to Band-3
+- Posted: 2026-12-20
+- Last date: 2026-12-21
+- Source: Bank of Punjab Official Website
+- Page: https://sarkarijobsdaily.live/job/bop-regional-business-head.html
+- Official apply: https://www.rozee.pk/job/jsearch/q/all/fc/1636
+- Summary: The Bank of Punjab Branch Banking Division (Consumer Banking Group) mein Regional Business Head ki posts hain, Band-5 to Band-3, multiple locations. Official BOP website par advertisement verified hai, last date 21 December 2026 hai, apply BOP career portal (Rozee) se online karein.
 
 ### HBL Regional Manager Employee Banking South and North
 - Organization: HBL
@@ -1004,6 +1035,20 @@
 - Official apply: https://www.njp.gov.pk
 - Summary: Driver Dispatch Rider contract post PPS-2.
 
+### Pakistan Single Window PSW Karachi - 4 Posts
+- Organization: Pakistan Single Window
+- Category: IT/Software
+- Vacancies: 4
+- Qualification: Bachelor to Master, post-wise
+- Location: Karachi, Sindh
+- Scale: Full-time / contract, post-wise
+- Posted: 2026-12-20
+- Last date: 2027-01-02
+- Source: PSW Official Careers (Workable)
+- Page: https://sarkarijobsdaily.live/job/psw-karachi-4-posts.html
+- Official apply: https://apply.workable.com/pakistan-single-window/
+- Summary: Pakistan Single Window (PSW) Karachi mein 4 posts open hain: Chief Enterprise Data Officer, Senior Manager Data Governance, Software Support Engineer L2 aur Executive Learning and Development. Official Workable listings live verified hain, har post ki eligibility neeche di hai, jald apply karein kyun ke listing par closing date nahi di gayi.
+
 ### Pakistan Railways Senior Manager Contracts
 - Organization: Ministry of Railways
 - Category: Railways
@@ -1256,10 +1301,10 @@
 - Official apply: https://sindh.gov.pk
 - Summary: 194 posts in Sindh Wildlife Department, Jamshoro.
 
-### P4A Punjab PPP Authority - 66 Posts
+### P4A Punjab PPP Authority - 67 Posts
 - Organization: Punjab Public Private Partnership Authority
 - Category: National Job Portal
-- Vacancies: 66
+- Vacancies: 67
 - Qualification: Masters, PPP experience
 - Location: Punjab, Punjab
 - Scale: Contract, market package
@@ -1268,7 +1313,7 @@
 - Source: Official Portal
 - Page: https://sarkarijobsdaily.live/job/p4a-jobs-2026.html
 - Official apply: https://jobs.punjab.gov.pk
-- Summary: Contract professional posts, online Punjab Jobs Portal plus hard copies Lahore.
+- Summary: Punjab Public Private Partnership Authority mein 67 contract posts, 33 categories, market package. Online Punjab Jobs Portal par apply aur hard copies CHRO P4A Imperium Tower Gulberg II Lahore bhejna dono lazmi hain, last date 8 January 2027.
 
 ### PWCA Assistant Director and Computer Operator - 7 Posts
 - Organization: Punjab Walled Cities Authority
