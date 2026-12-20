@@ -1,5 +1,44 @@
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-$('#menuBtn')?.addEventListener('click',()=>document.querySelector('nav').classList.toggle('open'));
+// PPSC style menu: desktop dropdown, mobile accordion, smooth open/close
+(function(){
+ var nav=document.getElementById('mainNav'),btn=document.getElementById('menuBtn');
+ if(!nav)return;
+ var drops=[...nav.querySelectorAll('.hasdrop')];
+ function setDrop(d,on){d.classList.toggle('open',on);d.querySelector('.navdropbtn')?.setAttribute('aria-expanded',on?'true':'false')}
+ function closeDrops(except){drops.forEach(d=>{if(d!==except)setDrop(d,false)})}
+ btn?.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open?'true':'false');
+  var lab=btn.querySelector('.menu-label');if(lab)lab.textContent=open?'Close':'Menu';
+  if(!open)closeDrops();
+ });
+ drops.forEach(function(d){
+  d.querySelector('.navdropbtn')?.addEventListener('click',function(e){
+   e.stopPropagation();
+   var willOpen=!d.classList.contains('open');
+   closeDrops(d);setDrop(d,willOpen);if(!willOpen)this.blur();
+  });
+ });
+ document.addEventListener('click',function(e){
+  if(window.innerWidth>1024&&!e.target.closest('#mainNav'))closeDrops();
+ });
+ document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeDrops();if(nav.classList.contains('open'))btn?.click()}
+ });
+ window.addEventListener('resize',function(){
+  if(window.innerWidth>1024){nav.classList.remove('open');btn?.setAttribute('aria-expanded','false');
+   var lab=btn?.querySelector('.menu-label');if(lab)lab.textContent='Menu'}
+ });
+ // active page highlight, parent group bhi rang jata hai
+ var path=location.pathname.replace(/\/index\.html$/,'/');
+ nav.querySelectorAll('a[href]').forEach(function(a){
+  var h=a.getAttribute('href');
+  if(h===path||(path!=='/'&&h!=='/'&&path.startsWith(h.replace(/\.html$/,'')))){
+   a.classList.add('active');
+   a.closest('.hasdrop')?.querySelector('.navdropbtn')?.classList.add('active');
+  }
+ });
+})();
 let saved=JSON.parse(localStorage.savedJobs||'[]');
 function paintSave(){$$('[data-save]').forEach(b=>b.textContent=saved.includes(b.dataset.save)?'Saved':'Save')}
 document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(!b)return;let s=b.dataset.save;saved=saved.includes(s)?saved.filter(x=>x!==s):[...saved,s];localStorage.savedJobs=JSON.stringify(saved);paintSave();filter()});

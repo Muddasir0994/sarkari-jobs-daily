@@ -517,3 +517,90 @@ body.urdu-mode [data-ur]{overflow:visible}
 .adfigure figcaption{padding:12px 18px;color:var(--label-2);font-size:var(--text-footnote);line-height:1.5}
 
 .joblist article{content-visibility:auto;contain-intrinsic-size:auto 180px}img{max-width:100%}@media(max-width:640px){.joblist article{contain-intrinsic-size:auto 260px}}
+
+/* ===== PPSC style grouped menu: dropdown desktop, accordion mobile ===== */
+.navbar{z-index:80}
+.nav-in{gap:6px}
+nav#mainNav{display:flex;flex:1;min-width:0;gap:2px;overflow:visible;align-items:center}
+nav#mainNav .navlink,nav#mainNav .navdropbtn{
+ color:var(--label);font-size:var(--text-subhead);font-weight:550;
+ padding:0 13px;border:0;background:transparent;border-radius:var(--radius-pill);
+ white-space:nowrap;display:inline-flex;align-items:center;gap:7px;min-height:44px;
+ transition:background .22s ease,color .22s ease;cursor:pointer;font-family:inherit}
+nav#mainNav .navlink:hover,nav#mainNav .navdropbtn:hover,
+nav#mainNav .hasdrop.open .navdropbtn,nav#mainNav .navlink.active,
+nav#mainNav .navdropbtn.active{background:var(--accent-tint);color:var(--accent-text);text-decoration:none}
+.navitem{position:relative;flex:0 0 auto}
+.chev{width:8px;height:8px;flex:0 0 auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+ transform:rotate(45deg) translateY(-1px);transition:transform .3s cubic-bezier(.32,.72,0,1);opacity:.75}
+.hasdrop.open .chev{transform:rotate(225deg) translateY(-1px)}
+.dropdown{position:absolute;top:calc(100% + 10px);left:0;min-width:292px;max-width:min(92vw,560px);
+ background:var(--bg-cell);border:.5px solid var(--separator);border-top:3px solid var(--accent);
+ border-radius:18px;box-shadow:0 18px 48px rgba(0,0,0,.18),0 3px 10px rgba(0,0,0,.08);
+ padding:8px;opacity:0;visibility:hidden;pointer-events:none;
+ transform:translateY(10px) scale(.985);transform-origin:top left;
+ transition:opacity .26s ease,transform .3s cubic-bezier(.32,.72,0,1),visibility .26s}
+.dropdown::before{content:"";position:absolute;top:-13px;left:0;right:0;height:13px}
+.hasdrop.alignright .dropdown{left:auto;right:0;transform-origin:top right}
+.hasdrop.wide .dropdown{min-width:520px}
+.hasdrop.wide .dropinner{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.hasdrop.open .dropdown{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+@media(hover:hover) and (min-width:1025px){
+ .hasdrop:hover .dropdown,.hasdrop:focus-within .dropdown{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+ .hasdrop:hover .chev,.hasdrop:focus-within .chev{transform:rotate(225deg) translateY(-1px)}
+ .hasdrop:hover .navdropbtn{background:var(--accent-tint);color:var(--accent-text)}
+}
+.dropdown a{display:block;padding:10px 14px;border-radius:12px;color:var(--label);min-height:44px;
+ transition:background .18s ease,transform .18s ease}
+.dropdown a b{display:block;font-size:var(--text-subhead);font-weight:600;line-height:1.35}
+.dropdown a small{display:block;color:var(--label-2);font-size:var(--text-footnote);line-height:1.4;margin-top:1px}
+.dropdown a:hover,.dropdown a.active{background:var(--accent-tint);text-decoration:none;transform:translateX(3px)}
+.dropdown a:hover b,.dropdown a.active b{color:var(--accent-text)}
+#menuBtn{display:none;align-items:center;gap:9px}
+.burger{display:inline-flex;flex-direction:column;gap:4px;width:18px}
+.burger i{display:block;height:2px;border-radius:2px;background:currentColor;transition:transform .3s cubic-bezier(.32,.72,0,1),opacity .2s}
+#menuBtn[aria-expanded="true"] .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+#menuBtn[aria-expanded="true"] .burger i:nth-child(2){opacity:0}
+#menuBtn[aria-expanded="true"] .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+body.urdu-mode nav#mainNav .navdropbtn span[data-ur]{font-size:1.05rem;line-height:2.1}
+
+/* mobile / tablet: smooth accordion panel, PPSC mobile menu style */
+@media(max-width:1024px){
+ .nav-in{flex-wrap:wrap;padding-top:9px;padding-bottom:9px;gap:8px;min-height:0}
+ #menuBtn{display:inline-flex}
+ #urduBtn{margin-left:auto}
+ nav#mainNav{display:block;width:100%;order:3;flex:none;overflow:hidden;
+  max-height:0;opacity:0;visibility:hidden;padding:0 10px;margin:0;
+  background:var(--bg-cell);border:.5px solid transparent;border-radius:20px;
+  box-shadow:none;transform:translateY(-6px);
+  transition:max-height .45s cubic-bezier(.32,.72,0,1),opacity .3s ease,transform .35s cubic-bezier(.32,.72,0,1),padding .35s ease,visibility .3s}
+ nav#mainNav.open{max-height:calc(100dvh - 84px);overflow-y:auto;opacity:1;visibility:visible;
+  padding:10px;margin-top:4px;border-color:var(--separator);
+  box-shadow:0 18px 44px rgba(0,0,0,.16);transform:translateY(0);
+  -webkit-overflow-scrolling:touch}
+ nav#mainNav .navlink,nav#mainNav .navdropbtn{display:flex;width:100%;justify-content:space-between;
+  padding:4px 16px;font-size:var(--text-body);border-radius:14px;min-height:50px;text-align:left}
+ nav#mainNav .navlink{justify-content:flex-start}
+ .navitem{border-top:.5px solid var(--separator)}
+ .navitem:first-of-type{border-top:0}
+ .dropdown{position:static;min-width:0;max-width:none;width:100%;display:grid;
+  grid-template-rows:0fr;opacity:0;visibility:hidden;pointer-events:none;
+  transform:none;border:0;border-radius:14px;background:var(--bg-grouped);
+  box-shadow:none;padding:0 8px;margin:0;
+  transition:grid-template-rows .38s cubic-bezier(.32,.72,0,1),opacity .28s ease,padding .3s ease,margin .3s ease,visibility .28s}
+ .dropdown::before{display:none}
+ .dropinner{overflow:hidden;min-height:0}
+ .hasdrop.wide .dropdown{min-width:0}
+ .hasdrop.wide .dropinner{display:block}
+ .hasdrop.open .dropdown{grid-template-rows:1fr;opacity:1;visibility:visible;pointer-events:auto;
+  padding:8px;margin:2px 0 10px;transform:none}
+ .dropdown a{padding:10px 14px}
+ .dropdown a:hover{transform:none}
+}
+@media(max-width:480px){
+ nav#mainNav .navlink,nav#mainNav .navdropbtn{padding:4px 13px}
+ .dropdown a small{font-size:.8rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .dropdown,nav#mainNav,.chev,.burger i{transition-duration:.01ms!important}
+}
