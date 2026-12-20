@@ -29,3 +29,46 @@ services:
       - path: /*.html
         name: Cache-Control
         value: public, max-age=3600
+    routes:
+      - type: redirect
+        source: /admin.html
+        destination: /404.html
+      - type: redirect
+        source: /build.py
+        destination: /404.html
+      - type: redirect
+        source: /deploy.py
+        destination: /404.html
+      - type: redirect
+        source: /add_jobs.py
+        destination: /404.html
+      - type: redirect
+        source: /fetch_logos.py
+        destination: /404.html
+      - type: redirect
+        source: /make_og.py
+        destination: /404.html
+      - type: redirect
+        source: /jobs.json
+        destination: /404.html
+      - type: redirect
+        source: /profiles.json
+        destination: /404.html
+      - type: redirect
+        source: /seo-log.md
+        destination: /404.html
+      - type: redirect
+        source: /README.md
+        destination: /404.html
+      - type: redirect
+        source: /indexnow-key.txt
+        destination: /404.html
+      - type: redirect
+        source: /render.yaml
+        destination: /404.html
+      - type: redirect
+        source: /guest-posts/*
+        destination: /404.html
+      - type: redirect
+        source: /backlinks-profiles/*
+        destination: /404.html

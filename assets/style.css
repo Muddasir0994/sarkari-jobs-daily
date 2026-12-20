@@ -605,3 +605,68 @@ body.urdu-mode nav#mainNav .navdropbtn span[data-ur]{font-size:1.05rem;line-heig
 @media(prefers-reduced-motion:reduce){
  .dropdown,nav#mainNav,.chev,.burger i{transition-duration:.01ms!important}
 }
+
+/* Desktop polish 2026-12-20: wider column, compact cards, footer 5 cols, menu till 900 */
+.wrap{max-width:1280px}
+main{max-width:1280px;padding-top:22px}
+.mast-in{padding-top:18px;padding-bottom:16px}
+.brandlogo{width:min(400px,100%)}
+.mastsearch{flex:0 1 470px}
+.mastsearch input{min-width:0;flex:1}
+.introbox{padding:38px 40px 34px}
+.introbox h1{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;margin-bottom:8px}
+.urdu-tagline{font-size:1.35rem;line-height:2.2;margin:2px 0 6px}
+main section.wrap{margin-bottom:18px}
+.boxhead{padding:18px 24px 2px}
+.boxbody{padding:8px 24px 20px}
+.sechead{margin:38px 0 14px}
+.filters{padding:14px 16px;gap:10px}
+.filters select{flex:1 1 150px}
+.filters label{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+@media(min-width:901px){.card{grid-template-columns:84px minmax(0,1fr) 212px;gap:18px;padding:20px 22px 20px 26px;margin-bottom:14px}}
+.cardside{gap:8px}
+.cardside .vacancies,.cardside .lastdate{padding:9px 12px}
+.cardside .btn{width:100%;text-align:center;justify-content:center}
+.cardside .actions{display:flex;align-items:center;gap:16px;margin:2px 0 0}
+.cardmain .meta{margin:8px 0 4px}
+.foot{grid-template-columns:1.7fr .85fr .85fr 1.15fr .95fr;gap:28px}
+.footcol a{min-height:34px;margin:0}
+table td:first-child,table th:first-child{width:250px}
+@media(min-width:901px) and (max-width:1100px){
+ .nav-in{flex-wrap:nowrap;padding-top:0;padding-bottom:0;gap:4px;min-height:52px}
+ nav#mainNav{display:flex;width:auto;order:initial;flex:1;overflow:visible;max-height:none;opacity:1;visibility:visible;padding:0;margin:0;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;flex-direction:row}
+ #menuBtn{display:none}
+ #urduBtn{margin-left:8px}
+ nav#mainNav .navlink,nav#mainNav .navdropbtn{padding:4px 9px;font-size:.95rem;white-space:nowrap;min-height:44px;border-radius:var(--radius-pill)}
+ .card{grid-template-columns:76px minmax(0,1fr) 196px}
+ .foot{grid-template-columns:1.5fr .8fr .8fr 1.1fr .9fr;gap:20px}
+}
+@media(max-width:900px){
+ .foot{grid-template-columns:1fr 1fr}
+ .introbox{padding:26px 18px 22px}
+}
+.cardside{grid-template-columns:minmax(0,1fr)}
+.cardside>*{min-width:0;max-width:100%}
+.cardside .actions{flex-wrap:wrap}
+.cardside .actions .btn{flex:1 1 100%}
+@media(min-width:901px) and (max-width:1100px){
+ #mainNav .navitem{flex:none;width:auto}
+ nav#mainNav .navlink,nav#mainNav .navdropbtn{width:auto;justify-content:center}
+ .mastsearch{flex:0 1 380px}
+ .brandlogo{width:min(340px,100%)}
+}
+@media(min-width:901px) and (max-width:1100px){
+ .dropdown{position:absolute;top:calc(100% + 10px);left:0;min-width:292px;max-width:min(92vw,560px);width:auto;display:block}
+ .dropdown::before{display:block}
+ .hasdrop.alignright .dropdown{left:auto;right:0}
+ .hasdrop.wide .dropdown{min-width:520px}
+ .hasdrop.wide .dropinner{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+ .hasdrop.open .dropdown{padding:0;margin:0}
+}
+.cardside .actions{gap:8px 18px;align-content:start;margin-top:2px}
+.cardside .walink,.cardside .save{margin:0;padding:2px 0}
+.filters select{flex:1 1 118px;font-size:.95rem}
+.quicklinks{line-height:1.9}
+.introbox{padding-bottom:28px}
+@media(min-width:901px) and (max-width:1100px){#mainNav .navitem{border-top:0}}
+@media(max-width:900px){.mastsearch{flex:none;width:100%}}
