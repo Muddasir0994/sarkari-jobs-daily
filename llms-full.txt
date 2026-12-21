@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 115 active listings, 2204+ posts, 23 categories, updated 21 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 118 active listings, 2239+ posts, 23 categories, updated 21 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -7,6 +7,7 @@
 - https://sarkarijobsdaily.live/age-calculator.html
 - https://sarkarijobsdaily.live/age-relaxation-guide.html
 - https://sarkarijobsdaily.live/army-jobs.html
+- https://sarkarijobsdaily.live/asf-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/author.html
 - https://sarkarijobsdaily.live/bank-jobs-pakistan-fresh-graduates.html
 - https://sarkarijobsdaily.live/bank-jobs-pakistan.html
@@ -57,6 +58,7 @@
 - https://sarkarijobsdaily.live/cv-maker.html
 - https://sarkarijobsdaily.live/date-sheet.html
 - https://sarkarijobsdaily.live/disclaimer.html
+- https://sarkarijobsdaily.live/ecp-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/editorial-policy.html
 - https://sarkarijobsdaily.live/education/bachelor.html
 - https://sarkarijobsdaily.live/education/inter.html
@@ -113,6 +115,7 @@
 - https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html
 - https://sarkarijobsdaily.live/job/kohsar-university-murree-imam.html
 - https://sarkarijobsdaily.live/job/kp-police-constable.html
+- https://sarkarijobsdaily.live/job/maryam-nawaz-community-health-inspector-punjab.html
 - https://sarkarijobsdaily.live/job/meezan-assistant-transaction-manager.html
 - https://sarkarijobsdaily.live/job/meezan-bso-batch22.html
 - https://sarkarijobsdaily.live/job/meezan-manager-complaints.html
@@ -142,6 +145,7 @@
 - https://sarkarijobsdaily.live/job/ombudsman-balochistan-4.html
 - https://sarkarijobsdaily.live/job/opf-girls-college-15.html
 - https://sarkarijobsdaily.live/job/p4a-jobs-2026.html
+- https://sarkarijobsdaily.live/job/pakistan-army-lady-cadet-course-lcc-29-captain.html
 - https://sarkarijobsdaily.live/job/pakistan-digital-authority.html
 - https://sarkarijobsdaily.live/job/pakistan-railways-senior-manager.html
 - https://sarkarijobsdaily.live/job/pcb-assistant-coach.html
@@ -173,6 +177,7 @@
 - https://sarkarijobsdaily.live/job/pseb-ic-design-6.html
 - https://sarkarijobsdaily.live/job/psw-karachi-4-posts.html
 - https://sarkarijobsdaily.live/job/punjab-archaeology-10.html
+- https://sarkarijobsdaily.live/job/punjab-counter-narcotics-force-cnf-35-posts.html
 - https://sarkarijobsdaily.live/job/punjab-health-audit-8.html
 - https://sarkarijobsdaily.live/job/punjab-pd-board-4.html
 - https://sarkarijobsdaily.live/job/punjab-police-jobs.html
@@ -200,6 +205,7 @@
 - https://sarkarijobsdaily.live/job/wapda-jobs.html
 - https://sarkarijobsdaily.live/job/wasa-lahore-12.html
 - https://sarkarijobsdaily.live/mcq-practice.html
+- https://sarkarijobsdaily.live/nccia-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/newspaper-jobs.html
 - https://sarkarijobsdaily.live/nts-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/pakistan-govt-job-age-limit.html
@@ -699,6 +705,20 @@
 - Page: https://sarkarijobsdaily.live/job/bank-ajk-48.html
 - Official apply: https://bankajk.com
 - Summary: 48 posts including branch managers, CISO and SME heads, email CV as per advertisement.
+
+### Maryam Nawaz Community Health Inspector Punjab Jobs
+- Organization: Health and Population Department Punjab
+- Category: Health
+- Vacancies: Multiple
+- Qualification: Charge Nurse, Lady Health Visitor, Midwife, Community Midwife ya Family Welfare Worker diploma
+- Location: All districts of Punjab, Punjab
+- Scale: Contract
+- Posted: 21 December 2026
+- Last date: 2026-12-30
+- Source: Health and Population Department Punjab Official Portal
+- Page: https://sarkarijobsdaily.live/job/maryam-nawaz-community-health-inspector-punjab.html
+- Official apply: https://chi.pshealthpunjab.gov.pk
+- Summary: Maryam Nawaz Community Health Services ke tehat Punjab bhar mein Community Health Inspector posts hain. Mahana tankhwah Rs 50,000 hai aur kaam ghar ke qareeb area ya union council mein hoga. Apply sirf official portal chi.pshealthpunjab.gov.pk se online karein, last date 30 December 2026 hai.
 
 ### OEC Abha Saudi Arabia Kitchen Worker and Maintenance Technician Jobs 2026
 - Organization: Overseas Employment Corporation OEC
@@ -1274,6 +1294,20 @@
 - Official apply: https://sindh.gov.pk
 - Summary: 77 sanitary worker posts in Sanghar.
 
+### Punjab Counter Narcotics Force CNF Jobs - 35 Posts
+- Organization: Punjab Counter Narcotics Force
+- Category: Punjab Police
+- Vacancies: 35
+- Qualification: Literate to Intermediate Computer Science
+- Location: Punjab, Punjab
+- Scale: Contract
+- Posted: 21 December 2026
+- Last date: 2027-01-02
+- Source: Punjab Counter Narcotics Force Official Website
+- Page: https://sarkarijobsdaily.live/job/punjab-counter-narcotics-force-cnf-35-posts.html
+- Official apply: https://punjabcnf.gop.pk
+- Summary: Excise, Taxation and Narcotics Control Department Punjab ke tehat Punjab Counter Narcotics Force mein 35 contract posts hain: Junior Computer Operator, Lady Constable, Driver, Naib Qasid, Sanitary Worker aur Cook. Punjab domicile wale umeedwar prescribed form bhar kar dak ya dastii tor par CNF Head Office Lahore bhejein. Applications 2 January 2027 tak pohanch jani chahiyein.
+
 ### KP Police Constable BPS-07 via ETEA
 - Organization: Khyber Pakhtunkhwa Police
 - Category: Punjab Police
@@ -1441,6 +1475,20 @@
 - Page: https://sarkarijobsdaily.live/job/icmdp-project-officer.html
 - Official apply: https://www.icmpd.org/work-with-us/careers
 - Summary: Project Officer Local Professional 2, Islamabad.
+
+### Pakistan Army Lady Cadet Course LCC-29 as Captain
+- Organization: Pakistan Army
+- Category: Army
+- Vacancies: Multiple
+- Qualification: 16 years education: BS English, Software Engineering, AI, Data Sciences, Computer Science, Mass Communication, BBA Finance, Economics, Accounting or Islamic Banking
+- Location: Pakistan, Federal
+- Scale: Captain
+- Posted: 21 December 2026
+- Last date: 2027-01-06
+- Source: Pakistan Army Official Portal joinpakarmy.gov.pk
+- Page: https://sarkarijobsdaily.live/job/pakistan-army-lady-cadet-course-lcc-29-captain.html
+- Official apply: https://www.joinpakarmy.gov.pk
+- Summary: Pakistan Army Lady Cadet Course LCC-29 registration khuli hai. Khawateen graduates Captain ke tor par Army Education Corps, Corps of Signals IT, ISPR aur GL Financial Management categories mein apply kar sakti hain. Registration 7 December 2026 se 6 January 2027 tak official Join Pak Army portal ya qareebi Army Selection and Recruitment Centre se hogi.
 
 ### Secretary BISE Lahore
 - Organization: Punjab Higher Education Department
