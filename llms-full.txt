@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 111 active listings, 2171+ posts, 23 categories, updated 21 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 115 active listings, 2204+ posts, 23 categories, updated 21 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -103,6 +103,7 @@
 - https://sarkarijobsdaily.live/job/federal-education-4.html
 - https://sarkarijobsdaily.live/job/foundation-university-islamabad-software-engineer-accountant.html
 - https://sarkarijobsdaily.live/job/fpsc-latest.html
+- https://sarkarijobsdaily.live/job/fpsc-project-staff-qa-procurement-2.html
 - https://sarkarijobsdaily.live/job/frpmc-karachi-professor.html
 - https://sarkarijobsdaily.live/job/hbl-regional-manager-employee-banking.html
 - https://sarkarijobsdaily.live/job/icmdp-project-officer.html
@@ -153,12 +154,15 @@
 - https://sarkarijobsdaily.live/job/planning-driver-dispatch.html
 - https://sarkarijobsdaily.live/job/planning-office-assistant-4.html
 - https://sarkarijobsdaily.live/job/planning-office-boy-4.html
+- https://sarkarijobsdaily.live/job/planning-research-associate-14.html
+- https://sarkarijobsdaily.live/job/planning-uraan-senior-posts-10.html
 - https://sarkarijobsdaily.live/job/pmdfc-31-posts.html
 - https://sarkarijobsdaily.live/job/pof-hospital-fcps.html
 - https://sarkarijobsdaily.live/job/pphi-sindh-district-manager-project-officer-2026.html
 - https://sarkarijobsdaily.live/job/ppsc-ad-14-2026.html
 - https://sarkarijobsdaily.live/job/ppsc-ad-accounts.html
 - https://sarkarijobsdaily.live/job/ppsc-ad-agriculture-10.html
+- https://sarkarijobsdaily.live/job/ppsc-civil-defence-officer-7.html
 - https://sarkarijobsdaily.live/job/ppsc-deputy-director-stats.html
 - https://sarkarijobsdaily.live/job/ppsc-junior-clerk.html
 - https://sarkarijobsdaily.live/job/ppsc-probation-officer.html
@@ -934,6 +938,48 @@
 - Official apply: https://www.meezanbank.com/careers
 - Summary: Fresh graduates batch, age 28 or less on 31 Dec 2026, 1200 plus branches.
 
+### Civil Defence Officer BS-16 PPSC - 7 Posts
+- Organization: PPSC / Civil Defence Punjab Home Department
+- Category: PPSC
+- Vacancies: 7
+- Qualification: Graduate at least 2nd division
+- Location: Punjab, Punjab
+- Scale: BS-16
+- Posted: 21 December 2026
+- Last date: 2027-01-01
+- Source: Official Portal
+- Page: https://sarkarijobsdaily.live/job/ppsc-civil-defence-officer-7.html
+- Official apply: https://www.ppsc.gop.pk
+- Summary: Civil Defence Officer, Chief Staff Officer and Provincial Rescue Officer contract posts under PPSC Advertisement 14/2026 case 11-RB/2026, age male 21 to 33 female 21 to 36 including relaxation, All Punjab domicile.
+
+### Ministry of Planning Uraan Coordinator and Sector Leads PPS-10 - 10 Posts
+- Organization: Ministry of Planning Development and Special Initiatives
+- Category: National Job Portal
+- Vacancies: 10
+- Qualification: Master or PhD relevant field, senior experience post-wise
+- Location: Islamabad, Federal
+- Scale: PPS-9/10
+- Posted: 21 December 2026
+- Last date: 2027-01-01
+- Source: National Job Portal
+- Page: https://sarkarijobsdaily.live/job/planning-uraan-senior-posts-10.html
+- Official apply: https://njp.gov.pk/jobs/10824
+- Summary: Uraan Coordinator, six Sector Leads, Head Strategic Foresight, Champion of Reforms and Data Analyst contract posts, apply separately on National Job Portal listings 10824 to 10834.
+
+### Ministry of Planning Research Associate PPS-7/8 - 14 Posts
+- Organization: Ministry of Planning Development and Special Initiatives
+- Category: National Job Portal
+- Vacancies: 14
+- Qualification: Bachelor 16 years Economics, Business Administration, Public Policy or related, 3 years research experience
+- Location: Islamabad, Federal
+- Scale: PPS-7/8
+- Posted: 21 December 2026
+- Last date: 2027-01-01
+- Source: National Job Portal
+- Page: https://sarkarijobsdaily.live/job/planning-research-associate-14.html
+- Official apply: https://njp.gov.pk/jobs/10833
+- Summary: Research Associate contract posts under Uraan Pakistan, Ministry of Planning, apply online on National Job Portal listing 10833.
+
 ### PPSC Advertisement 14/2026 - 266 Posts
 - Organization: Punjab Public Service Commission
 - Category: PPSC
@@ -1143,6 +1189,20 @@
 - Page: https://sarkarijobsdaily.live/job/planning-driver-dispatch.html
 - Official apply: https://www.njp.gov.pk
 - Summary: Driver Dispatch Rider contract post PPS-2.
+
+### FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts
+- Organization: Federal Public Service Commission FPSC
+- Category: FPSC
+- Vacancies: 2
+- Qualification: 16 years education relevant field, experience post-wise
+- Location: Islamabad, Federal
+- Scale: PPS-8
+- Posted: 21 December 2026
+- Last date: 2027-01-02
+- Source: Official Portal
+- Page: https://sarkarijobsdaily.live/job/fpsc-project-staff-qa-procurement-2.html
+- Official apply: https://cp.fpsc.gov.pk/gr_one/gr_project
+- Summary: QA Manager and Procurement Inventory Officer contract posts in FPSC digitalization project, re-advertised 18 December 2026, apply online on FPSC project portal within 15 days.
 
 ### Pakistan Single Window PSW Karachi - 4 Posts
 - Organization: Pakistan Single Window
