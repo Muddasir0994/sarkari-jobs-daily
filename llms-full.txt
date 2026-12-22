@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 118 active listings, 2239+ posts, 23 categories, updated 21 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 117 active listings, 2252+ posts, 23 categories, updated 22 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -189,6 +189,7 @@
 - https://sarkarijobsdaily.live/job/samba-bank-branch-manager-2026.html
 - https://sarkarijobsdaily.live/job/siddeeq-public-school-teaching-interns.html
 - https://sarkarijobsdaily.live/job/sindh-wildlife-194.html
+- https://sarkarijobsdaily.live/job/smbbit-karachi-13-posts.html
 - https://sarkarijobsdaily.live/job/spsc-ad-09-2026.html
 - https://sarkarijobsdaily.live/job/spsc-ad-10-2026.html
 - https://sarkarijobsdaily.live/job/tesco-auditor-2.html
@@ -230,34 +231,6 @@
 - https://sarkarijobsdaily.live/tools.html
 
 ## All active jobs with structured facts
-### Bank of Punjab Regional Business Head - Branch Banking
-- Organization: The Bank of Punjab
-- Category: Bank Jobs
-- Vacancies: Multiple
-- Qualification: Minimum Bachelor degree, HEC recognized university
-- Location: Multiple locations, Punjab
-- Scale: Band-5 to Band-3
-- Posted: 20 December 2026
-- Last date: 2026-12-21
-- Source: Bank of Punjab Official Website
-- Page: https://sarkarijobsdaily.live/job/bop-regional-business-head.html
-- Official apply: https://www.rozee.pk/job/jsearch/q/all/fc/1636
-- Summary: The Bank of Punjab Branch Banking Division (Consumer Banking Group) mein Regional Business Head ki posts hain, Band-5 to Band-3, multiple locations. Official BOP website par advertisement verified hai, last date 21 December 2026 hai, apply BOP career portal (Rozee) se online karein.
-
-### HBL Regional Manager Employee Banking South and North
-- Organization: HBL
-- Category: Bank Jobs
-- Vacancies: Multiple
-- Qualification: Bachelor to Master
-- Location: Pakistan, Sindh
-- Scale: Manager band
-- Posted: 19 December 2026
-- Last date: 2026-12-21
-- Source: HBL Careers Portal
-- Page: https://sarkarijobsdaily.live/job/hbl-regional-manager-employee-banking.html
-- Official apply: https://www.hbl.com/careers
-- Summary: Regional Manager Employee Banking posts, South and North regions.
-
 ### Rescue 1122 Security Supervisor and Guard - 32 Posts
 - Organization: Emergency Services Punjab
 - Category: Rescue 1122
@@ -1209,6 +1182,20 @@
 - Page: https://sarkarijobsdaily.live/job/planning-driver-dispatch.html
 - Official apply: https://www.njp.gov.pk
 - Summary: Driver Dispatch Rider contract post PPS-2.
+
+### SMBBIT Karachi Jobs - 13 Posts
+- Organization: Shaheed Mohtarma Benazir Bhutto Institute of Trauma Karachi
+- Category: Health
+- Vacancies: 13
+- Qualification: FCPS, MCPS, MBBS, BS, Diploma, Matric (post-wise, official portal par tafseel)
+- Location: Karachi, Sindh
+- Scale: As per advertisement
+- Posted: 22 December 2026
+- Last date: 2027-01-02
+- Source: Official Portal
+- Page: https://sarkarijobsdaily.live/job/smbbit-karachi-13-posts.html
+- Official apply: https://jobs.smbbit.gos.pk/
+- Summary: SMBBIT Karachi official job portal par 13 open posts: ER Physician, Consultant Anesthetist, Consultant Thoracic Surgery, Specialist Anesthetist, Fellow Vascular Surgery, Fellow Pediatric Surgeon, Resident Medical Officer ICU/Anaesthesia, Senior Manager Quality Management, Anesthesia Technologist, Cardiovascular Technologist, CSSD Technician, Staff Nurse Paeds, Jr Supervisor Housekeeping. Valid PMDC/PNC registration jahan lazmi hai. Online apply official portal se, last date 2 January 2027.
 
 ### FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts
 - Organization: Federal Public Service Commission FPSC
