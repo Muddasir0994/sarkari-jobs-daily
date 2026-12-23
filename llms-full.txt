@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 117 active listings, 2252+ posts, 23 categories, updated 22 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 147 active listings, 2908+ posts, 25 categories, updated 23 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -19,6 +19,7 @@
 - https://sarkarijobsdaily.live/bps-salary-chart.html
 - https://sarkarijobsdaily.live/career-guide.html
 - https://sarkarijobsdaily.live/categories.html
+- https://sarkarijobsdaily.live/category/ajk.html
 - https://sarkarijobsdaily.live/category/army.html
 - https://sarkarijobsdaily.live/category/bank-jobs.html
 - https://sarkarijobsdaily.live/category/education.html
@@ -37,10 +38,11 @@
 - https://sarkarijobsdaily.live/category/private-jobs.html
 - https://sarkarijobsdaily.live/category/private-teaching.html
 - https://sarkarijobsdaily.live/category/punjab-police.html
+- https://sarkarijobsdaily.live/category/punjab.html
 - https://sarkarijobsdaily.live/category/railways.html
 - https://sarkarijobsdaily.live/category/remote-jobs.html
-- https://sarkarijobsdaily.live/category/rescue-1122.html
 - https://sarkarijobsdaily.live/category/sales.html
+- https://sarkarijobsdaily.live/category/sindh.html
 - https://sarkarijobsdaily.live/category/wapda.html
 - https://sarkarijobsdaily.live/city/faisalabad.html
 - https://sarkarijobsdaily.live/city/islamabad.html
@@ -77,14 +79,18 @@
 - https://sarkarijobsdaily.live/job-fraud-safety.html
 - https://sarkarijobsdaily.live/job-verification-policy.html
 - https://sarkarijobsdaily.live/job/ajk-junior-clerk.html
+- https://sarkarijobsdaily.live/job/ajkpsc-ad-03-2026-11-posts.html
 - https://sarkarijobsdaily.live/job/alfalah-branch-manager.html
 - https://sarkarijobsdaily.live/job/alfalah-internship-pwd.html
 - https://sarkarijobsdaily.live/job/alfalah-relationship-executive.html
 - https://sarkarijobsdaily.live/job/alfalah-rm-sales-cards.html
+- https://sarkarijobsdaily.live/job/allied-bank-trainee-officers-gb.html
+- https://sarkarijobsdaily.live/job/apsac-fort-road-rawalpindi-teachers.html
 - https://sarkarijobsdaily.live/job/army-39-tcc.html
 - https://sarkarijobsdaily.live/job/army-603-workshop-19.html
 - https://sarkarijobsdaily.live/job/army-female-doctors-captain.html
 - https://sarkarijobsdaily.live/job/asf-public-school-college-karachi-teachers.html
+- https://sarkarijobsdaily.live/job/balochistan-police-constable-2026.html
 - https://sarkarijobsdaily.live/job/bank-ajk-48.html
 - https://sarkarijobsdaily.live/job/bank-jobs-pakistan.html
 - https://sarkarijobsdaily.live/job/basip-34-posts.html
@@ -93,7 +99,10 @@
 - https://sarkarijobsdaily.live/job/bop-regional-business-head.html
 - https://sarkarijobsdaily.live/job/bpsc-ad-10-2026.html
 - https://sarkarijobsdaily.live/job/cdc-punjab-directors.html
+- https://sarkarijobsdaily.live/job/cdc-punjab-nts-359.html
 - https://sarkarijobsdaily.live/job/chotiari-reservoir-10.html
+- https://sarkarijobsdaily.live/job/city-school-ravi-campus-teachers.html
+- https://sarkarijobsdaily.live/job/dgme-punjab-13-posts.html
 - https://sarkarijobsdaily.live/job/district-courts-benazirabad-37.html
 - https://sarkarijobsdaily.live/job/drugs-testing-labs-59.html
 - https://sarkarijobsdaily.live/job/epccd-green-credit.html
@@ -102,7 +111,10 @@
 - https://sarkarijobsdaily.live/job/faysal-assistant-manager-collection.html
 - https://sarkarijobsdaily.live/job/faysal-manager-transaction-monitoring.html
 - https://sarkarijobsdaily.live/job/faysal-relationship-officer.html
+- https://sarkarijobsdaily.live/job/fbr-customs-balochistan-57.html
 - https://sarkarijobsdaily.live/job/federal-education-4.html
+- https://sarkarijobsdaily.live/job/finance-director-domestic-debt.html
+- https://sarkarijobsdaily.live/job/fmu-faisalabad-14-posts.html
 - https://sarkarijobsdaily.live/job/foundation-university-islamabad-software-engineer-accountant.html
 - https://sarkarijobsdaily.live/job/fpsc-latest.html
 - https://sarkarijobsdaily.live/job/fpsc-project-staff-qa-procurement-2.html
@@ -112,6 +124,7 @@
 - https://sarkarijobsdaily.live/job/ilo-finance-admin-lahore.html
 - https://sarkarijobsdaily.live/job/iom-community-mobilization-consultant.html
 - https://sarkarijobsdaily.live/job/jinnah-cardiology-114.html
+- https://sarkarijobsdaily.live/job/js-bank-customer-service-associate.html
 - https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html
 - https://sarkarijobsdaily.live/job/kohsar-university-murree-imam.html
 - https://sarkarijobsdaily.live/job/kp-police-constable.html
@@ -120,7 +133,9 @@
 - https://sarkarijobsdaily.live/job/meezan-bso-batch22.html
 - https://sarkarijobsdaily.live/job/meezan-manager-complaints.html
 - https://sarkarijobsdaily.live/job/meezan-regional-transaction-manager-multan.html
+- https://sarkarijobsdaily.live/job/minorities-affairs-sindh-25-posts.html
 - https://sarkarijobsdaily.live/job/mohtasib-balochistan-clerk-6.html
+- https://sarkarijobsdaily.live/job/mti-hmc-peshawar-97-posts.html
 - https://sarkarijobsdaily.live/job/mti-nowshera-doctors-nurses.html
 - https://sarkarijobsdaily.live/job/mti-nowshera-it.html
 - https://sarkarijobsdaily.live/job/municipal-corporation-khuzdar-khateeb-pesh-imam.html
@@ -132,12 +147,15 @@
 - https://sarkarijobsdaily.live/job/navy-sailor-a2026.html
 - https://sarkarijobsdaily.live/job/nbp-branch-manager-ogi.html
 - https://sarkarijobsdaily.live/job/nbp-divisional-head-evp.html
+- https://sarkarijobsdaily.live/job/nbp-relationship-manager-housing-sme-ogi.html
 - https://sarkarijobsdaily.live/job/nfa-forensic-analyst.html
+- https://sarkarijobsdaily.live/job/nfa-islamabad-13-posts.html
 - https://sarkarijobsdaily.live/job/nfa-technical-office-assistant.html
 - https://sarkarijobsdaily.live/job/nsic-sargodha-206.html
 - https://sarkarijobsdaily.live/job/nts-own-hiring-5.html
 - https://sarkarijobsdaily.live/job/numl-lahore-admin.html
 - https://sarkarijobsdaily.live/job/oec-abha-saudi-arabia-kitchen-maintenance-2026.html
+- https://sarkarijobsdaily.live/job/oec-bahrain-shipyard-16-posts.html
 - https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html
 - https://sarkarijobsdaily.live/job/oec-doha-qatar-hospitality-jobs-2026.html
 - https://sarkarijobsdaily.live/job/oec-gulf-jobs.html
@@ -145,12 +163,15 @@
 - https://sarkarijobsdaily.live/job/ombudsman-balochistan-4.html
 - https://sarkarijobsdaily.live/job/opf-girls-college-15.html
 - https://sarkarijobsdaily.live/job/p4a-jobs-2026.html
+- https://sarkarijobsdaily.live/job/pahp-senior-research-analyst-2.html
 - https://sarkarijobsdaily.live/job/pakistan-army-lady-cadet-course-lcc-29-captain.html
 - https://sarkarijobsdaily.live/job/pakistan-digital-authority.html
 - https://sarkarijobsdaily.live/job/pakistan-railways-senior-manager.html
 - https://sarkarijobsdaily.live/job/pcb-assistant-coach.html
+- https://sarkarijobsdaily.live/job/pesco-c-level-4-posts.html
 - https://sarkarijobsdaily.live/job/pesco-deputy-manager-legal-2.html
 - https://sarkarijobsdaily.live/job/pesco-managers.html
+- https://sarkarijobsdaily.live/job/phc-pmu-census-contract.html
 - https://sarkarijobsdaily.live/job/phed-benazirabad-21.html
 - https://sarkarijobsdaily.live/job/phed-khairpur-22.html
 - https://sarkarijobsdaily.live/job/piedmc-revenue-officer.html
@@ -158,10 +179,14 @@
 - https://sarkarijobsdaily.live/job/planning-driver-dispatch.html
 - https://sarkarijobsdaily.live/job/planning-office-assistant-4.html
 - https://sarkarijobsdaily.live/job/planning-office-boy-4.html
+- https://sarkarijobsdaily.live/job/planning-projects-wing-4.html
 - https://sarkarijobsdaily.live/job/planning-research-associate-14.html
 - https://sarkarijobsdaily.live/job/planning-uraan-senior-posts-10.html
 - https://sarkarijobsdaily.live/job/pmdfc-31-posts.html
+- https://sarkarijobsdaily.live/job/pmiu-associate-procurement-1.html
+- https://sarkarijobsdaily.live/job/pnsc-karachi-5-posts.html
 - https://sarkarijobsdaily.live/job/pof-hospital-fcps.html
+- https://sarkarijobsdaily.live/job/population-welfare-kp-23-posts-etea.html
 - https://sarkarijobsdaily.live/job/pphi-sindh-district-manager-project-officer-2026.html
 - https://sarkarijobsdaily.live/job/ppsc-ad-14-2026.html
 - https://sarkarijobsdaily.live/job/ppsc-ad-accounts.html
@@ -175,23 +200,31 @@
 - https://sarkarijobsdaily.live/job/private-teaching-portal.html
 - https://sarkarijobsdaily.live/job/psdf-lahore-2.html
 - https://sarkarijobsdaily.live/job/pseb-ic-design-6.html
+- https://sarkarijobsdaily.live/job/pseb-manager-audit-training-6.html
 - https://sarkarijobsdaily.live/job/psw-karachi-4-posts.html
 - https://sarkarijobsdaily.live/job/punjab-archaeology-10.html
+- https://sarkarijobsdaily.live/job/punjab-cnf-it-legal-19.html
 - https://sarkarijobsdaily.live/job/punjab-counter-narcotics-force-cnf-35-posts.html
+- https://sarkarijobsdaily.live/job/punjab-development-program-pmu-9.html
 - https://sarkarijobsdaily.live/job/punjab-health-audit-8.html
 - https://sarkarijobsdaily.live/job/punjab-pd-board-4.html
 - https://sarkarijobsdaily.live/job/punjab-police-jobs.html
 - https://sarkarijobsdaily.live/job/pwca-lahore-7.html
 - https://sarkarijobsdaily.live/job/qims-quetta-11.html
+- https://sarkarijobsdaily.live/job/railways-advisor-it-mp1.html
 - https://sarkarijobsdaily.live/job/railways-revenue-assistant-8.html
 - https://sarkarijobsdaily.live/job/rapiox-remote-qa-intern.html
+- https://sarkarijobsdaily.live/job/redamco-manager-am-marketing-1.html
 - https://sarkarijobsdaily.live/job/rescue-1122-security.html
 - https://sarkarijobsdaily.live/job/samba-bank-branch-manager-2026.html
 - https://sarkarijobsdaily.live/job/siddeeq-public-school-teaching-interns.html
 - https://sarkarijobsdaily.live/job/sindh-wildlife-194.html
+- https://sarkarijobsdaily.live/job/siut-karachi-sukkur-jobs-2026.html
 - https://sarkarijobsdaily.live/job/smbbit-karachi-13-posts.html
+- https://sarkarijobsdaily.live/job/social-welfare-punjab-pmu-11.html
 - https://sarkarijobsdaily.live/job/spsc-ad-09-2026.html
 - https://sarkarijobsdaily.live/job/spsc-ad-10-2026.html
+- https://sarkarijobsdaily.live/job/state-life-actuarial-training-11.html
 - https://sarkarijobsdaily.live/job/tesco-auditor-2.html
 - https://sarkarijobsdaily.live/job/thar-division-74.html
 - https://sarkarijobsdaily.live/job/the-prep-school-female-interns.html
@@ -200,6 +233,7 @@
 - https://sarkarijobsdaily.live/job/ubl-senior-relationship-manager.html
 - https://sarkarijobsdaily.live/job/uet-lahore-22.html
 - https://sarkarijobsdaily.live/job/unicef-senior-consultant-youth-policy.html
+- https://sarkarijobsdaily.live/job/university-narowal-19-posts.html
 - https://sarkarijobsdaily.live/job/university-sargodha-teaching-5.html
 - https://sarkarijobsdaily.live/job/unodc-visibility-consultant.html
 - https://sarkarijobsdaily.live/job/unops-driver-islamabad.html
@@ -231,34 +265,6 @@
 - https://sarkarijobsdaily.live/tools.html
 
 ## All active jobs with structured facts
-### Rescue 1122 Security Supervisor and Guard - 32 Posts
-- Organization: Emergency Services Punjab
-- Category: Rescue 1122
-- Vacancies: 32
-- Qualification: Matric to Intermediate
-- Location: Punjab, Punjab
-- Scale: BPS-01 to BPS-08
-- Posted: 19 December 2026
-- Last date: 2026-12-22
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/rescue-1122-security.html
-- Official apply: https://www.rescue.gov.pk
-- Summary: Security Supervisor BPS-08 and Security Guard BPS-01, Lahore HQ and Academy, via CTS.
-
-### BASIP Bureau of Aircraft Safety - 34 Posts
-- Organization: Ministry of Defence
-- Category: National Job Portal
-- Vacancies: 34
-- Qualification: Graduation / Technical
-- Location: Pakistan, Federal
-- Scale: Regular
-- Posted: 19 December 2026
-- Last date: 2026-12-22
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/basip-34-posts.html
-- Official apply: https://www.ntas.org.pk
-- Summary: 22 technical and 12 non-technical regular posts via NTAS.
-
 ### NTS Own Hiring - 5 Posts
 - Organization: National Testing Service
 - Category: National Job Portal
@@ -385,6 +391,20 @@
 - Official apply: https://www.bankalfalah.com/careers
 - Summary: Branch Manager posts at Bank Alfalah.
 
+### OEC Bahrain Shipyard Jobs - 16 Posts
+- Organization: Overseas Employment Corporation OEC
+- Category: Gulf Jobs
+- Vacancies: 16
+- Qualification: Trade/degree post-wise, Welder 4G, Plater, Pipe Fitter
+- Location: Askar, Bahrain, Gulf
+- Scale: Gulf Work Visa, 2 years renewable contract
+- Posted: 26 November 2026
+- Last date: 2026-12-24
+- Source: OEC Official Portal Advertisement 216
+- Page: https://sarkarijobsdaily.live/job/oec-bahrain-shipyard-16-posts.html
+- Official apply: https://jobs.oec.gov.pk/jobs
+- Summary: OEC Advertisement 216, employer Magnum Shipcare Services Bahrain: 16 posts, 8 roles shipyard/steel fabrication. Salary BHD 80 to 550 per month post-wise, food/call allowance kuch posts par, visa, accommodation aur medical insurance ad ke mutabiq. Apply sirf OEC official portal se, agent ko fee na dein. Last date 24 December 2026, foran apply karein.
+
 ### Warehouse Worker UAE OEC Gulf Job
 - Organization: Overseas Employment Corporation OEC
 - Category: Gulf Jobs
@@ -469,6 +489,20 @@
 - Official apply: https://www.fao.org/employment/en
 - Summary: Water Management Specialist consultant, Multan.
 
+### Finance Division Director Domestic Debt SPPS-II - 1 Post
+- Organization: Finance Division, Debt Management Office
+- Category: National Job Portal
+- Vacancies: 1
+- Qualification: Master Finance/Economics ya CFA/FRM
+- Location: Islamabad, Federal
+- Scale: SPPS-II
+- Posted: 12 December 2026
+- Last date: 2026-12-25
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/finance-director-domestic-debt.html
+- Official apply: https://njp.gov.pk/jobs/10791
+- Summary: Debt Management Office Islamabad mein Director Domestic Debt ki ek contract post. Advertisement PID(I)5266/2026. Apply sirf National Job Portal listing 10791 se, last date 25 December 2026.
+
 ### کوہسار یونیورسٹی مری امام مسجد
 - Organization: Kohsar University Murree
 - Category: Islamic Jobs
@@ -538,6 +572,20 @@
 - Page: https://sarkarijobsdaily.live/job/nfa-technical-office-assistant.html
 - Official apply: https://www.njp.gov.pk/jobs/10785
 - Summary: Technical Office Assistant, 2 plus years experience, age limit 30.
+
+### National Forensics Agency Islamabad Jobs - 13 Posts
+- Organization: National Forensics Agency
+- Category: National Job Portal
+- Vacancies: 13
+- Qualification: Literate/Matric to Master, post-wise
+- Location: Islamabad, Federal
+- Scale: NFAPS-2 to NFAPS-6
+- Posted: 13 December 2026
+- Last date: 2026-12-27
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/nfa-islamabad-13-posts.html
+- Official apply: https://www.njp.gov.pk/jobs/live
+- Summary: National Forensics Agency ki 13 contract posts: Junior Digital Analyst 6, Junior Forensics Analyst 2, Hardware Modification Expert 1, Admin Supervisor 1, Cook 1, Consultant Media/PR 1, Forensic Consultant 1. Advertisement PID(I)5315/26. Apply National Job Portal se, TORs nfa.gov.pk careers par check karein.
 
 ### OEC Doha Qatar Hospitality Jobs Waitress Supervisor Cashier 2026
 - Organization: Overseas Employment Corporation OEC
@@ -651,6 +699,62 @@
 - Official apply: https://jobs.nbp.com.pk
 - Summary: Branch Manager posts, apply online through official recruitment portal.
 
+### FBR Customs Balochistan Quota Jobs - 57 Posts
+- Organization: Federal Board of Revenue, Pakistan Customs
+- Category: National Job Portal
+- Vacancies: 57
+- Qualification: Primary to Bachelor, post-wise
+- Location: Quetta, Taftan, Gwadar, Gadani, Federal
+- Scale: BPS-01 to BPS-14
+- Posted: 5 December 2026
+- Last date: 2026-12-28
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/fbr-customs-balochistan-57.html
+- Official apply: https://www.njp.gov.pk/jobs/live
+- Summary: FBR Customs ki 57 regular posts sirf Balochistan domicile ke liye: Stenotypist 5, Data Entry Operator 2, UDC 4, LDC 9, Wireless Operator 2, Driver 11, Dispatch Rider 1, Naib Qasid 21, Mali 1, Sanitary Worker 1. National Job Portal live listing par last date 28 December 2026 hai, apply se pehle NJP par apni post ki date confirm karein. Har post ke liye alag online application dein.
+
+### Ministry of Planning Projects Wing Jobs - 4 Posts
+- Organization: Ministry of Planning Development and Special Initiatives
+- Category: National Job Portal
+- Vacancies: 4
+- Qualification: Matric to Master, post-wise
+- Location: Islamabad, Federal
+- Scale: PPS-3 to PPS-7
+- Posted: 14 December 2026
+- Last date: 2026-12-28
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/planning-projects-wing-4.html
+- Official apply: https://www.njp.gov.pk/jobs/live
+- Summary: PSDP Monitoring and Evaluation project ke liye Admin Officer PPS-7 ek, Computer Operator PPS-6 do aur LDC PPS-3 ek post hai. Apply National Job Portal aur pc.gov.pk careers se 28 December 2026 tak.
+
+### REDAMCO Manager / AM Marketing Jobs - 1 Post
+- Organization: Railway Estate Development and Marketing Company REDAMCO
+- Category: Railways
+- Vacancies: 1
+- Qualification: Master Marketing Management
+- Location: Islamabad, Federal
+- Scale: RPS-4/5
+- Posted: 13 December 2026
+- Last date: 2026-12-28
+- Source: REDAMCO Official Careers
+- Page: https://sarkarijobsdaily.live/job/redamco-manager-am-marketing-1.html
+- Official apply: https://redamco.com/careers
+- Summary: Ministry of Railways ki state owned company REDAMCO mein Manager / Assistant Manager Marketing ki 1 post, RPS-4/5. CV aur documents post se Manager HR, REDAMCO, 1st Floor Corporate Office, Service Road South, Sector I-11/1 Islamabad bhejein aur email bhi karein jo official careers page par diya hai. Last date 28 December 2026 office hours tak.
+
+### CM Punjab Development Program PMU Jobs - 9 Posts
+- Organization: Program Management Unit, CM Punjab Development Program
+- Category: Punjab
+- Vacancies: 9
+- Qualification: BE/BSc Civil ya 16 years relevant
+- Location: Lahore and project cities Punjab, Punjab
+- Scale: PPS-06 to PPS-11
+- Posted: 10 December 2026
+- Last date: 2026-12-28
+- Source: Official Advertisement IPL-13096
+- Page: https://sarkarijobsdaily.live/job/punjab-development-program-pmu-9.html
+- Official apply: https://jobs.punjab.gov.pk
+- Summary: Punjab Development Program PMU ki 9 contract posts, advertisement IPL-13096, contract 31 December 2027 tak. Deputy Program Director, General Manager Procurement, Assistant Program Director aur baqi posts. Apply sirf Punjab Job Portal se 28 December 2026 tak.
+
 ### Pakistan Digital Authority Senior Roles
 - Organization: Pakistan Digital Authority
 - Category: IT/Software
@@ -692,6 +796,48 @@
 - Page: https://sarkarijobsdaily.live/job/maryam-nawaz-community-health-inspector-punjab.html
 - Official apply: https://chi.pshealthpunjab.gov.pk
 - Summary: Maryam Nawaz Community Health Services ke tehat Punjab bhar mein Community Health Inspector posts hain. Mahana tankhwah Rs 50,000 hai aur kaam ghar ke qareeb area ya union council mein hoga. Apply sirf official portal chi.pshealthpunjab.gov.pk se online karein, last date 30 December 2026 hai.
+
+### Allied Bank Trainee Officers Jobs for Gilgit-Baltistan Graduates
+- Organization: Allied Bank Limited
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: 16 years MBA/Masters ya 4 years Bachelors, CGPA 3.0 ya 80 percent
+- Location: Training Islamabad, posting Karachi, Sindh
+- Scale: Trainee Officer permanent
+- Posted: 17 December 2026
+- Last date: 2026-12-30
+- Source: Allied Bank Official Careers
+- Page: https://sarkarijobsdaily.live/job/allied-bank-trainee-officers-gb.html
+- Official apply: https://careerconnect.abl.com
+- Summary: Allied Bank Trainee Officers sirf Gilgit-Baltistan graduates ke liye. Training Islamabad, posting Karachi, test Islamabad/Gilgit. Apply official Allied Bank career portal se 30 December 2026 tak. Seats announce nahi huin.
+
+### JS Bank Customer Service Associate Jobs
+- Organization: JS Bank Limited
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Bachelors, fresh graduates encouraged
+- Location: Karachi and Lahore Contact Centre, Sindh
+- Scale: As per advertisement
+- Posted: 19 December 2026
+- Last date: 2026-12-30
+- Source: JS Bank Official Career Portal
+- Page: https://sarkarijobsdaily.live/job/js-bank-customer-service-associate.html
+- Official apply: https://js-careerportal.mydecibel.com
+- Summary: JS Bank Customer Service Associate Karachi aur Lahore Contact Centre ke liye, Job ID 1000025 official career portal par. Last date portal par confirm kar ke 30 December 2026 tak apply kar dein. Seats official portal par check karein.
+
+### APSAC Fort Road Rawalpindi Teachers Jobs
+- Organization: Army Public School and College Fort Road Rawalpindi
+- Category: Private Teaching
+- Vacancies: Multiple
+- Qualification: Masters 16-18 years relevant subject
+- Location: Fort Road Rawalpindi, Punjab
+- Scale: Contract ya regular
+- Posted: 11 December 2026
+- Last date: 2026-12-30
+- Source: APSAC Official Portal
+- Page: https://sarkarijobsdaily.live/job/apsac-fort-road-rawalpindi-teachers.html
+- Official apply: https://www.apsacfortroad.edu.pk/jobs/applicants/login
+- Summary: APSAC Fort Road Rawalpindi mein Chemistry, English, Islamiyat, Urdu, Pakistan Studies, Maths, Physics, Computer, Biology, Home Teacher aur Arts teachers chahiyein. Islamiyat teacher ke liye Masters Islamiyat qualification ad ke mutabiq hai. Apply official APSAC portal se 30 December 2026 12 baje dopahar tak. Seats official ad mein check karein.
 
 ### OEC Abha Saudi Arabia Kitchen Worker and Maintenance Technician Jobs 2026
 - Organization: Overseas Employment Corporation OEC
@@ -930,6 +1076,48 @@
 - Page: https://sarkarijobsdaily.live/job/meezan-bso-batch22.html
 - Official apply: https://www.meezanbank.com/careers
 - Summary: Fresh graduates batch, age 28 or less on 31 Dec 2026, 1200 plus branches.
+
+### Pakistan Railways Advisor Information Technology MP-I - 1 Post
+- Organization: Ministry of Railways, Pakistan Railways
+- Category: Railways
+- Vacancies: 1
+- Qualification: PhD ya Master Computer Engineering/IT/CS ya MBA IT
+- Location: Islamabad, Federal
+- Scale: MP-I
+- Posted: 18 December 2026
+- Last date: 2026-12-31
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/railways-advisor-it-mp1.html
+- Official apply: https://www.njp.gov.pk/jobs/10823
+- Summary: Railways digital transformation ke liye Advisor IT MP-I ek contract post, advertisement PID(I)5464/26, NJP listing 10823. National Job Portal par last date 31 December 2026 hai, wahi follow karein.
+
+### DG Monitoring and Evaluation Punjab Jobs - 13 Posts
+- Organization: Directorate General Monitoring and Evaluation Punjab
+- Category: Punjab
+- Vacancies: 13
+- Qualification: Master/BS relevant
+- Location: Lahore, Punjab
+- Scale: PPS-5 to PPS-9
+- Posted: 10 December 2026
+- Last date: 2026-12-31
+- Source: Official Advertisement
+- Page: https://sarkarijobsdaily.live/job/dgme-punjab-13-posts.html
+- Official apply: https://jobs.punjab.gov.pk
+- Summary: DG M&E restructuring project ki 13 contract posts: Database Administrator 1, Deputy Director Project Management 3, Assistant Director 4, Field Assistant 5. Punjab domicile, apply Punjab Job Portal se 31 December 2026 4 baje tak, tafseel dgme.punjab.gov.pk par.
+
+### The City School Ravi Campus Lahore Teachers Jobs
+- Organization: The City School
+- Category: Private Teaching
+- Vacancies: Multiple
+- Qualification: Pre-Junior Masters Education, Junior English Masters/Bachelors English
+- Location: Ravi Campus Lahore, Punjab
+- Scale: As per advertisement
+- Posted: 9 December 2026
+- Last date: 2026-12-31
+- Source: The City School Official Talent Portal
+- Page: https://sarkarijobsdaily.live/job/city-school-ravi-campus-teachers.html
+- Official apply: https://talent.thecityschool.edu.pk/jobs/ZrvjAD-teacher-pre-junior?m=19954
+- Summary: The City School Ravi Campus Lahore: Teacher Pre-Junior aur Teacher Junior English. Minimum 2 years experience, CEFR requirement official page par check karein. Apply official City School talent portal se, last date portal par confirm karein, discovery mein 31 December 2026 hai.
 
 ### Civil Defence Officer BS-16 PPSC - 7 Posts
 - Organization: PPSC / Civil Defence Punjab Home Department
@@ -1295,6 +1483,20 @@
 - Official apply: https://punjabcnf.gop.pk
 - Summary: Excise, Taxation and Narcotics Control Department Punjab ke tehat Punjab Counter Narcotics Force mein 35 contract posts hain: Junior Computer Operator, Lady Constable, Driver, Naib Qasid, Sanitary Worker aur Cook. Punjab domicile wale umeedwar prescribed form bhar kar dak ya dastii tor par CNF Head Office Lahore bhejein. Applications 2 January 2027 tak pohanch jani chahiyein.
 
+### PSEB Manager Audit, Training and Design Support - 6 Posts
+- Organization: Pakistan Software Export Board PSEB
+- Category: National Job Portal
+- Vacancies: 6
+- Qualification: FA to CA/ACCA ya BS/MS Engineering, post-wise
+- Location: Islamabad, Karachi, Lahore, Federal
+- Scale: PPS-4 to PPS-8
+- Posted: 17 December 2026
+- Last date: 2027-01-02
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/pseb-manager-audit-training-6.html
+- Official apply: https://www.njp.gov.pk/jobs/live
+- Summary: PSEB posts: Manager Internal Audit 1, Manager Training/Placements 1, Support Staff 1, Design Support Engineer 3 (NED Karachi, UET Lahore, NUST Islamabad). Apply National Job Portal se 2 January 2027 tak, har post ki age aur experience NJP listing se confirm karein.
+
 ### KP Police Constable BPS-07 via ETEA
 - Organization: Khyber Pakhtunkhwa Police
 - Category: Punjab Police
@@ -1337,6 +1539,20 @@
 - Official apply: https://www.balochistan.gov.pk
 - Summary: Provincial Ombudsman Secretariat posts in Quetta.
 
+### PNSC Karachi Manager and Engineer Jobs - 5 Posts
+- Organization: Pakistan National Shipping Corporation PNSC
+- Category: National Job Portal
+- Vacancies: 5
+- Qualification: Master Mariner, COC ya Master, post-wise
+- Location: Karachi, Federal
+- Scale: Contract, Grade-12 and others
+- Posted: 20 December 2026
+- Last date: 2027-01-03
+- Source: National Job Portal Official
+- Page: https://sarkarijobsdaily.live/job/pnsc-karachi-5-posts.html
+- Official apply: https://www.njp.gov.pk/jobs/live
+- Summary: PNSC ki 5 contract posts: Manager MSSQE, Superintendent Engineer Tanker, Manager Feeder Services, Deputy Manager CPP Tanker/Chartering, Assistant Manager Insurance and Claims. Advertisement PID K.2027/26, NJP listings 10838-10842. Apply pnsc.com.pk ya National Job Portal se.
+
 ### PESCO Manager and Deputy Managers - 3 Posts
 - Organization: Peshawar Electric Supply Company
 - Category: WAPDA
@@ -1378,6 +1594,48 @@
 - Page: https://sarkarijobsdaily.live/job/psdf-lahore-2.html
 - Official apply: https://psdf.org.pk/careers
 - Summary: Specialist Procurement and Management Associate Social Media posts in Lahore.
+
+### PMIU School Education Punjab Associate Procurement - 1 Post
+- Organization: Programme Monitoring and Implementation Unit Punjab
+- Category: Education
+- Vacancies: 1
+- Qualification: Bachelor Engineering, Economics, Business Administration, Supply Chain
+- Location: Lahore, Punjab
+- Scale: Contract
+- Posted: 21 December 2026
+- Last date: 2027-01-04
+- Source: Official Portal jobs.pesrp.edu.pk
+- Page: https://sarkarijobsdaily.live/job/pmiu-associate-procurement-1.html
+- Official apply: https://jobs.pesrp.edu.pk
+- Summary: GRADES-STP project ke liye Associate Procurement ek post, advertisement IPL-13416. Apply sirf jobs.pesrp.edu.pk par 4 January 2027 5 baje tak, CV, degrees, experience certificates aur CNIC ke sath.
+
+### SIUT Karachi and Sukkur Jobs 2026
+- Organization: Sindh Institute of Urology and Transplantation SIUT
+- Category: Health
+- Vacancies: Multiple
+- Qualification: FCPS, MBBS, BScN/diploma Nursing, technician diploma, BS Nutrition
+- Location: Karachi and Sukkur, Sindh
+- Scale: As per advertisement
+- Posted: 20 December 2026
+- Last date: 2027-01-04
+- Source: SIUT Official Careers
+- Page: https://sarkarijobsdaily.live/job/siut-karachi-sukkur-jobs-2026.html
+- Official apply: https://siut.org/join-us/careers
+- Summary: SIUT mein 19 post categories: doctors, nurses, radiology/lab technicians, dietitians aur support staff, Karachi aur Sukkur dono ke liye. Apply official SIUT careers page se ya official ad mein diye gaye HR email se, last date 4 January 2027. Seats official ad mein check karein.
+
+### NBP Relationship Manager Housing and SME OG-II Jobs
+- Organization: National Bank of Pakistan
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Graduation HEC recognized, Masters/AIBP preferred
+- Location: Multiple cities Pakistan, Sindh
+- Scale: OG-II, 3 years renewable contract
+- Posted: 20 December 2026
+- Last date: 2027-01-04
+- Source: Official Advertisement PID(K)2021/26
+- Page: https://sarkarijobsdaily.live/job/nbp-relationship-manager-housing-sme-ogi.html
+- Official apply: https://www.sidathyder.com.pk/careers
+- Summary: NBP Aitemaad Relationship Manager Housing aur SME OG-II posts multiple cities mein. Apply Sidat Hyder careers portal se, last date 4 January 2027. Seats official ad mein check karein.
 
 ### Environment Protection Punjab - 2 Senior Posts
 - Organization: EP&CCD Punjab
@@ -1435,6 +1693,90 @@
 - Official apply: https://health.punjab.gov.pk
 - Summary: 59 posts in Drugs Testing Laboratories Punjab.
 
+### CDC Punjab Medical, Lab and Computer Jobs via NTS - 359 Posts
+- Organization: Health and Population Department Punjab, CDC
+- Category: Health
+- Vacancies: 359
+- Qualification: Intermediate plus diploma to MBBS/Master, post-wise
+- Location: Punjab, Punjab
+- Scale: Contract lump-sum
+- Posted: 20 December 2026
+- Last date: 2027-01-05
+- Source: Official Advertisement IPL-13397
+- Page: https://sarkarijobsdaily.live/job/cdc-punjab-nts-359.html
+- Official apply: https://www.nts.org.pk
+- Summary: CDC Punjab ki 359 contract posts, advertisement IPL-13397, sirf Punjab domicile. Medical Laboratory Technologist 66, Medical Officer PACP 46, Psychologist/VCT Counselor 46, Computer Operator 46, Medical Laboratory Technician 33, Research Associate 23 aur baqi posts official advertisement mein. Apply NTS online form bhar kar printed set courier se NTS Plot 96 Street 4 H-8/1 Islamabad 5 January 2027 tak pohanchana hai. Total posts official ad se dobara confirm karein.
+
+### Social Welfare Punjab PMU Lahore Jobs - 11 Posts
+- Organization: Social Welfare and Bait-ul-Maal Department Punjab
+- Category: Punjab
+- Vacancies: 11
+- Qualification: Bachelor 16 years ya Master relevant
+- Location: Lahore, Punjab
+- Scale: PPS-07 to PPS-11
+- Posted: 20 December 2026
+- Last date: 2027-01-05
+- Source: Official Advertisement IPL-13398
+- Page: https://sarkarijobsdaily.live/job/social-welfare-punjab-pmu-11.html
+- Official apply: https://swd.punjab.gov.pk
+- Summary: Establishment of PMU Lahore project ki 11 contract posts, IPL-13398, project 30 June 2028 tak. Sirf Punjab domicile. Application courier, email ya dastii tor par Deputy Secretary Technical, 12-M Model Town Extension Lahore, 5 January 2027 5 baje tak. Pehle apply karne walon ko dobara apply nahi karna.
+
+### Punjab Affordable Housing Program Senior Research Analysts - 2 Posts
+- Organization: Punjab Affordable Housing Program PAHP
+- Category: Punjab
+- Vacancies: 2
+- Qualification: BSc Civil/Urban Planning, B.Arch ya Master relevant
+- Location: Lahore, Punjab
+- Scale: Contract
+- Posted: 22 December 2026
+- Last date: 2027-01-05
+- Source: Official Advertisement IPL-13469
+- Page: https://sarkarijobsdaily.live/job/pahp-senior-research-analyst-2.html
+- Official apply: https://jobs.punjab.gov.pk
+- Summary: PAHP Lahore mein Senior Research Analyst Housing 1 aur Senior Research Analyst Urban Planning and Policy 1 post, advertisement IPL-13469. TORs PAHP careers page par, apply Punjab Job Portal se 5 January 2027 tak.
+
+### AJKPSC Advertisement 03/2026 Jobs - 11 Posts
+- Organization: Azad Jammu and Kashmir Public Service Commission
+- Category: AJK
+- Vacancies: 11
+- Qualification: MSc/BSc Agriculture, DVM, MS/MPhil Clinical Psychology
+- Location: Muzaffarabad, AJK
+- Scale: BS-16/17
+- Posted: 22 December 2026
+- Last date: 2027-01-05
+- Source: Official Advertisement AJK No. 137N/12/2026
+- Page: https://sarkarijobsdaily.live/job/ajkpsc-ad-03-2026-11-posts.html
+- Official apply: https://www.ajkpsc.gov.pk
+- Summary: AJKPSC Advertisement 03/2026: Agriculture Officer 8, Veterinary Officer 1, Psychologist 1, Lady Manager 1, sab open merit. Sirf First-Class State Subjects of Jammu and Kashmir apply kar sakte hain. Online apply AJKPSC portal se, fee Rs 500 per post PSID, last date 5 January 2027.
+
+### PESCO C-Level Jobs - 4 Posts
+- Organization: Peshawar Electric Supply Company PESCO
+- Category: WAPDA
+- Vacancies: 4
+- Qualification: Professional accountant, LLB, HR/management degree, post-wise
+- Location: Peshawar, KPK
+- Scale: C-Level contract 3 years
+- Posted: 20 December 2026
+- Last date: 2027-01-05
+- Source: Official Advertisement DGPR-111/26-27
+- Page: https://sarkarijobsdaily.live/job/pesco-c-level-4-posts.html
+- Official apply: https://www.pesco.com.pk
+- Summary: PESCO C-Level posts: Chief Financial Officer, Company Secretary, Chief Legal Officer, Chief Human Resource Officer. Form official PESCO website se download kar ke registered post/courier Company Secretary, Room 158, PESCO HQ, WAPDA House, Shami Road Peshawar bhejein. Last date 5 January 2027.
+
+### State Life Actuarial Training Scheme - 11 Posts
+- Organization: State Life Insurance Corporation of Pakistan
+- Category: Internships
+- Vacancies: 11
+- Qualification: Intermediate 75 percent plus 80 percent Maths, ya O/A Level Maths A/B
+- Location: Karachi, Sindh
+- Scale: Training, phir Executive Officer
+- Posted: 20 December 2026
+- Last date: 2027-01-05
+- Source: State Life Official Careers
+- Page: https://sarkarijobsdaily.live/job/state-life-actuarial-training-11.html
+- Official apply: https://www.statelife.com.pk/en/page/career
+- Summary: State Life Actuarial Training Scheme: 2 saal training, Rs 20,000 per month stipend, phir Executive Officer permanent. Form official careers page se download kar ke post se Divisional Head HR and Admin, State Life Building 09, Dr Ziauddin Ahmed Road Karachi bhejein. Official page par last date 5 January 2027 hai.
+
 ### PKLI Institute of Nursing - 14 Posts
 - Organization: Pakistan Kidney and Liver Institute
 - Category: Health
@@ -1476,6 +1818,34 @@
 - Page: https://sarkarijobsdaily.live/job/pakistan-army-lady-cadet-course-lcc-29-captain.html
 - Official apply: https://www.joinpakarmy.gov.pk
 - Summary: Pakistan Army Lady Cadet Course LCC-29 registration khuli hai. Khawateen graduates Captain ke tor par Army Education Corps, Corps of Signals IT, ISPR aur GL Financial Management categories mein apply kar sakti hain. Registration 7 December 2026 se 6 January 2027 tak official Join Pak Army portal ya qareebi Army Selection and Recruitment Centre se hogi.
+
+### Punjab Healthcare Commission PMU and Census Jobs
+- Organization: Punjab Healthcare Commission
+- Category: Health
+- Vacancies: Multiple
+- Qualification: MBBS/BDS, Master Public Health, Statistics, Data Science ya 16 years relevant
+- Location: Lahore and Regional Offices Punjab, Punjab
+- Scale: Fixed-term contract
+- Posted: 20 December 2026
+- Last date: 2027-01-06
+- Source: Official Advertisement IPL-13415
+- Page: https://sarkarijobsdaily.live/job/phc-pmu-census-contract.html
+- Official apply: https://www.phc.org.pk
+- Summary: PHC ki 6 designations fixed-term contract par: Manager PMU, Census Data Manager, Divisional Census Manager, Officer PMU, Field Officer PMU, Census Data Cleaning and QA Officer. Advertisement IPL-13415. Har designation ki seats official ad mein check karein. Apply sirf phc.org.pk se 6 January 2027 tak.
+
+### Minorities Affairs Sindh Jobs - 25 Posts BPS-01 to 04
+- Organization: Directorate of Minorities Affairs Sindh
+- Category: Sindh
+- Vacancies: 25
+- Qualification: Middle to Matric, post-wise
+- Location: Karachi, Hyderabad, Mirpurkhas, Sukkur, Shaheed Benazirabad, Larkana, Sindh
+- Scale: BPS-01 to BPS-04
+- Posted: 20 December 2026
+- Last date: 2027-01-06
+- Source: Official Advertisement INF-KRY No. 5771/26
+- Page: https://sarkarijobsdaily.live/job/minorities-affairs-sindh-25-posts.html
+- Official apply: https://iwork4sindh.com
+- Summary: Dispatch Rider 1, Driver 1, Daftari 1, Naib Qasid 20, Sanitary Worker 2. Quota women 15 percent, minorities 5 percent, disabled 5 percent. Application by post/hand Office of Director Minorities Affairs Sindh, Barrack No. 12, Block 4/A, Sindh Secretariat Karachi. Walk-in interview 19 January 2027.
 
 ### Secretary BISE Lahore
 - Organization: Punjab Higher Education Department
@@ -1547,6 +1917,34 @@
 - Official apply: https://www.njp.gov.pk/jobs/8479
 - Summary: Revenue Assistant contract posts, Matric with 3 years Patwar Course, age 18-25 plus relaxation.
 
+### Punjab Counter Narcotics Force IT AI and Legal Jobs - 19 Posts
+- Organization: Punjab Counter Narcotics Force
+- Category: Punjab Police
+- Vacancies: 19
+- Qualification: 16 years CS/IT/Software Engineering ya LLB
+- Location: Punjab, HQ Lahore, Punjab
+- Scale: Lump-sum contract 3 years
+- Posted: 22 December 2026
+- Last date: 2027-01-08
+- Source: Official Advertisement IPL-13498
+- Page: https://sarkarijobsdaily.live/job/punjab-cnf-it-legal-19.html
+- Official apply: https://punjabcnf.gop.pk
+- Summary: CNF ki alag 19 IT/AI aur Legal contract posts: Deputy Director IT/AI 1, Assistant Director Legal 2, Sub-Inspector IT/AI 16. Advertisement IPL-13498. Punjab domicile lazmi. Printed form post ya dastii tor par HQ CNF 204-A Scotch Corner Upper Mall Lahore pohanchana hai, online apply nahi.
+
+### Faisalabad Medical University Jobs - 14 Posts
+- Organization: Faisalabad Medical University
+- Category: Health
+- Vacancies: 14
+- Qualification: MBBS/BDS postgraduate ya relevant Master
+- Location: Faisalabad, Punjab
+- Scale: BPS-17 to BPS-20
+- Posted: 21 December 2026
+- Last date: 2027-01-08
+- Source: Official Advertisement IPL-13446
+- Page: https://sarkarijobsdaily.live/job/fmu-faisalabad-14-posts.html
+- Official apply: https://www.pmc.edu.pk
+- Summary: FMU ki 14 contract posts ek ek seat: Registrar, Controller of Examination, Professor Medical Education, Assistant/Associate Professor Medical Education aur administrative posts BPS-17 to BPS-19. Advertisement IPL-13446. Prescribed proforma university website se le kar teen sets Registrar Office FMU Faisalabad 8 January 2027 tak pohanchane hain, online apply nahi. Grade official ad se confirm karein.
+
 ### BPSC Advertisement 10/2026 - 102 Posts
 - Organization: Balochistan Public Service Commission
 - Category: FPSC
@@ -1560,6 +1958,20 @@
 - Page: https://sarkarijobsdaily.live/job/bpsc-ad-10-2026.html
 - Official apply: https://bpsc.gob.pk
 - Summary: 102 posts across 16 titles, mostly B-17, apply online only.
+
+### MTI Hayatabad Medical Complex Peshawar Jobs - 97 Posts
+- Organization: MTI Hayatabad Medical Complex and KGMC Peshawar
+- Category: Health
+- Vacancies: 97
+- Qualification: MBBS/FCPS, relevant MSc/BS therapy, post-wise
+- Location: Peshawar, KPK
+- Scale: IPS-08 to IPS-12
+- Posted: 20 December 2026
+- Last date: 2027-01-12
+- Source: Official Advertisement HRD-08/26-27
+- Page: https://sarkarijobsdaily.live/job/mti-hmc-peshawar-97-posts.html
+- Official apply: https://etea.edu.pk
+- Summary: Specialist/Experiential Registrar 12, Medical Officer 12, Receptionist 8 direct route last date 4 January 2027. Therapy posts ETEA se: Behavior Analyst 12, Assistant Behavior Analyst 11, Speech Language Pathologist 11, Senior Occupational Therapist 11, Speech Therapist 10, Occupational Therapist 10, last date 12 January 2027. Advertisement HRD-08/26-27, form official HMC website downloads se confirm karein.
 
 ### Army Female Doctors as Captain GDMO SSRC
 - Organization: Pakistan Army
@@ -1589,6 +2001,34 @@
 - Official apply: mailto:zdilawar@najoomi.ai
 - Summary: Paid remote internship, full-time, CV and GitHub profile email karein.
 
+### DG Population Welfare KP Jobs via ETEA - 23 Posts
+- Organization: Directorate General Population Welfare KP
+- Category: Health
+- Vacancies: 23
+- Qualification: Matric plus FWW Training Course, post-wise
+- Location: Peshawar, KPK
+- Scale: BS-09 and others
+- Posted: 21 December 2026
+- Last date: 2027-01-15
+- Source: Official Advertisement INF(P)5921/26
+- Page: https://sarkarijobsdaily.live/job/population-welfare-kp-23-posts-etea.html
+- Official apply: https://etea.edu.pk
+- Summary: Sab 23 posts minority quota, KP domicile lazmi: Family Welfare Worker 18, Junior Scale Stenographer 2, Statistical Assistant 1, OT Technician 1, Junior Clerk 1. ETEA form 25 December 2026 se khulega, last date 15 January 2027. Pehle ETEA profile aur NADRA e-Sahulat CNIC verification karein.
+
+### Balochistan Police Constable and Lady Constable Jobs BPS-07
+- Organization: Balochistan Police
+- Category: Punjab Police
+- Vacancies: Multiple
+- Qualification: Matric minimum
+- Location: Gwadar, Lasbela, Sibi, Nasirabad, Zhob, Sohbatpur, Balochistan
+- Scale: BPS-07
+- Posted: 20 December 2026
+- Last date: 2027-01-17
+- Source: Official Advertisement PRQ No 3017/19-12-2026
+- Page: https://sarkarijobsdaily.live/job/balochistan-police-constable-2026.html
+- Official apply: https://www.balochistanpolice.gov.pk
+- Summary: Balochistan Police Constable aur Lady Constable BPS-07, sirf 6 zilon ke local/domicile wale apply karein, har candidate apne domicile district ke liye. Form District Police Office se ya official website se le kar Rs 400 physical test fee ke sath DPO mein jama karein. Last date 17 January 2027. Seats official ad mein check karein.
+
 ### Public Health Engineering Khairpur - 22 Posts
 - Organization: PHED Sindh
 - Category: Engineering
@@ -1602,6 +2042,20 @@
 - Page: https://sarkarijobsdaily.live/job/phed-khairpur-22.html
 - Official apply: https://sindh.gov.pk
 - Summary: 22 posts in Public Health Engineering Division Khairpur.
+
+### University of Narowal Jobs - 19 Posts
+- Organization: University of Narowal
+- Category: Education
+- Vacancies: 19
+- Qualification: Master 1st division to PhD, post-wise
+- Location: Narowal, Punjab
+- Scale: BS-20 and BS-17 equivalent
+- Posted: 21 December 2026
+- Last date: 2027-01-18
+- Source: University of Narowal Official Careers
+- Page: https://sarkarijobsdaily.live/job/university-narowal-19-posts.html
+- Official apply: https://uon.edu.pk/University/careers
+- Summary: University of Narowal: Registrar, Treasurer aur Controller of Examinations BS-20, aur Intermediate Section ke liye 16 Associate Lecturer BS-17 equivalent (English, Urdu, Islamic Studies, Chemistry, Physics, Biology, Mathematics, Accounting, Pakistan Studies, Computer Science). Online apply 18 January 2027 tak, hard copy courier se Registrar Office 22 January 2027 4 baje tak.
 
 ### University of Sargodha Teaching Staff - 5 Posts
 - Organization: University of Sargodha

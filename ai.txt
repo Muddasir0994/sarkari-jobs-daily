@@ -1,8 +1,8 @@
 # Sarkari Jobs Daily AI crawler info
 Site: https://sarkarijobsdaily.live/
 Purpose: Latest government, bank and private jobs in Pakistan with official apply links and last dates.
-Updated: 2026-12-22
-Active listings: 117
+Updated: 2026-12-23
+Active listings: 147
 Launched: 2026-12-19
 Founder and editor: M Muddasir Hameed
 Pricing: Free for job seekers, no fee charged by Sarkari Jobs Daily
