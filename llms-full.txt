@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 170 active listings, 3545+ posts, 25 categories, updated 24 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 165 active listings, 3491+ posts, 25 categories, updated 25 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -107,6 +107,7 @@
 - https://sarkarijobsdaily.live/job/chotiari-reservoir-10.html
 - https://sarkarijobsdaily.live/job/city-school-ravi-campus-teachers.html
 - https://sarkarijobsdaily.live/job/cmit-punjab-lahore-5.html
+- https://sarkarijobsdaily.live/job/comsats-university-71-posts.html
 - https://sarkarijobsdaily.live/job/dgme-punjab-13-posts.html
 - https://sarkarijobsdaily.live/job/dho-islamabad-90-posts.html
 - https://sarkarijobsdaily.live/job/district-courts-benazirabad-37.html
@@ -177,8 +178,11 @@
 - https://sarkarijobsdaily.live/job/oec-gulf-jobs.html
 - https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html
 - https://sarkarijobsdaily.live/job/ombudsman-balochistan-4.html
+- https://sarkarijobsdaily.live/job/opf-civil-engineer-internship-2.html
 - https://sarkarijobsdaily.live/job/opf-girls-college-15.html
+- https://sarkarijobsdaily.live/job/opf-internship-overseas-children.html
 - https://sarkarijobsdaily.live/job/p4a-jobs-2026.html
+- https://sarkarijobsdaily.live/job/pafda-lahore-12-posts.html
 - https://sarkarijobsdaily.live/job/pahp-senior-research-analyst-2.html
 - https://sarkarijobsdaily.live/job/pakistan-army-lady-cadet-course-lcc-29-captain.html
 - https://sarkarijobsdaily.live/job/pakistan-digital-authority.html
@@ -292,132 +296,6 @@
 - https://sarkarijobsdaily.live/tools.html
 
 ## All active jobs with structured facts
-### Block Mason Riyadh Saudi Arabia OEC Gulf Job
-- Organization: Overseas Employment Corporation OEC
-- Category: Gulf Jobs
-- Vacancies: 100
-- Qualification: Check official OEC listing
-- Location: Riyadh, Saudi Arabia, Gulf
-- Scale: Gulf Work Visa
-- Posted: 20 December 2026
-- Last date: 2026-12-24
-- Source: OEC Official Portal jobs.oec.gov.pk
-- Page: https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html
-- Official apply: https://jobs.oec.gov.pk
-- Summary: OEC official portal par Riyadh Saudi Arabia ke liye Block Mason ki 100 posts hain, salary SAR 1,050 mahana, closing 24 December 2026. Apply sirf official OEC portal se karein, kisi agent ko paisay na dein, pehle demand aur licence verify karein.
-
-### WASA Lahore - 12 Posts
-- Organization: Water and Sanitation Agency Lahore
-- Category: Engineering
-- Vacancies: 12
-- Qualification: Engineering / Graduation
-- Location: Punjab, Punjab
-- Scale: Contract
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/wasa-lahore-12.html
-- Official apply: https://wasa.punjab.gov.pk
-- Summary: Project Directors, Specialists, Sub Engineers, CAD/GIS Operators.
-
-### QIMS Quetta Finance, Admin and Technical Staff - 11 Posts
-- Organization: Quetta Institute of Medical Sciences
-- Category: Health
-- Vacancies: 11
-- Qualification: Bachelor to Master
-- Location: Quetta, Balochistan
-- Scale: As per ad
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: Daily Jang 19 Dec
-- Page: https://sarkarijobsdaily.live/job/qims-quetta-11.html
-- Official apply: https://qims.edu.pk
-- Summary: Finance, admin and technical staff posts in Quetta, newspaper advertisement 19 December 2026.
-
-### UBL Branch Manager Branch Banking
-- Organization: United Bank Limited
-- Category: Bank Jobs
-- Vacancies: Multiple
-- Qualification: Bachelor to Master
-- Location: Pakistan, Sindh
-- Scale: Manager band
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: UBL Careers Portal
-- Page: https://sarkarijobsdaily.live/job/ubl-branch-manager.html
-- Official apply: https://www.ubldigital.com/careers
-- Summary: Branch Manager posts in UBL Branch Banking.
-
-### UBL Senior Relationship Manager Branch Banking
-- Organization: United Bank Limited
-- Category: Sales
-- Vacancies: Multiple
-- Qualification: Bachelor
-- Location: Pakistan, Punjab
-- Scale: Manager band
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: UBL Careers Portal
-- Page: https://sarkarijobsdaily.live/job/ubl-senior-relationship-manager.html
-- Official apply: https://www.ubldigital.com/careers
-- Summary: Senior Relationship Manager posts, branch banking sales.
-
-### UBL ITG Data Analysts, Data Engineers and Data Scientists
-- Organization: United Bank Limited
-- Category: IT/Software
-- Vacancies: Multiple
-- Qualification: Bachelor IT
-- Location: Pakistan, Sindh
-- Scale: Per post
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: UBL Careers Portal
-- Page: https://sarkarijobsdaily.live/job/ubl-it-data-roles.html
-- Official apply: https://www.ubldigital.com/careers
-- Summary: Multiple IT Group BI and Data roles, apply on UBL portal.
-
-### Bank Alfalah Branch Manager
-- Organization: Bank Alfalah
-- Category: Bank Jobs
-- Vacancies: Multiple
-- Qualification: Bachelor to Master
-- Location: Pakistan, Punjab
-- Scale: Manager band
-- Posted: 19 December 2026
-- Last date: 2026-12-24
-- Source: Alfalah Careers Portal
-- Page: https://sarkarijobsdaily.live/job/alfalah-branch-manager.html
-- Official apply: https://www.bankalfalah.com/careers
-- Summary: Branch Manager posts at Bank Alfalah.
-
-### OEC Bahrain Shipyard Jobs - 16 Posts
-- Organization: Overseas Employment Corporation OEC
-- Category: Gulf Jobs
-- Vacancies: 16
-- Qualification: Trade/degree post-wise, Welder 4G, Plater, Pipe Fitter
-- Location: Askar, Bahrain, Gulf
-- Scale: Gulf Work Visa, 2 years renewable contract
-- Posted: 26 November 2026
-- Last date: 2026-12-24
-- Source: OEC Official Portal Advertisement 216
-- Page: https://sarkarijobsdaily.live/job/oec-bahrain-shipyard-16-posts.html
-- Official apply: https://jobs.oec.gov.pk/jobs
-- Summary: OEC Advertisement 216, employer Magnum Shipcare Services Bahrain: 16 posts, 8 roles shipyard/steel fabrication. Salary BHD 80 to 550 per month post-wise, food/call allowance kuch posts par, visa, accommodation aur medical insurance ad ke mutabiq. Apply sirf OEC official portal se, agent ko fee na dein. Last date 24 December 2026, foran apply karein.
-
-### Adabistan-e-Soophia School Lahore Teachers Jobs
-- Organization: Adabistan-e-Soophia School Lahore
-- Category: Private Teaching
-- Vacancies: Multiple
-- Qualification: Master relevant subject
-- Location: Mozang Chungi, Lahore, Punjab
-- Scale: As per advertisement
-- Posted: 20 December 2026
-- Last date: 2026-12-24
-- Source: Official Advertisement, Daily Jang 20 Dec 2026
-- Page: https://sarkarijobsdaily.live/job/adabistan-soophia-lahore-teachers.html
-- Official apply: https://aest.edu.pk
-- Summary: Adabistan-e-Soophia School Lahore mein female teachers: English, Urdu, Islamiyat/Arabic, Nazra and Tajweed, Urdu Cambridge, Fine Arts, aur male Driver aur Composer chahiyein. CV email career@aest.edu.pk par ya school reception par haath se dein. Last date aaj 24 December 2026 hai, foran apply karein. Seats official advertisement mein check karein.
-
 ### Warehouse Worker UAE OEC Gulf Job
 - Organization: Overseas Employment Corporation OEC
 - Category: Gulf Jobs
@@ -571,6 +449,20 @@
 - Page: https://sarkarijobsdaily.live/job/sindh-police-security-unit-9.html
 - Official apply: https://sindhpolice.gov.pk
 - Summary: Sindh Police Security Unit Karachi ki 9 posts: Cook 3, Naib Qasid 4, Sanitary Worker 2, sab BPS-01. Sindh domicile lazmi. Plain paper application documents ke sath Office of DIG Police South Zone Karachi mein advertisement ke 7 din ke andar haath se dein, safe last date 26 December 2026 rakhein. Advertisement INF-KRY 5745/26.
+
+### COMSATS University Lecturer and Staff Jobs - 71 Posts
+- Organization: COMSATS University Islamabad CUI
+- Category: Education
+- Vacancies: 71
+- Qualification: Post and campus wise criteria, official portal listing mein check karein
+- Location: Islamabad, Lahore, Sahiwal, Wah, Attock, Vehari, Abbottabad, Federal
+- Scale: Lecturer OG-I and contract grades
+- Posted: 12 December 2026
+- Last date: 2026-12-26
+- Source: COMSATS Official Careers Portal, PID(I) 5279/26
+- Page: https://sarkarijobsdaily.live/job/comsats-university-71-posts.html
+- Official apply: https://careers.comsats.edu.pk
+- Summary: COMSATS University ki 71 open merit contract posts: Lecturer OG-I 58 aur 13 staff posts jin mein Medical Officer, Treasurer posts, Senior Engineer, Security Officer, Assistant Manager aur Senior Manager IT shamil hain. Har post aur campus ki alag application aur fee hai. Last date 26 December 2026, foran apply karein. Advertisement PID(I) 5279/26.
 
 ### خواجہ فرید یونیورسٹی اسلامیات وزٹنگ لیکچرر
 - Organization: Khwaja Fareed University KFUEIT
@@ -837,6 +729,20 @@
 - Page: https://sarkarijobsdaily.live/job/punjab-development-program-pmu-9.html
 - Official apply: https://jobs.punjab.gov.pk
 - Summary: Punjab Development Program PMU ki 9 contract posts, advertisement IPL-13096, contract 31 December 2027 tak. Deputy Program Director, General Manager Procurement, Assistant Program Director aur baqi posts. Apply sirf Punjab Job Portal se 28 December 2026 tak.
+
+### OPF Civil Engineer Internship Islamabad - 2 Posts
+- Organization: Overseas Pakistanis Foundation OPF
+- Category: Internships
+- Vacancies: 2
+- Qualification: BSc Civil Engineering or BE Civil Engineering
+- Location: OPF Head Office, Islamabad, Federal
+- Scale: Internship, monthly stipend
+- Posted: 24 December 2026
+- Last date: 2026-12-29
+- Source: OPF Official Website
+- Page: https://sarkarijobsdaily.live/job/opf-civil-engineer-internship-2.html
+- Official apply: https://forms.gle/cxJsLdeeUKkVbaQV8
+- Summary: OPF Head Office Islamabad mein fresh civil engineers ke liye 6 mah ki internship, 2 posts, performance par extension mumkin hai. Jo pehle OPF internship kar chuka hai wo dobara apply nahi kar sakta. Interview ke liye sirf Islamabad/Rawalpindi residents bulaye jayenge. Last date 29 December 2026.
 
 ### Pakistan Digital Authority Senior Roles
 - Organization: Pakistan Digital Authority
@@ -1229,6 +1135,20 @@
 - Page: https://sarkarijobsdaily.live/job/cmit-punjab-lahore-5.html
 - Official apply: https://punjab.gov.pk
 - Summary: CMIT Central Region Lahore mein daily wages 89 din ke liye Driver 2, Naib Qasid 2 aur Sanitary Worker 1 post. Plain paper application photo aur attested CNIC, domicile, certificates ke sath Directorate General CMIT office, Gate No 12 Hockey Stadium Lahore mein office hours mein 31 December 2026 tak dein. Advertisement IPL-13572.
+
+### OPF Internship Program for Children of Overseas Pakistanis
+- Organization: Overseas Pakistanis Foundation OPF
+- Category: Internships
+- Vacancies: Multiple
+- Qualification: Fresh graduate/postgraduate, 14, 16 or 17+ years education, CGPA 2.7 or 60 percent
+- Location: OPF Head Office Islamabad and Regional Offices, Federal
+- Scale: Internship, monthly stipend
+- Posted: 24 December 2026
+- Last date: 2026-12-31
+- Source: OPF Official Website
+- Page: https://sarkarijobsdaily.live/job/opf-internship-overseas-children.html
+- Official apply: https://forms.gle/VcND6es8KrqkJwJeA
+- Summary: Sirf overseas Pakistanis ke bachon ke liye 6 mah ki internship, performance par zyada se zyada 2 saal tak barh sakti hai. Disciplines: Management, IT, Law, Finance, Accounting, Audit, Economics, Social Sciences, Journalism, Engineering. Internship ke baad job offer nahi hogi aur online application ke ilawa koi application qabool nahi. Last date 31 December 2026. Seats official page par check karein.
 
 ### Civil Defence Officer BS-16 PPSC - 7 Posts
 - Organization: PPSC / Civil Defence Punjab Home Department
@@ -2307,6 +2227,20 @@
 - Page: https://sarkarijobsdaily.live/job/population-welfare-kp-23-posts-etea.html
 - Official apply: https://etea.edu.pk
 - Summary: Sab 23 posts minority quota, KP domicile lazmi: Family Welfare Worker 18, Junior Scale Stenographer 2, Statistical Assistant 1, OT Technician 1, Junior Clerk 1. ETEA form 25 December 2026 se khulega, last date 15 January 2027. Pehle ETEA profile aur NADRA e-Sahulat CNIC verification karein.
+
+### PAFDA Lahore Management and Scientific Jobs - 12 Posts
+- Organization: Punjab Agriculture, Food and Drug Authority PAFDA, Home Department Punjab
+- Category: Punjab
+- Vacancies: 12
+- Qualification: Post-wise prescribed qualification, official careers page par check karein
+- Location: Punjab Science Enclave, Multan Road, Lahore, Punjab
+- Scale: Contract 3 years extendable
+- Posted: 24 December 2026
+- Last date: 2027-01-15
+- Source: PAFDA Official Careers, IPL-13567
+- Page: https://sarkarijobsdaily.live/job/pafda-lahore-12-posts.html
+- Official apply: https://www.pafda.gop.pk/careers
+- Summary: PAFDA Lahore ki 12 senior contract posts: Chief Financial Officer 1, Chief Strategy Officer 1, Senior Technical Manager Medical Devices 1, Vaccine 1, Drug 1, Agriculture Testing Lab 3, Food Testing Lab 2, QA Manager Drug 1, QA Manager Food 1. Sirf online apply official careers page se 15 January 2027 tak, hard copy nahi. Advertisement IPL-13567.
 
 ### Balochistan Police Constable and Lady Constable Jobs BPS-07
 - Organization: Balochistan Police
