@@ -1,5 +1,5 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 165 active listings, 3491+ posts, 25 categories, updated 25 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 169 active listings, 3475+ posts, 25 categories, updated 26 December 2026.
 
 ## Key pages
 - https://sarkarijobsdaily.live/
@@ -79,6 +79,7 @@
 - https://sarkarijobsdaily.live/job-fraud-safety.html
 - https://sarkarijobsdaily.live/job-verification-policy.html
 - https://sarkarijobsdaily.live/job/adabistan-soophia-lahore-teachers.html
+- https://sarkarijobsdaily.live/job/aiou-it-4-posts.html
 - https://sarkarijobsdaily.live/job/ajk-junior-clerk.html
 - https://sarkarijobsdaily.live/job/ajkpsc-ad-03-2026-11-posts.html
 - https://sarkarijobsdaily.live/job/alfalah-branch-manager.html
@@ -86,6 +87,7 @@
 - https://sarkarijobsdaily.live/job/alfalah-relationship-executive.html
 - https://sarkarijobsdaily.live/job/alfalah-rm-sales-cards.html
 - https://sarkarijobsdaily.live/job/allied-bank-trainee-officers-gb.html
+- https://sarkarijobsdaily.live/job/anti-corruption-kp-4.html
 - https://sarkarijobsdaily.live/job/apsac-fort-road-rawalpindi-teachers.html
 - https://sarkarijobsdaily.live/job/army-39-tcc.html
 - https://sarkarijobsdaily.live/job/army-603-workshop-19.html
@@ -130,13 +132,18 @@
 - https://sarkarijobsdaily.live/job/gcwus-sialkot-non-teaching.html
 - https://sarkarijobsdaily.live/job/ghazi-university-faculty-81.html
 - https://sarkarijobsdaily.live/job/ghazi-university-non-teaching-34.html
+- https://sarkarijobsdaily.live/job/hbl-corporate-trainee.html
+- https://sarkarijobsdaily.live/job/hbl-infosec-trainee.html
 - https://sarkarijobsdaily.live/job/hbl-regional-manager-employee-banking.html
+- https://sarkarijobsdaily.live/job/hbl-tech-trainee-ai.html
+- https://sarkarijobsdaily.live/job/hbl-trade-trainee.html
 - https://sarkarijobsdaily.live/job/health-punjab-corporate-finance-9.html
 - https://sarkarijobsdaily.live/job/health-punjab-planning-wing-14.html
 - https://sarkarijobsdaily.live/job/icmdp-project-officer.html
 - https://sarkarijobsdaily.live/job/ignite-assistant-manager-internal-audit.html
 - https://sarkarijobsdaily.live/job/ilo-finance-admin-lahore.html
 - https://sarkarijobsdaily.live/job/iom-community-mobilization-consultant.html
+- https://sarkarijobsdaily.live/job/itu-lahore-38-posts.html
 - https://sarkarijobsdaily.live/job/jinnah-cardiology-114.html
 - https://sarkarijobsdaily.live/job/js-bank-customer-service-associate.html
 - https://sarkarijobsdaily.live/job/kfueit-islamic-studies-visiting-lecturer.html
@@ -176,6 +183,7 @@
 - https://sarkarijobsdaily.live/job/oec-block-mason-riyadh-saudi-arabia.html
 - https://sarkarijobsdaily.live/job/oec-doha-qatar-hospitality-jobs-2026.html
 - https://sarkarijobsdaily.live/job/oec-gulf-jobs.html
+- https://sarkarijobsdaily.live/job/oec-nurse-technician-riyadh-30.html
 - https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html
 - https://sarkarijobsdaily.live/job/ombudsman-balochistan-4.html
 - https://sarkarijobsdaily.live/job/opf-civil-engineer-internship-2.html
@@ -194,6 +202,7 @@
 - https://sarkarijobsdaily.live/job/phc-pmu-census-contract.html
 - https://sarkarijobsdaily.live/job/phed-benazirabad-21.html
 - https://sarkarijobsdaily.live/job/phed-khairpur-22.html
+- https://sarkarijobsdaily.live/job/phsa-upper-chitral-31.html
 - https://sarkarijobsdaily.live/job/piedmc-revenue-officer.html
 - https://sarkarijobsdaily.live/job/pkli-nursing-14.html
 - https://sarkarijobsdaily.live/job/planning-driver-dispatch.html
@@ -252,6 +261,8 @@
 - https://sarkarijobsdaily.live/job/spsc-ad-10-2026.html
 - https://sarkarijobsdaily.live/job/state-life-actuarial-training-11.html
 - https://sarkarijobsdaily.live/job/suthra-punjab-sialkot-9.html
+- https://sarkarijobsdaily.live/job/szic-lecturer-shariah-law-2.html
+- https://sarkarijobsdaily.live/job/szic-visiting-faculty-10.html
 - https://sarkarijobsdaily.live/job/tesco-auditor-2.html
 - https://sarkarijobsdaily.live/job/thar-division-74.html
 - https://sarkarijobsdaily.live/job/the-prep-school-female-interns.html
@@ -266,6 +277,7 @@
 - https://sarkarijobsdaily.live/job/unodc-visibility-consultant.html
 - https://sarkarijobsdaily.live/job/unops-driver-islamabad.html
 - https://sarkarijobsdaily.live/job/unops-hr-senior-assistant-islamabad.html
+- https://sarkarijobsdaily.live/job/unops-procurement-officer-islamabad.html
 - https://sarkarijobsdaily.live/job/wapda-jobs.html
 - https://sarkarijobsdaily.live/job/wasa-lahore-12.html
 - https://sarkarijobsdaily.live/mcq-practice.html
@@ -296,118 +308,6 @@
 - https://sarkarijobsdaily.live/tools.html
 
 ## All active jobs with structured facts
-### Warehouse Worker UAE OEC Gulf Job
-- Organization: Overseas Employment Corporation OEC
-- Category: Gulf Jobs
-- Vacancies: 40
-- Qualification: Check official OEC listing
-- Location: United Arab Emirates, Gulf
-- Scale: Gulf Work Visa
-- Posted: 20 December 2026
-- Last date: 2026-12-25
-- Source: OEC Official Portal jobs.oec.gov.pk
-- Page: https://sarkarijobsdaily.live/job/oec-warehouse-worker-uae.html
-- Official apply: https://jobs.oec.gov.pk
-- Summary: OEC official portal par UAE ke liye Warehouse Worker ki 40 posts hain, salary AED 1,000 mahana, closing 25 December 2026. UAE work visa ke liye Police Character Certificate bhi chahiye hota hai. Apply sirf official OEC portal se karein.
-
-### Pakistan Navy Sailor Batch A-2026
-- Organization: Pakistan Navy
-- Category: Army
-- Vacancies: Multiple
-- Qualification: Matric Science
-- Location: Pakistan, Federal
-- Scale: Sailor
-- Posted: 19 December 2026
-- Last date: 2026-12-25
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/navy-sailor-a2026.html
-- Official apply: https://www.joinpaknavy.gov.pk
-- Summary: Sailor Batch A-2026 registration, apply on official Navy joining site.
-
-### AJK Junior Clerk via NTS - 67 Posts
-- Organization: AJK Government / NTS
-- Category: National Job Portal
-- Vacancies: 67
-- Qualification: Intermediate
-- Location: AJK, AJK
-- Scale: BPS-11
-- Posted: 19 December 2026
-- Last date: 2026-12-25
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/ajk-junior-clerk.html
-- Official apply: https://www.nts.org.pk
-- Summary: Junior Clerk posts through NTS.
-
-### ETEA Torghar Levies Force Posts
-- Organization: KP Government / ETEA
-- Category: Punjab Police
-- Vacancies: 7
-- Qualification: Matric
-- Location: KP, KPK
-- Scale: Levies
-- Posted: 19 December 2026
-- Last date: 2026-12-25
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/etea-levies-torghar.html
-- Official apply: https://etea.edu.pk
-- Summary: Levies Force trades through ETEA.
-
-### Meezan Bank Manager Complaints Service Quality Karachi
-- Organization: Meezan Bank
-- Category: Bank Jobs
-- Vacancies: 1
-- Qualification: Bachelor to Master
-- Location: Karachi, Sindh
-- Scale: Manager band
-- Posted: 19 December 2026
-- Last date: 2026-12-25
-- Source: Meezan Careers Portal
-- Page: https://sarkarijobsdaily.live/job/meezan-manager-complaints.html
-- Official apply: https://www.meezanbank.com/careers
-- Summary: Manager Complaints post at Meezan Bank Head Office Karachi, job 11319.
-
-### FAO Water Management Specialist Multan
-- Organization: FAO Pakistan
-- Category: NGO
-- Vacancies: 1
-- Qualification: Master Agriculture
-- Location: Multan, Punjab
-- Scale: Consultant
-- Posted: 19 December 2026
-- Last date: 2026-12-25
-- Source: UN Careers Listing
-- Page: https://sarkarijobsdaily.live/job/fao-water-management-multan.html
-- Official apply: https://www.fao.org/employment/en
-- Summary: Water Management Specialist consultant, Multan.
-
-### Finance Division Director Domestic Debt SPPS-II - 1 Post
-- Organization: Finance Division, Debt Management Office
-- Category: National Job Portal
-- Vacancies: 1
-- Qualification: Master Finance/Economics ya CFA/FRM
-- Location: Islamabad, Federal
-- Scale: SPPS-II
-- Posted: 12 December 2026
-- Last date: 2026-12-25
-- Source: National Job Portal Official
-- Page: https://sarkarijobsdaily.live/job/finance-director-domestic-debt.html
-- Official apply: https://njp.gov.pk/jobs/10791
-- Summary: Debt Management Office Islamabad mein Director Domestic Debt ki ek contract post. Advertisement PID(I)5266/2026. Apply sirf National Job Portal listing 10791 se, last date 25 December 2026.
-
-### Quetta Green Digital Corridor Jobs - 19 Posts
-- Organization: Science and Information Technology Department Balochistan
-- Category: IT/Software
-- Vacancies: 19
-- Qualification: Post-wise, official portal par check karein
-- Location: Quetta, Balochistan
-- Scale: PPS-01 to PPS-11
-- Posted: 10 December 2026
-- Last date: 2026-12-25
-- Source: Official Advertisement PRQ No 2863/09-12-2026
-- Page: https://sarkarijobsdaily.live/job/quetta-green-digital-corridor-19.html
-- Official apply: https://jobportal.sit.gob.pk/
-- Summary: Science and IT Department Balochistan ke Quetta Green Digital Corridor project ki 19 contract posts, 11 designations PPS-01 to PPS-11. Balochistan domicile lazmi. Online apply official job portal se ya documents Room 27, Block 14 Civil Secretariat Quetta mein dein. Last date 25 December 2026 portal par confirm kar ke foran apply karein.
-
 ### Project Pakistan Winter Internship 2027 at Mubeen High School Lahore
 - Organization: Project Pakistan
 - Category: Internships
@@ -730,6 +630,20 @@
 - Official apply: https://jobs.punjab.gov.pk
 - Summary: Punjab Development Program PMU ki 9 contract posts, advertisement IPL-13096, contract 31 December 2027 tak. Deputy Program Director, General Manager Procurement, Assistant Program Director aur baqi posts. Apply sirf Punjab Job Portal se 28 December 2026 tak.
 
+### PHSA Nursing College Upper Chitral Jobs via ETEA - 31 Posts
+- Organization: Provincial Health Services Academy PHSA, Health Department KP
+- Category: Health
+- Vacancies: 31
+- Qualification: Post-wise qualification official ETEA advertisement ke mutabiq, KP domicile
+- Location: Nursing College Upper Chitral, KPK
+- Scale: BPS-03 to BPS-17
+- Posted: 5 December 2026
+- Last date: 2026-12-28
+- Source: ETEA Official Advertisement Project 910
+- Page: https://sarkarijobsdaily.live/job/phsa-upper-chitral-31.html
+- Official apply: https://etea.online/
+- Summary: Provincial Health Services Academy ke Nursing College Upper Chitral mein 31 posts, 22 categories. Serial 1 to 16 ETEA online apply, serial 17 to 22 PHSA Peshawar office direct. Last date 28 December 2026, foran apply karein.
+
 ### OPF Civil Engineer Internship Islamabad - 2 Posts
 - Organization: Overseas Pakistanis Foundation OPF
 - Category: Internships
@@ -841,6 +755,20 @@
 - Page: https://sarkarijobsdaily.live/job/bahria-karachi-regular-faculty.html
 - Official apply: https://www.bahria.edu.pk/jobs
 - Summary: Bahria University Karachi Campus aur IPP mein regular faculty: Business Studies, Management Studies, Software Engineering, Computer Engineering, Media Studies, Maritime Sciences aur Clinical/Professional Psychology. Sirf online apply Bahria jobs page se 30 December 2026 tak. Seats official advertisement mein check karein.
+
+### Senior Special Judge Anti-Corruption KP Jobs via ETEA - 4 Posts
+- Organization: Senior Special Judge Anti-Corruption Khyber Pakhtunkhwa
+- Category: Judiciary
+- Vacancies: 4
+- Qualification: Post-wise qualification official ETEA advertisement ke mutabiq, KP domicile
+- Location: Peshawar and Bannu, KPK
+- Scale: BPS-14 to BPS-16
+- Posted: 10 December 2026
+- Last date: 2026-12-30
+- Source: ETEA Official Advertisement Project 913
+- Page: https://sarkarijobsdaily.live/job/anti-corruption-kp-4.html
+- Official apply: https://etea.online/
+- Summary: Anti-Corruption Courts KP ki 4 posts: Stenographer 1, Computer Operator 2 aur Naib Qasid 1, Peshawar aur Bannu. ETEA online apply karein, last date 30 December 2026.
 
 ### OEC Abha Saudi Arabia Kitchen Worker and Maintenance Technician Jobs 2026
 - Organization: Overseas Employment Corporation OEC
@@ -1149,6 +1077,20 @@
 - Page: https://sarkarijobsdaily.live/job/opf-internship-overseas-children.html
 - Official apply: https://forms.gle/VcND6es8KrqkJwJeA
 - Summary: Sirf overseas Pakistanis ke bachon ke liye 6 mah ki internship, performance par zyada se zyada 2 saal tak barh sakti hai. Disciplines: Management, IT, Law, Finance, Accounting, Audit, Economics, Social Sciences, Journalism, Engineering. Internship ke baad job offer nahi hogi aur online application ke ilawa koi application qabool nahi. Last date 31 December 2026. Seats official page par check karein.
+
+### Nurse Technician Riyadh Saudi Arabia via OEC - 30 Posts
+- Organization: Overseas Employment Corporation OEC
+- Category: Gulf Jobs
+- Vacancies: 30
+- Qualification: Qualification aur experience official OEC portal listing par check karein
+- Location: Riyadh, Saudi Arabia, Gulf
+- Scale: Contract, Saudi Arabia
+- Posted: 12 November 2026
+- Last date: 2026-12-31
+- Source: OEC Official Jobs Portal, Permission No. 4597195
+- Page: https://sarkarijobsdaily.live/job/oec-nurse-technician-riyadh-30.html
+- Official apply: https://jobs.oec.gov.pk/jobs
+- Summary: Riyadh Saudi Arabia mein Nurse Technician ki 30 posts OEC portal par hain, salary SAR 3,500 to 4,000 monthly. BEOE Permission No. 4597195, agency Pak Bolan International OEP Licence 0284/RWP. OEC portal par login kar ke apply karein, last date 31 December 2026. Kisi agent ko official fee ke ilawa paisay na dein.
 
 ### Civil Defence Officer BS-16 PPSC - 7 Posts
 - Organization: PPSC / Civil Defence Punjab Home Department
@@ -1598,6 +1540,20 @@
 - Official apply: https://punjabcnf.gop.pk
 - Summary: CNF ki alag 19 IT/AI aur Legal contract posts: Deputy Director IT/AI 1, Assistant Director Legal 2, Sub-Inspector IT/AI 16. Advertisement IPL-13498. Punjab domicile lazmi. Printed form post ya dastii tor par HQ CNF 204-A Scotch Corner Upper Mall Lahore pohanchana hai, online apply nahi.
 
+### UNOPS Procurement Officer Islamabad
+- Organization: UNOPS Pakistan
+- Category: NGO
+- Vacancies: 1
+- Qualification: Bachelor any discipline with 2 years relevant experience, or Master any discipline with 0 years
+- Location: Islamabad, Federal
+- Scale: ICA LICA 8
+- Posted: 16 December 2026
+- Last date: 2027-01-03
+- Source: UNOPS Official Careers
+- Page: https://sarkarijobsdaily.live/job/unops-procurement-officer-islamabad.html
+- Official apply: https://careers.unops.org/careersmarketplace/JobDetail/Procurement-Officer/5660
+- Summary: UNOPS Islamabad mein Procurement Officer ki 1 post, Vacancy ID 5660, ICA LICA 8 level. Official UNOPS careers page se apply karein, closing date 3 January 2027.
+
 ### PESCO Manager and Deputy Managers - 3 Posts
 - Organization: Peshawar Electric Supply Company
 - Category: WAPDA
@@ -1709,6 +1665,20 @@
 - Page: https://sarkarijobsdaily.live/job/sihpp-sindh-consultant-surveillance.html
 - Official apply: https://sihpp.gos.pk/tenders.php
 - Summary: SIHPP Sindh mein Community-Based and Event-Based Disease Surveillance individual consultant ki 1 post. Expression of interest CV ke sath Program Director PMU SIHPP Karachi ko haath, courier ya official email se 4 January 2027 2 baje tak bhejein. TORs official SIHPP website par check karein.
+
+### HBL Tech Trainee AI Programme Karachi
+- Organization: HBL
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Bachelor Computer Science, 16 years education
+- Location: Karachi, Sindh
+- Scale: Trainee Programme
+- Posted: 15 December 2026
+- Last date: 2027-01-04
+- Source: HBL Official Careers Portal
+- Page: https://sarkarijobsdaily.live/job/hbl-tech-trainee-ai.html
+- Official apply: https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31589/
+- Summary: HBL Tech Trainee AI programme Karachi ke liye fresh graduates apply kar sakte hain. Official HBL portal se online apply karein, last date 4 January 2027. Seats official listing par check karein.
 
 ### Environment Protection Punjab - 2 Senior Posts
 - Organization: EP&CCD Punjab
@@ -1990,6 +1960,20 @@
 - Official apply: https://numl.edu.pk/jobs/all
 - Summary: NUML regional campuses ke liye regular staff: Assistant Network Administrator aur Office Assistant BPS-15, UDC BPS-13, LDC, Cashier, Storekeeper, Computer Lab Assistant BPS-11, Electrician aur Carpenter BPS-07, Library Attendant BPS-03. Har category ki seats official advertisement mein check karein. Form NUML jobs page se download kar ke courier se HR Branch, Sector H-9 NUML Islamabad 6 January 2027 tak bhejein, haath ya email se nahi.
 
+### Shaikh Zayed Islamic Centre Visiting Faculty Peshawar - 10 Posts
+- Organization: Shaikh Zayed Islamic Centre, University of Peshawar
+- Category: Islamic Jobs
+- Vacancies: 10
+- Qualification: HEC criteria ke mutabiq relevant qualification, Shariah and Law aur Computer Science
+- Location: Peshawar, KPK
+- Scale: Visiting Faculty
+- Posted: 22 December 2026
+- Last date: 2027-01-06
+- Source: SZIC Official Website
+- Page: https://sarkarijobsdaily.live/job/szic-visiting-faculty-10.html
+- Official apply: https://www.szic.pk/newsdetail.php?id=71
+- Summary: Shaikh Zayed Islamic Centre Peshawar mein Visiting Faculty ki 10 posts: Shariah and Law 6 aur Computer Science 4. Prescribed form official website se le kar hard copy SZIC University of Peshawar jama karayein. Last date 6 January 2027.
+
 ### Secretary BISE Lahore
 - Organization: Punjab Higher Education Department
 - Category: Education
@@ -2045,6 +2029,20 @@
 - Page: https://sarkarijobsdaily.live/job/pser-punjab-4-posts.html
 - Official apply: https://jobs.punjab.gov.pk
 - Summary: PSER Lahore ki 4 project contract posts: Manager Communication PPS-8, Accounts Officer PPS-7, Office Assistant PPS-04, Driver PPS-02. Apply Punjab Job Portal se 7 January 2027 tak, hard copies bhi advertisement ke mutabiq lazmi hain. Advertisement IPL-13432.
+
+### Allama Iqbal Open University AIOU IT Jobs Islamabad - 4 Posts
+- Organization: Allama Iqbal Open University AIOU Islamabad
+- Category: IT/Software
+- Vacancies: 4
+- Qualification: Second class Master degree in Computer Science, Software Engineering, Electrical Engineering, Telecom Engineering or Information Technology, HEC recognized
+- Location: Islamabad, Federal
+- Scale: BPS-17 to BPS-20
+- Posted: 24 December 2026
+- Last date: 2027-01-07
+- Source: AIOU Official Website, Advertisement Dec 2026 ICT Posts
+- Page: https://sarkarijobsdaily.live/job/aiou-it-4-posts.html
+- Official apply: https://www.aiou.edu.pk/jobs
+- Summary: AIOU Islamabad ki 4 IT posts: Director IT BPS-20 1, Deputy Director IT BPS-18 1 aur Assistant Director IT BPS-17 2. Sirf AIOU Job Portal se online apply karein, hard copy qabool nahi. Last date 7 January 2027.
 
 ### P4A Punjab PPP Authority - 67 Posts
 - Organization: Punjab Public Private Partnership Authority
@@ -2130,6 +2128,20 @@
 - Official apply: https://www.uet.edu.pk
 - Summary: UET Lahore mein Workshop Helper ki 5 daily wages posts 89 din ke liye. Plain paper application naam, address, phone, photo aur CNIC copy ke sath Registrar Office UET Lahore 8 January 2027 tak dein. Sirf shortlisted candidates interview ke liye bulaye jayenge.
 
+### HBL Corporate Trainee Programme
+- Organization: HBL
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Bachelor in business studies
+- Location: Karachi and Lahore, official listing check karein, Sindh
+- Scale: Trainee Programme
+- Posted: 15 December 2026
+- Last date: 2027-01-08
+- Source: HBL Official Careers Portal
+- Page: https://sarkarijobsdaily.live/job/hbl-corporate-trainee.html
+- Official apply: https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31872/
+- Summary: HBL Corporate Trainee programme ke liye official HBL portal se online apply karein, last date 8 January 2027. City aur experience ki tafseel official listing par check karein. Seats official listing par check karein.
+
 ### LESCO Lahore ADB Consultant Jobs - 3 Posts
 - Organization: Lahore Electric Supply Company LESCO
 - Category: Engineering
@@ -2143,6 +2155,34 @@
 - Page: https://sarkarijobsdaily.live/job/lesco-adb-consultants-3.html
 - Official apply: https://www.lesco.gov.pk
 - Summary: LESCO ADB-financed Power Distribution Strengthening Project ke liye Power Distribution Systems Expert 2 aur Environment and Social Safeguard Expert 1 consultant posts. Apply sirf ADB Consultant Management System cms.adb.org se 11 January 2027 tak, post ya email se application nahi. Advertisement PID(L)1572/26.
+
+### Information Technology University ITU Lahore Jobs - 38 Posts
+- Organization: Information Technology University ITU Lahore
+- Category: Education
+- Vacancies: 38
+- Qualification: Assistant Professor PhD, Lecturer HEC criteria, baqi posts Master, Graduate, Diploma, Matric ya Literate post-wise
+- Location: Arfa Software Technology Park, Ferozepur Road, Lahore, Punjab
+- Scale: BPS-02 to BPS-19/TTS-19 and lump-sum post-wise
+- Posted: 24 December 2026
+- Last date: 2027-01-11
+- Source: ITU Lahore Official Careers, official advertisement PDF
+- Page: https://sarkarijobsdaily.live/job/itu-lahore-38-posts.html
+- Official apply: https://itu.edu.pk/careers/
+- Summary: ITU Lahore ki 38 fixed posts: Assistant Professor 10, Lecturer or Teaching Fellow 9, Lab Engineer 2, Lab Instructor 4, Program Officer 2, Assistant Security Officer 1, Office Assistant 1, Sub-Engineer 1, Assistant Estate Officer 1, Security Guard 1, Dispatch Rider 1, Sanitary Worker 1 aur funded project Research Associate 4. Visiting Faculty aur Spring 2027 Teaching Assistant multiple is ke ilawa hain. Official careers page se online apply karein, last date 11 January 2027.
+
+### Shaikh Zayed Islamic Centre Lecturer Shariah and Law - 2 Posts
+- Organization: Shaikh Zayed Islamic Centre, University of Peshawar
+- Category: Islamic Jobs
+- Vacancies: 2
+- Qualification: HEC criteria ke mutabiq Shariah and Law qualification
+- Location: Peshawar, KPK
+- Scale: BPS-18 contract
+- Posted: 25 December 2026
+- Last date: 2027-01-11
+- Source: SZIC Official Website
+- Page: https://sarkarijobsdaily.live/job/szic-lecturer-shariah-law-2.html
+- Official apply: https://www.szic.pk/newsdetail.php?id=72
+- Summary: Shaikh Zayed Islamic Centre Peshawar mein Lecturer in Shariah and Law BPS-18 contract ki 2 posts. Prescribed form aur attested documents by hand ya courier bhejein, online ya email apply nahi. Applications 11 January 2027 tak pohanchni chahiyein.
 
 ### BPSC Advertisement 10/2026 - 102 Posts
 - Organization: Balochistan Public Service Commission
@@ -2326,6 +2366,20 @@
 - Official apply: https://www.balochistanpolice.gov.pk
 - Summary: Balochistan Police Coastal Highway N-10 Gwadar ke liye Constable BS-07, sirf retired Pakistan Army personnel aur Balochistan domicile wale apply karein. Form Balochistan Constabulary Quetta office ya official website se le kar Additional IG Police Commandant Balochistan Constabulary Quetta ko 20 January 2027 tak dein. Seats official advertisement PRQ 3021 mein check karein.
 
+### HBL Trade Trainee Programme - Karachi Lahore Sialkot Faisalabad
+- Organization: HBL
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Bachelor Commerce, BBA or related field
+- Location: Karachi, Lahore, Sialkot and Faisalabad, Punjab
+- Scale: Trainee Programme, 6 months
+- Posted: 15 December 2026
+- Last date: 2027-01-20
+- Source: HBL Official Careers Portal
+- Page: https://sarkarijobsdaily.live/job/hbl-trade-trainee.html
+- Official apply: https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31931/
+- Summary: HBL Trade Trainee 6 month programme Karachi, Lahore, Sialkot aur Faisalabad ke liye hai. Fresh graduates official HBL portal se apply karein, last date 20 January 2027. Seats official listing par check karein.
+
 ### Ghazi University Non-Teaching Jobs - 34 Posts
 - Organization: Ghazi University Dera Ghazi Khan
 - Category: Education
@@ -2339,6 +2393,20 @@
 - Page: https://sarkarijobsdaily.live/job/ghazi-university-non-teaching-34.html
 - Official apply: https://www.gudgk.edu.pk/jobs
 - Summary: Ghazi University non-teaching 34 contract posts: Computer Operator 4, Bus Driver 7, Driver LTV 5, Bus Cleaner 7, Junior Clerk 3, Bus Conductor 3, Tractor Driver 2 aur audit posts. Punjab domicile lazmi. Form website ya Registrar Office se le kar 2 sets registered post ya courier se bhejein, last date 22 January 2027. Advertisement IPL-13490.
+
+### HBL InfoSec Trainee Programme Karachi
+- Organization: HBL
+- Category: Bank Jobs
+- Vacancies: Multiple
+- Qualification: Bachelor, preferably Master, in Information Security, Computer Science, IT or Engineering
+- Location: Habib Bank Plaza, Karachi, Sindh
+- Scale: Trainee Programme
+- Posted: 22 December 2026
+- Last date: 2027-01-22
+- Source: HBL Official Careers Portal
+- Page: https://sarkarijobsdaily.live/job/hbl-infosec-trainee.html
+- Official apply: https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/32074/
+- Summary: HBL InfoSec Trainee programme Karachi ke liye hai, fresh se 1 year experience wale apply kar sakte hain. Official HBL portal se online apply karein, last date 22 January 2027. Seats official listing par check karein.
 
 ### Ghazi University Dera Ghazi Khan Faculty Jobs - 81 Posts
 - Organization: Ghazi University Dera Ghazi Khan
