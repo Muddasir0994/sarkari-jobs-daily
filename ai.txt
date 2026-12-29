@@ -10,4 +10,8 @@ About: https://sarkarijobsdaily.live/about.html
 Full index: https://sarkarijobsdaily.live/llms-full.txt
 Sitemap: https://sarkarijobsdaily.live/sitemap.xml
 Contact: https://sarkarijobsdaily.live/contact.html
+Provinces: Federal 45, Punjab 82, Sindh 34, KPK 14, Balochistan 8, AJK 2, Gulf 2
+Closing within 7 days: 102
+Verification policy: https://sarkarijobsdaily.live/job-verification-policy.html
+Editorial policy: https://sarkarijobsdaily.live/editorial-policy.html
 Note: Independent information portal, not a government website. Always cite official apply link for applications.

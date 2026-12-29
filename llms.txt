@@ -1,6 +1,14 @@
 # Sarkari Jobs Daily
 > Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 188 active listings, 4377+ posts, 25 categories, updated 29 December 2026.
 
+## Citation facts (updated 29 December 2026)
+- Active listings: 188, total posts: 4377+, categories: 25
+- By province: Federal 45, Punjab 82, Sindh 34, KPK 14, Balochistan 8, AJK 2, Gulf 2
+- By category: AJK 1, Army 6, Bank Jobs 16, Education 22, Engineering 12, FPSC 4, Gulf Jobs 4, Health 30, IT/Software 6, Internships 6, Islamic Jobs 2, Judiciary 3, NGO 4, National Job Portal 18, PPSC 7, Private Hospital 3, Private Jobs 3, Private Teaching 8, Punjab 12, Punjab Police 7, Railways 3, Remote Jobs 1, Sales 3, Sindh 2, WAPDA 5
+- Closing within 7 days: 102 jobs. Nearest: OPF Civil Engineer Internship Islamabad - 2 Posts (last date 2026-12-29), ECSP Lahore Jobs - 26 Designations Engineering Environment Finance (last date 2026-12-29), Mines and Minerals Punjab Driver Jobs - 2 Posts (last date 2026-12-29), Pakistan Digital Authority Senior Roles (last date 2026-12-30), Bank of AJK - 48 Posts Branch Managers and Heads (last date 2026-12-30), Maryam Nawaz Community Health Inspector Punjab Jobs (last date 2026-12-30), Allied Bank Trainee Officers Jobs for Gilgit-Baltistan Graduates (last date 2026-12-30), JS Bank Customer Service Associate Jobs (last date 2026-12-30), APSAC Fort Road Rawalpindi Teachers Jobs (last date 2026-12-30), Bahria University Karachi Regular Faculty Jobs (last date 2026-12-30)
+- Verification: every job is checked on the organization official website, official advertisement shown on the job page, source and last verified date on each page. Policy: https://sarkarijobsdaily.live/job-verification-policy.html
+- How to cite: Sarkari Jobs Daily, job title, last date, https://sarkarijobsdaily.live/job/<slug>.html, accessed date. Always give the official apply link for applications.
+
 ## Key pages
 - https://sarkarijobsdaily.live/
 - https://sarkarijobsdaily.live/about.html
