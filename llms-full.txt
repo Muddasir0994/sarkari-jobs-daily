@@ -2553,7 +2553,7 @@
 - Category: AJK
 - Vacancies: 34
 - Qualification: Middle, Matric or Intermediate as per post, Matric for ex-service Security Guard, Matric with LTV licence and 3 years for Driver, Matric with trade certificate and 3 years for Electrician and Plumber, first-class State Subject required
-- Location: Muzaffarabad aur AJK districts, district quota, AJK
+- Location: Muzaffarabad and AJK districts, district quota, AJK
 - Scale: BPS-01 to BPS-05, regular
 - Posted: 29 December 2026
 - Last date: 2027-01-13
@@ -2651,7 +2651,7 @@
 - Category: National Job Portal
 - Vacancies: 2
 - Qualification: Project Director Masters 18 years CS/IT, Research Associate minimum 16 years English, Mass Communication, Journalism, Political Science, Sociology or IR
-- Location: Islamabad, posting kahin bhi Pakistan, Federal
+- Location: Islamabad, posting anywhere in Pakistan, Federal
 - Scale: MP-I and BS-17
 - Posted: 26 December 2026
 - Last date: 2027-01-15
@@ -2721,7 +2721,7 @@
 - Category: Education
 - Vacancies: 60
 - Qualification: As per post, Physical Education diploma or certificate for Assistant PTI, Matric to Intermediate range for other posts as given in the advertisement table
-- Location: Centre of Excellence Boys Phoolnagar aur Sarai Mughal, District Kasur, Punjab
+- Location: Centre of Excellence Boys Phoolnagar and Sarai Mughal, District Kasur, Punjab
 - Scale: DS-01 to DS-16, contract
 - Posted: 30 December 2026
 - Last date: 2027-01-15
@@ -3155,8 +3155,8 @@
 - Category: Engineering
 - Vacancies: 4
 - Qualification: Graduate for Social Organizer, preference for Forestry, Botany, Zoology, Sociology or Social Work, 2nd class DAE and AutoCAD for Sub Engineer, male only, KP merged districts domicile
-- Location: North Waziristan, South Waziristan Lower, Kurram aur merged districts, KPK
-- Scale: Social Organizer BPS-16, Sub Engineer BPS-12, project contract June 2028 tak
+- Location: North Waziristan, South Waziristan Lower, Kurram and merged districts, KPK
+- Scale: Social Organizer BPS-16, Sub Engineer BPS-12, project contract until June 2028
 - Posted: 25 December 2026
 - Last date: 2027-01-31
 - Source: Official Advertisement INF(P)5988/26, 25 Dec 2026, ETEA
