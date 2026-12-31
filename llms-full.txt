@@ -1,11 +1,11 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 194 active listings, 12261+ posts, 26 categories, updated 31 December 2026.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 214 active listings, 12632+ posts, 26 categories, updated 31 December 2026.
 
 ## Citation facts (updated 31 December 2026)
-- Active listings: 194, total posts: 12261+, categories: 26
-- By province: Federal 45, Punjab 85, Sindh 36, KPK 14, Balochistan 9, AJK 1, Gulf 3
-- By category: AJK 1, Army 6, Balochistan 1, Bank Jobs 19, Education 22, Engineering 10, FPSC 4, Gulf Jobs 5, Health 31, IT/Software 5, Internships 4, Islamic Jobs 3, Judiciary 2, NGO 3, National Job Portal 19, PPSC 7, Private Hospital 3, Private Jobs 3, Private Teaching 12, Punjab 12, Punjab Police 8, Railways 3, Remote Jobs 1, Sales 3, Sindh 2, WAPDA 5
-- Closing within 7 days: 113 jobs. Nearest: OEC Abha Saudi Arabia Kitchen Worker and Maintenance Technician Jobs 2026 (last date 2026-12-31), PPHI Sindh District Manager and Project Officer Jobs 2026 (last date 2026-12-31), Samba Bank Branch Manager Multiple Cities (last date 2026-12-31), The Prep School Female Teaching Interns Rawalpindi Islamabad (last date 2026-12-31), Siddeeq Public School Teaching Interns Rawalpindi Islamabad (last date 2026-12-31), SPSC Assistant Engineers - 39 Posts (last date 2026-12-31), Punjab Health Internal Audit Wing - 8 Posts (last date 2026-12-31), Punjab Planning and Development Board - 4 Posts (last date 2026-12-31), PCB Assistant Coach Women Team (last date 2026-12-31), Nawaz Sharif Institute of Cardiology Sargodha - 206 Posts (last date 2026-12-31)
+- Active listings: 214, total posts: 12632+, categories: 26
+- By province: Federal 46, Punjab 89, Sindh 41, KPK 16, Balochistan 12, AJK 3, Gulf 6
+- By category: AJK 3, Army 6, Balochistan 1, Bank Jobs 19, Education 26, Engineering 11, FPSC 4, Gulf Jobs 8, Health 35, IT/Software 5, Internships 4, Islamic Jobs 3, Judiciary 3, NGO 3, National Job Portal 20, PPSC 7, Private Hospital 4, Private Jobs 3, Private Teaching 13, Punjab 13, Punjab Police 8, Railways 3, Remote Jobs 1, Sales 3, Sindh 3, WAPDA 5
+- Closing within 7 days: 115 jobs. Nearest: OEC Abha Saudi Arabia Kitchen Worker and Maintenance Technician Jobs 2026 (last date 2026-12-31), PPHI Sindh District Manager and Project Officer Jobs 2026 (last date 2026-12-31), Samba Bank Branch Manager Multiple Cities (last date 2026-12-31), The Prep School Female Teaching Interns Rawalpindi Islamabad (last date 2026-12-31), Siddeeq Public School Teaching Interns Rawalpindi Islamabad (last date 2026-12-31), SPSC Assistant Engineers - 39 Posts (last date 2026-12-31), Punjab Health Internal Audit Wing - 8 Posts (last date 2026-12-31), Punjab Planning and Development Board - 4 Posts (last date 2026-12-31), PCB Assistant Coach Women Team (last date 2026-12-31), Nawaz Sharif Institute of Cardiology Sargodha - 206 Posts (last date 2026-12-31)
 - Verification: every job is checked on the organization official website, official advertisement shown on the job page, source and last verified date on each page. Policy: https://sarkarijobsdaily.live/job-verification-policy.html
 - How to cite: Sarkari Jobs Daily, job title, last date, https://sarkarijobsdaily.live/job/<slug>.html, accessed date. Always give the official apply link for applications.
 
@@ -27,6 +27,7 @@
 - https://sarkarijobsdaily.live/bps-salary-chart.html
 - https://sarkarijobsdaily.live/career-guide.html
 - https://sarkarijobsdaily.live/categories.html
+- https://sarkarijobsdaily.live/category/ajk.html
 - https://sarkarijobsdaily.live/category/army.html
 - https://sarkarijobsdaily.live/category/bank-jobs.html
 - https://sarkarijobsdaily.live/category/education.html
@@ -55,9 +56,12 @@
 - https://sarkarijobsdaily.live/city/dera-ghazi-khan.html
 - https://sarkarijobsdaily.live/city/faisalabad.html
 - https://sarkarijobsdaily.live/city/islamabad.html
+- https://sarkarijobsdaily.live/city/jamshoro.html
+- https://sarkarijobsdaily.live/city/jeddah.html
 - https://sarkarijobsdaily.live/city/karachi.html
 - https://sarkarijobsdaily.live/city/lahore.html
 - https://sarkarijobsdaily.live/city/multan.html
+- https://sarkarijobsdaily.live/city/muzaffarabad.html
 - https://sarkarijobsdaily.live/city/peshawar.html
 - https://sarkarijobsdaily.live/city/quetta.html
 - https://sarkarijobsdaily.live/city/rawalpindi.html
@@ -71,6 +75,7 @@
 - https://sarkarijobsdaily.live/date-sheet.html
 - https://sarkarijobsdaily.live/date/last-sunday.html
 - https://sarkarijobsdaily.live/date/this-sunday.html
+- https://sarkarijobsdaily.live/date/today.html
 - https://sarkarijobsdaily.live/date/yesterday.html
 - https://sarkarijobsdaily.live/disclaimer.html
 - https://sarkarijobsdaily.live/ecp-result-roll-number-slip.html
@@ -91,8 +96,10 @@
 - https://sarkarijobsdaily.live/job-fraud-safety.html
 - https://sarkarijobsdaily.live/job-verification-policy.html
 - https://sarkarijobsdaily.live/job/602-workshop-eme-karachi-22.html
+- https://sarkarijobsdaily.live/job/accountant-general-ajk-34.html
 - https://sarkarijobsdaily.live/job/aiou-it-4-posts.html
 - https://sarkarijobsdaily.live/job/ajkpsc-ad-03-2026-11-posts.html
+- https://sarkarijobsdaily.live/job/aku-chair-anaesthesiology-karachi-1.html
 - https://sarkarijobsdaily.live/job/alfalah-internship-pwd.html
 - https://sarkarijobsdaily.live/job/alfalah-relationship-executive.html
 - https://sarkarijobsdaily.live/job/alfalah-rm-sales-cards.html
@@ -111,6 +118,9 @@
 - https://sarkarijobsdaily.live/job/beaconhouse-bic-lecturer-cs-ai-lahore-1.html
 - https://sarkarijobsdaily.live/job/beaconhouse-bic-lecturer-law-karachi-1.html
 - https://sarkarijobsdaily.live/job/beaconhouse-bic-lecturer-psychology-islamabad-1.html
+- https://sarkarijobsdaily.live/job/beoe-computer-science-specialist-saudi-1.html
+- https://sarkarijobsdaily.live/job/beoe-engineering-draftsman-jeddah-3.html
+- https://sarkarijobsdaily.live/job/beoe-heavy-driver-bahrain-5.html
 - https://sarkarijobsdaily.live/job/beoe-overseas-jobs.html
 - https://sarkarijobsdaily.live/job/bicvd-quetta-240.html
 - https://sarkarijobsdaily.live/job/bise-lahore-secretary.html
@@ -129,9 +139,15 @@
 - https://sarkarijobsdaily.live/job/city-school-ravi-campus-teachers.html
 - https://sarkarijobsdaily.live/job/cmh-lahore-fcps-part-ii-trainee.html
 - https://sarkarijobsdaily.live/job/cmit-punjab-lahore-5.html
+- https://sarkarijobsdaily.live/job/college-education-works-hyderabad-10.html
+- https://sarkarijobsdaily.live/job/daanish-schools-phoolnagar-sarai-mughal-60.html
 - https://sarkarijobsdaily.live/job/dc-sanghar-30.html
+- https://sarkarijobsdaily.live/job/dg-mineral-resources-ajk-8.html
 - https://sarkarijobsdaily.live/job/dgme-punjab-13-posts.html
 - https://sarkarijobsdaily.live/job/dho-islamabad-90-posts.html
+- https://sarkarijobsdaily.live/job/dho-kashmore-149.html
+- https://sarkarijobsdaily.live/job/district-sessions-judge-tank-7.html
+- https://sarkarijobsdaily.live/job/dps-burewala-principal-1.html
 - https://sarkarijobsdaily.live/job/drugs-testing-labs-59.html
 - https://sarkarijobsdaily.live/job/ecp-project-director-research-associate-2.html
 - https://sarkarijobsdaily.live/job/edb-accounts-finance-3.html
@@ -161,10 +177,14 @@
 - https://sarkarijobsdaily.live/job/iph-lahore-assistant-professors-2.html
 - https://sarkarijobsdaily.live/job/ipri-assistant-research-associate-1.html
 - https://sarkarijobsdaily.live/job/itu-lahore-38-posts.html
+- https://sarkarijobsdaily.live/job/joint-hospital-awaran-3.html
 - https://sarkarijobsdaily.live/job/karachi-port-trust-14.html
 - https://sarkarijobsdaily.live/job/kp-police-constable.html
+- https://sarkarijobsdaily.live/job/kp-wildlife-merged-areas-4.html
 - https://sarkarijobsdaily.live/job/lesco-adb-consultants-3.html
 - https://sarkarijobsdaily.live/job/lgs-shahdara-female-principal-1.html
+- https://sarkarijobsdaily.live/job/lumhs-jamshoro-histopathology.html
+- https://sarkarijobsdaily.live/job/lumhs-jamshoro-psychiatry-biochemistry.html
 - https://sarkarijobsdaily.live/job/meezan-bank-email-analyst-karachi.html
 - https://sarkarijobsdaily.live/job/meezan-bso-batch22.html
 - https://sarkarijobsdaily.live/job/minorities-affairs-sindh-25-posts.html
@@ -260,12 +280,14 @@
 - https://sarkarijobsdaily.live/job/siut-karachi-sukkur-jobs-2026.html
 - https://sarkarijobsdaily.live/job/smbbit-karachi-13-posts.html
 - https://sarkarijobsdaily.live/job/smbzan-cardiology-quetta-158.html
+- https://sarkarijobsdaily.live/job/smeda-chief-executive-officer-1.html
 - https://sarkarijobsdaily.live/job/social-welfare-punjab-pmu-11.html
 - https://sarkarijobsdaily.live/job/special-education-faisalabad-5.html
 - https://sarkarijobsdaily.live/job/spsc-ad-10-2026.html
 - https://sarkarijobsdaily.live/job/spu-punjab-police-driver-constable-49.html
 - https://sarkarijobsdaily.live/job/state-life-actuarial-training-11.html
 - https://sarkarijobsdaily.live/job/suthra-punjab-authority-fmo-2305.html
+- https://sarkarijobsdaily.live/job/suthra-punjab-bhakkar-fmo-21.html
 - https://sarkarijobsdaily.live/job/suthra-punjab-okara-fmo-19.html
 - https://sarkarijobsdaily.live/job/suthra-punjab-sialkot-9.html
 - https://sarkarijobsdaily.live/job/szic-lecturer-shariah-law-2.html
@@ -278,7 +300,10 @@
 - https://sarkarijobsdaily.live/job/uet-lahore-22.html
 - https://sarkarijobsdaily.live/job/uet-lahore-workshop-helper-5.html
 - https://sarkarijobsdaily.live/job/university-narowal-19-posts.html
+- https://sarkarijobsdaily.live/job/university-of-balochistan-faculty.html
+- https://sarkarijobsdaily.live/job/university-of-faisalabad-faculty-63.html
 - https://sarkarijobsdaily.live/job/university-of-rasul-medical-faculty-34.html
+- https://sarkarijobsdaily.live/job/university-of-turbat-faculty.html
 - https://sarkarijobsdaily.live/job/university-sargodha-teaching-5.html
 - https://sarkarijobsdaily.live/job/unops-procurement-officer-islamabad.html
 - https://sarkarijobsdaily.live/job/wapda-jobs.html
@@ -294,11 +319,13 @@
 - https://sarkarijobsdaily.live/newspapers.html
 - https://sarkarijobsdaily.live/nts-result-roll-number-slip.html
 - https://sarkarijobsdaily.live/organization/bank-alfalah.html
+- https://sarkarijobsdaily.live/organization/bureau-of-emigration-and-overseas-employment-beoe.html
 - https://sarkarijobsdaily.live/organization/faysal-bank.html
 - https://sarkarijobsdaily.live/organization/ghazi-university-dera-ghazi-khan.html
 - https://sarkarijobsdaily.live/organization/hbl.html
 - https://sarkarijobsdaily.live/organization/health-and-population-department-punjab.html
 - https://sarkarijobsdaily.live/organization/irrigation-department-sindh.html
+- https://sarkarijobsdaily.live/organization/liaquat-university-of-medical-and-health-sciences-jamshoro.html
 - https://sarkarijobsdaily.live/organization/meezan-bank.html
 - https://sarkarijobsdaily.live/organization/ministry-of-planning-development-and-special-initiatives.html
 - https://sarkarijobsdaily.live/organization/ministry-of-planning-development.html
@@ -334,6 +361,7 @@
 - https://sarkarijobsdaily.live/profession/teachers-and-education-jobs.html
 - https://sarkarijobsdaily.live/profession/technical-and-operations-jobs.html
 - https://sarkarijobsdaily.live/professions.html
+- https://sarkarijobsdaily.live/province/ajk.html
 - https://sarkarijobsdaily.live/province/balochistan.html
 - https://sarkarijobsdaily.live/province/federal.html
 - https://sarkarijobsdaily.live/province/gulf.html
@@ -1498,6 +1526,34 @@
 - Official apply: https://www.bop.com.pk/available-jobs
 - Summary: Bank of Punjab requires a Product Manager Affluent for the Digital Banking Group in Lahore. 4 to 7 years of relevant experience is mandatory and maximum age is 55 years. Apply online only through the BOP official available jobs page; the last date is 4 January 2027.
 
+### The University of Faisalabad Faculty Librarian Hostel Warden Jobs - 63 Posts
+- Organization: The University of Faisalabad
+- Category: Private Teaching
+- Vacancies: 63
+- Qualification: Faculty ke liye kam az kam PhD, MS ya MPhil relevant discipline, Librarian ke liye MPhil Library Science
+- Location: Sargodha Road, Faisalabad, Punjab
+- Scale: Professor, Associate Professor, Assistant Professor, Lecturer, Librarian, Hostel Warden Female
+- Posted: 20 December 2026
+- Last date: 2027-01-04
+- Source: The University of Faisalabad Official Careers Portal, deadline 4 Jan 2027
+- Page: https://sarkarijobsdaily.live/job/university-of-faisalabad-faculty-63.html
+- Official apply: https://career.tuf.edu.pk/
+- Summary: The University of Faisalabad ne 63 posts announce ki hain: faculty 57 jin mein Medicine and Allied Health Sciences 12, Information Technology 14, Arts and Social Sciences 10, Management Studies 8, Pharmaceutical Sciences 6, Sciences 4 aur Law 3 hain, is ke ilawa Librarian 3 aur Hostel Warden Female 3 hain. Faculty ke liye PhD, MS ya MPhil lazmi hai, salary qualification aur experience ke mutabiq hai, figure advertisement mein nahi. Apply sirf official careers portal career.tuf.edu.pk par online hai, last date 4 January 2027 hai.
+
+### College Education Works Division Hyderabad Jobs - 10 Posts
+- Organization: College Education Works Division Hyderabad
+- Category: Sindh
+- Vacancies: 10
+- Qualification: Driver aur Plumber Matric kam az kam C grade, licence ya certificate aur 2 saal tajurba, BS-01 posts Middle pass, Hyderabad Division domicile PRC lazmi
+- Location: Hyderabad Division, Sindh, Sindh
+- Scale: BS-01 to BS-04
+- Posted: 20 December 2026
+- Last date: 2027-01-04
+- Source: Official Advertisement INF/KRY 5711/26, Daily Jang Karachi 20 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/college-education-works-hyderabad-10.html
+- Official apply: https://www.iwork4sindh.com
+- Summary: College Education Works Division Hyderabad ne 10 posts announce ki hain: Driver BS-04 2, Plumber BS-04 1, Sanitary Worker 1, Chowkidar 2, Cleaner 1 aur Naib Qasid 3. Umar 18 se 28 saal hai jis par 5 saal relaxation hai, sirf Hyderabad Division domicile aur PRC wale male aur female candidates apply karein. Application by hand ya by post Executive Engineer, Bungalow 204, behind Beaconhouse, Qasimabad No.2, Hyderabad ko bhejein, advertisement ke 15 din ke mutabiq last date 4 January 2027 hai.
+
 ### Environment Protection Punjab - 2 Senior Posts
 - Organization: EP&CCD Punjab
 - Category: National Job Portal
@@ -2086,6 +2142,20 @@
 - Official apply: https://sped.punjab.gov.pk
 - Summary: There are 5 support staff posts for 89 days at Government Special Education Centre Faisalabad: Chowkidar 2, Aya 1, Conductor 1 and Attendant 1. Primary or Middle pass, age 18 to 25 years. Submit the application at the Head Mistress office, Poplar Colony, Faisalabad during office hours; the last date is 8 January 2027 and the interview on 11 January 2027 will be for eligible candidates only. This is not a permanent job.
 
+### District and Sessions Judge Tank Jobs Assistant Computer Operator Stenotypist - 7 Posts ETEA
+- Organization: District and Sessions Judge Tank
+- Category: Judiciary
+- Vacancies: 7
+- Qualification: Assistant Bachelor, Computer Operator MSc CS, BIT ya BCS, Stenotypist Intermediate, English shorthand 50 wpm aur typing 35 wpm, sirf District Tank permanent resident
+- Location: District Tank, Khyber Pakhtunkhwa, KPK
+- Scale: Assistant BPS-16, Computer Operator BPS-16, Stenotypist BPS-14
+- Posted: 8 December 2026
+- Last date: 2027-01-08
+- Source: Official Advertisement INF(P)5764/2026, ETEA Project 911
+- Page: https://sarkarijobsdaily.live/job/district-sessions-judge-tank-7.html
+- Official apply: https://www.etea.edu.pk
+- Summary: District and Sessions Judge Tank ne ETEA Project 911 ke zariye 7 posts announce ki hain: Assistant BPS-16 1, Computer Operator BPS-16 2 jin mein 1 women quota hai, aur Stenotypist BPS-14 4. Sirf District Tank ke permanent residents eligible hain, umar 18 se 30 saal 1 January 2027 par hai. Apply sirf ETEA par online hai, fee OneLink deposit slip par hai, last date 8 January 2027 hai.
+
 ### Institute of Public Health Lahore Assistant Professor Jobs - 2 Posts
 - Organization: Institute of Public Health IPH Lahore
 - Category: Health
@@ -2113,6 +2183,20 @@
 - Page: https://sarkarijobsdaily.live/job/anjuman-himayat-islam-lahore-9-categories.html
 - Official apply: mailto:info@ahislam.org
 - Summary: Categories at Anjuman Himayat Islam Lahore include Assistant Secretary, Estate Officer, Superintendent, Accounts Assistant, Computer Science Lecturer female, Mathematics Lecturer, Lab Assistant, Chowkidar and Aya female. Only Lahore residents should apply; send your CV to Incharge HR, 119 Multan Road, Lahore or info@ahislam.org, and the last date is 9 January 2027. Seats are not printed.
+
+### BEOE Computer Science Specialist Job Saudi Arabia - 1 Post Permission 4711768
+- Organization: Bureau of Emigration and Overseas Employment BEOE
+- Category: Gulf Jobs
+- Vacancies: 1
+- Qualification: Qualification aur experience official BEOE page par check karein
+- Location: Saudi Arabia, Gulf
+- Scale: Computer Science Specialist, BEOE Permission No. 4711768
+- Posted: 31 December 2026
+- Last date: 2027-01-09
+- Source: BEOE Official Foreign Jobs Page, Permission No. 4711768, live check 31 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/beoe-computer-science-specialist-saudi-1.html
+- Official apply: https://beoe.gov.pk/foreign-jobs/4711768/5256222/1-computer-science-specialist-required-in-saudi-arabia-salary-2000-3000-rial-sar
+- Summary: Bureau of Emigration and Overseas Employment BEOE Permission No. 4711768 ke tehat Saudi Arabia ke liye Computer Science Specialist ki 1 post available hai, salary SAR 2,000 se 3,000 per month hai. Free accommodation, free ticket, free medical, health insurance aur free transport shamil hain. Apply sirf official BEOE permission page aur licensed OEP ke zariye karein, offer expiry 9 January 2027 hai.
 
 ### Pakistan Army DSSC EME Aviation Captain Entry May 2027
 - Organization: Pakistan Army
@@ -2422,6 +2506,76 @@
 - Official apply: https://pnd.balochistan.gov.pk/young-development-professionals
 - Summary: Planning and Development Department Balochistan has opened YDP Intake Drive 2027 for a one year Young Development Professional fellowship. Master degree holders under 35 years of age will work on strategic development projects; seats are not printed on the portal. Submit an updated CV and attested CNIC and educational documents on the official YDP portal; only shortlisted candidates will be called for interview. Intake opened on 29 December 2026 and the last date is 13 January 2027.
 
+### SMEDA Chief Executive Officer Job Islamabad - 1 Post
+- Organization: Small and Medium Enterprises Development Authority SMEDA
+- Category: National Job Portal
+- Vacancies: 1
+- Qualification: Kam az kam 16 saal taleem, Masters ya Bachelors, Business Administration, Management, Marketing, HR, Public Administration, Public Policy, Economics, Engineering, Finance, Accounts, Law, Social Science ya equivalent, HEC recognised
+- Location: Islamabad, Federal
+- Scale: Chief Executive, contract 3 years extendable once, market based pay
+- Posted: 30 December 2026
+- Last date: 2027-01-13
+- Source: National Job Portal Official Listing, PID(I) 5810/26, 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/smeda-chief-executive-officer-1.html
+- Official apply: https://njp.gov.pk/jobs/10868
+- Summary: Ministry of Industries and Production ne SMEDA ke Chief Executive Officer ki 1 contract post announce ki hai, muddat 3 saal hai aur ek dafa mazeed 3 saal tak barh sakti hai. Kam az kam 18 saal relevant experience lazmi hai jis mein 8 saal SME development, development finance, credit guarantees, corporate finance, microfinance, fintech, enterprise development ya business management mein hon, aur CEO ya us se ek darja neeche senior leadership ka tajurba bhi lazmi hai. Umar kam az kam 40 saal hai. Apply sirf National Job Portal par online hai, last date 13 January 2027 hai.
+
+### DHO Kashmore Health Department Sindh Jobs - 149 Posts
+- Organization: District Health Officer Kashmore at Kandhkot
+- Category: Health
+- Vacancies: 149
+- Qualification: Primary ya literate, Driver ke liye Middle aur LTV ya HTV licence, sirf District Kashmore domicile
+- Location: District Kashmore at Kandhkot, Sindh, Sindh
+- Scale: BS-01 to BS-04, temporary
+- Posted: 29 December 2026
+- Last date: 2027-01-13
+- Source: Official Advertisement INF/KRY/5896/26, Dawn 29 Dec 2026, iwork4sindh portal
+- Page: https://sarkarijobsdaily.live/job/dho-kashmore-149.html
+- Official apply: https://www.iwork4sindh.com
+- Summary: Health Department Sindh ke District Health Officer Kashmore at Kandhkot ne 149 posts announce ki hain: Sanitary Worker 37, Chowkidar 31, Naib Qasid 28, Aya Dai 27, Ward Servant 9, Attendant 5, Driver 2, Machine Man 2, Ward Boy 2, Malhi 2, Security Guard 2, OT Attendant 1 aur Cook 1. Scale BS-01 se BS-04 hai, umar 18 se 28 saal hai jis par Sindh Government ki 5 saal relaxation hai, sirf District Kashmore domicile wale apply karein. Application by hand ya by post DHO Office Kashmore at Kandhkot bhejein, advertisement mein publication se 15 din diye gaye hain jis ke mutabiq last date 13 January 2027 banti hai, dair na karein.
+
+### Joint Hospital Awaran Anesthetist General Surgeon Staff Nurse Jobs - 3 Posts
+- Organization: Joint Hospital Awaran
+- Category: Health
+- Vacancies: 3
+- Qualification: Doctors FCPS ya MCPS aur PMDC registration, Staff Nurse General Nursing ya BSc Nursing aur valid registration
+- Location: Awaran, Balochistan, Balochistan
+- Scale: Contract 6 months extendable, lump sum
+- Posted: 30 December 2026
+- Last date: 2027-01-13
+- Source: Official Advertisement PRQ No. 3113/29-12-2026, Daily Jang Quetta 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/joint-hospital-awaran-3.html
+- Official apply: https://www.balochistan.gov.pk
+- Summary: Joint Hospital Awaran ko Anesthetist 1, General Surgeon 1 aur Staff Nurse 1 chahiye hain, contract 6 mahine ka hai aur barh sakta hai. Lump sum package FCPS ke liye zyada se zyada Rs 650,000, MCPS ke liye Rs 450,000 aur Staff Nurse ke liye Rs 120,000 per month advertisement mein hai, 2 se 3 saal tajurba ko tarjeeh hai. Application PDF advertisement mein diye gaye email par bhejein, last date 13 January 2027 hai aur interview 14 January 2027 ko hai.
+
+### Accountant General AJK Accounts Department Jobs - 34 Posts
+- Organization: Accountant General AJK
+- Category: AJK
+- Vacancies: 34
+- Qualification: Middle, Matric ya Intermediate post ke mutabiq, Security Guard ex-service Matric, Driver Matric LTV licence aur 3 saal, Electrician Plumber Matric trade certificate aur 3 saal, first-class State Subject lazmi
+- Location: Muzaffarabad aur AJK districts, district quota, AJK
+- Scale: BPS-01 to BPS-05, regular
+- Posted: 29 December 2026
+- Last date: 2027-01-13
+- Source: Official Advertisement AJK-151N/12/26, Daily Jang Pindi 29 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/accountant-general-ajk-34.html
+- Official apply: https://ajk.gov.pk
+- Summary: Accountant General AJK ke Accounts Department ne regular 34 posts announce ki hain: Security Guard BPS-05 4, Electrician 2, Plumber 1, Driver BPS-05 4, Duplicate Machine Operator BPS-04 1, Daftri Book Binder BPS-02 8, Naib Qasid 10, Chowkidar 2 aur Sweeper 2. District quota hai, sirf first-class State Subject aur local based candidates eligible hain, umar 18 se 40 saal hai. Application by post Deputy Accountant General Administration, AG Office, Admin Block, Sathra Hills, Muzaffarabad ko bhejein, advertisement ke 15 din ke mutabiq last date 13 January 2027 hai.
+
+### BEOE Engineering Draftsman Jobs Jeddah Saudi Arabia - 3 Posts Permission 4713945
+- Organization: Bureau of Emigration and Overseas Employment BEOE
+- Category: Gulf Jobs
+- Vacancies: 3
+- Qualification: Qualification aur experience official BEOE page par check karein
+- Location: Jeddah, Saudi Arabia, Gulf
+- Scale: Engineering Draftsman, BEOE Permission No. 4713945
+- Posted: 31 December 2026
+- Last date: 2027-01-13
+- Source: BEOE Official Foreign Jobs Page, Permission No. 4713945, live check 31 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/beoe-engineering-draftsman-jeddah-3.html
+- Official apply: https://beoe.gov.pk/foreign-jobs/4713945/5258643/3-engineering-draftsmen-required-in-saudi-arabia-salary-2500-rial-sar
+- Summary: Bureau of Emigration and Overseas Employment BEOE Permission No. 4713945 ke tehat Jeddah, Saudi Arabia ke liye Engineering Draftsman ki 3 posts hain, salary SAR 2,500 per month official page par hai. Free accommodation, food ya SAR 450 food allowance, free ticket, free medical, health insurance aur free transport shamil hain. Apply sirf official BEOE permission page aur licensed OEP ke zariye karein, kisi agent ko ghair qanooni paisay na dein, offer expiry 13 January 2027 hai.
+
 ### PKLI Lahore Jobs Clinical and Non-Clinical - 75 Posts
 - Organization: Pakistan Kidney and Liver Institute PKLI and RC Lahore
 - Category: Health
@@ -2562,6 +2716,48 @@
 - Official apply: https://zionbpo.com/online-quran-teaching-jobs-rawalpindi-islamabad/
 - Summary: 65 Quran teachers are required for an online Quran academy in Rawalpindi Satellite Town: Female Quran Teacher 20, Male Quran Teacher 30, Hafiz Hifz Teacher 5 and Qari Tajweed and Qirat 10. Correct Tajweed is mandatory, and candidates should also mention teaching experience at home or in a mosque. Work is from the office, not from home, shifts are day, evening and night, and students are online and mostly from abroad. Email your CV to info@zionbpo.com or apply through the official page; the last date is 15 January 2027. Applying is free; if anyone asks for a fee, treat it as fraud.
 
+### Punjab Daanish Schools Non-Academic Staff Jobs Phoolnagar Sarai Mughal - 60 Posts
+- Organization: Punjab Daanish Schools and Centres of Excellence Authority
+- Category: Education
+- Vacancies: 60
+- Qualification: Post ke mutabiq, Assistant PTI ke liye Physical Education diploma ya certificate, baqi posts ke liye Matric aur Intermediate range advertisement table mein hai
+- Location: Centre of Excellence Boys Phoolnagar aur Sarai Mughal, District Kasur, Punjab
+- Scale: DS-01 to DS-16, contract
+- Posted: 30 December 2026
+- Last date: 2027-01-15
+- Source: Official Advertisement IPL-13709, Daily Dunya Lahore 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/daanish-schools-phoolnagar-sarai-mughal-60.html
+- Official apply: https://daanishschools.punjab.gov.pk/careers
+- Summary: Punjab Daanish Schools ne Phoolnagar aur Sarai Mughal Centres of Excellence ke liye non-academic staff ki 60 contract posts announce ki hain: Assistant PTI 5, Science Lab Assistant 8, Male Nurse 2, Library Attendant 2, Carpenter, Electrician aur Plumber 2, 2, Naib Qasid, Office Boy aur Aya 11, Mali aur Baildar 12, Janitor aur Sweeper 14. Phoolnagar mein 32 aur Sarai Mughal mein 28 posts hain, selected staff Punjab ke kisi bhi Daanish ya COE school mein post ho sakta hai. Dono campuses ke liye alag application CV, 2 photographs, attested certificates, domicile aur CNIC ke sath by post ya by hand bhejein, last date 15 January 2027 hai.
+
+### Suthra Punjab Agency Bhakkar Field Monitoring Officer Walk-in Interview - 21 Posts
+- Organization: Suthra Punjab Agency Bhakkar
+- Category: Punjab
+- Vacancies: 21
+- Qualification: 12 saal taleem ya relevant field diploma, fresh candidates apply kar sakte hain, apni bike aur Android phone lazmi, District Bhakkar domicile lazmi
+- Location: District Bhakkar, interview DC Office Bhakkar, Punjab
+- Scale: Field Monitoring Officer, purely temporary 85 days
+- Posted: 30 December 2026
+- Last date: 2027-01-15
+- Source: Official Advertisement IPL-13756, The Nation 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/suthra-punjab-bhakkar-fmo-21.html
+- Official apply: https://www.punjab.gov.pk
+- Summary: Suthra Punjab Agency Bhakkar ko Field Monitoring Officer ki 21 posts chahiye hain, ye purely temporary 85 din ki posts hain. 12 saal taleem ya relevant diploma, umar 20 se 35 saal, apni bike aur Android phone lazmi hai, sirf District Bhakkar domicile wale male aur female candidates eligible hain. Online apply nahi hai, walk-in interview 15 January 2027 subah 10 baje DC Office Bhakkar mein hai, original CNIC, detailed CV aur attested educational aur experience certificates sath layen.
+
+### University of Turbat Faculty Jobs Professor Associate Assistant Professor BPS-21 BPS-20 BPS-19
+- Organization: University of Turbat
+- Category: Education
+- Vacancies: Multiple
+- Qualification: HEC criteria per grade, Pakistani nationals
+- Location: Turbat, District Kech, Balochistan, Balochistan
+- Scale: Professor BPS-21, Associate Professor BPS-20, Assistant Professor BPS-19
+- Posted: 29 December 2026
+- Last date: 2027-01-15
+- Source: Official Advertisement UOT/25/2026, PID(Q)219/26, 29 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/university-of-turbat-faculty.html
+- Official apply: https://www.uot.edu.pk/careers
+- Summary: University of Turbat ne mukhtalif disciplines mein Professor BPS-21, Associate Professor BPS-20 aur Assistant Professor BPS-19 ki faculty posts announce ki hain, seats advertisement mein print nahi hain. Qualification HEC criteria ke mutabiq hai, umar Professor ke liye zyada se zyada 55, Associate Professor 50 aur Assistant Professor 45 saal hai. Fee Rs 5,000 non-refundable hai. Form official website se download kar ke Registrar HR Section, University of Turbat, M-8 CPEC Road, Turbat ko by post bhejein, last date 15 January 2027 office hours tak hai.
+
 ### Karachi Port Trust KPT Jobs - 14 Posts
 - Organization: Karachi Port Trust KPT
 - Category: Engineering
@@ -2660,6 +2856,20 @@
 - Official apply: https://www.gilgitbaltistanscouts.gov.pk
 - Summary: 300 posts in the Gilgit-Baltistan Scouts 20th Batch: Sepoy GD 240, Sepoy Signal 20, Sanitary Worker 14, Sepoy Driver 10, Sepoy Clerk 6 and the remaining trades. Recruitment is walk-in only, with a separate date for each centre: Thak Das Chilas 24-25 December, Astore Gorikot 28-29 December, Minawar Gilgit 31 December-1 January, Chitral 4 January. Report at the centre at 7 am with original documents.
 
+### Divisional Public School Burewala Principal Job - 1 Post
+- Organization: Divisional Public School Burewala
+- Category: Education
+- Vacancies: 1
+- Qualification: MA, MSc ya equivalent, kam az kam 3 first divisions, koi third division nahi
+- Location: Burewala, District Vehari, Punjab
+- Scale: Principal, contract initial 1 year extendable
+- Posted: 30 December 2026
+- Last date: 2027-01-19
+- Source: Official Advertisement, Daily Jang Lahore 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/dps-burewala-principal-1.html
+- Official apply: https://www.punjab.gov.pk
+- Summary: Divisional Public School Burewala ko Principal chahiye, 1 post hai, contract pehle 1 saal ka hai aur barh sakta hai. MA ya MSc ke sath kam az kam 3 first divisions aur kisi renowned school mein Principal ya Head ke tor par kam az kam 7 saal teaching ya administrative experience lazmi hai, umar 45 se 60 saal hai. Salary package Rs 200,000 per month negotiable advertisement mein hai. Application, CV, attested credentials, CNIC aur recent photograph Office of Deputy Commissioner Vehari, Chairman Board of Governors DPS Burewala ko bhejein, last date 19 January 2027 hai.
+
 ### University of Sargodha Teaching Staff - 5 Posts
 - Organization: University of Sargodha
 - Category: Education
@@ -2701,6 +2911,34 @@
 - Page: https://sarkarijobsdaily.live/job/hbl-trade-trainee.html
 - Official apply: https://hdcs.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_13009/job/31931/
 - Summary: The HBL Trade Trainee 6 month programme is for Karachi, Lahore, Sialkot and Faisalabad. Fresh graduates should apply through the official HBL portal; the last date is 20 January 2027. Check the seats in the official listing.
+
+### BEOE Heavy Driver Jobs Bahrain - 5 Posts Permission 4720290
+- Organization: Bureau of Emigration and Overseas Employment BEOE
+- Category: Gulf Jobs
+- Vacancies: 5
+- Qualification: Qualification aur experience official BEOE page par check karein
+- Location: Bahrain, Gulf
+- Scale: Heavy Driver, BEOE Permission No. 4720290
+- Posted: 31 December 2026
+- Last date: 2027-01-20
+- Source: BEOE Official Foreign Jobs Page, Permission No. 4720290, live check 31 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/beoe-heavy-driver-bahrain-5.html
+- Official apply: https://beoe.gov.pk/index.php/foreign-jobs/4720290/5265561/5-heavy-drivers-required-in-bahrain-salary-130-150-dinar-bhd
+- Summary: Bureau of Emigration and Overseas Employment BEOE Permission No. 4720290 ke tehat Bahrain ke liye Heavy Driver ki 5 posts available hain, salary BHD 130 se 150 per month hai. Free accommodation, food, ticket, medical aur transport shamil hain. Apply sirf official BEOE permission page aur licensed OEP ke zariye karein, offer expiry 20 January 2027 hai.
+
+### LUMHS Jamshoro Professor Associate Professor Histopathology Jobs BPS-21 BPS-20
+- Organization: Liaquat University of Medical and Health Sciences Jamshoro
+- Category: Health
+- Vacancies: Multiple
+- Qualification: Qualification aur criteria official LUMHS website par check karein, sirf Sindh domicile
+- Location: Jamshoro, Sindh, Sindh
+- Scale: Professor BPS-21, Associate Professor BPS-20, regular
+- Posted: 24 December 2026
+- Last date: 2027-01-21
+- Source: Official Advertisement, Daily Jang Karachi 24 Dec 2026, LUMHS official website
+- Page: https://sarkarijobsdaily.live/job/lumhs-jamshoro-histopathology.html
+- Official apply: https://www.lumhs.edu.pk
+- Summary: Liaquat University of Medical and Health Sciences Jamshoro ne Faculty of Basic Medical Sciences ke liye Professor Histopathology BPS-21 aur Associate Professor Histopathology BPS-20 ki regular posts announce ki hain. Seats advertisement mein print nahi hain, sirf Sindh domicile wale eligible hain. Prescribed form par application Registrar LUMHS Jamshoro ko bhejein, last date 21 January 2027 hai.
 
 ### Ghazi University Non-Teaching Jobs - 34 Posts
 - Organization: Ghazi University Dera Ghazi Khan
@@ -2744,6 +2982,20 @@
 - Official apply: https://www.cda.gov.pk
 - Summary: There are 180 contract posts in the Capital Development Authority new Design, Engineering and Delivery Unit DEDU: Executive Office 2, Project Management 52, Planning and Design 32, Engineering and Technical 36, Services 26 and Support Departments 32. Pay from PPS-07 to PPS-12 of Rs 244,530 to Rs 1,207,500 per month is given in the advertisement. Apply online only on the CDA official website, with a separate application for each post. The advertisement gives the last date as 28 days from publication, counted as 24 January 2027; confirm the exact date on the portal.
 
+### Directorate General Mineral Resources AJK Jobs Stenographer Junior Clerk - 8 Posts
+- Organization: Directorate General Mineral Resources AJK
+- Category: AJK
+- Vacancies: 8
+- Qualification: Stenographer Intermediate 2nd division shorthand typing 80/40 English ya 75/40 Urdu, Junior Clerk Bachelor computer diploma typing 25 wpm, Draftsman 3 saal diploma aur 2 saal tajurba, Field Inspector Matric Mining Geology certificate aur 1 saal tajurba
+- Location: Muzaffarabad, AJK, AJK
+- Scale: Stenographer BPS-14, Junior Clerk BPS-11, Draftsman BPS-10, Field Inspector BPS-08, temporary
+- Posted: 29 December 2026
+- Last date: 2027-01-25
+- Source: Official Advertisement AJK-149N/12/26, Daily Nawa-i-Waqt 29 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/dg-mineral-resources-ajk-8.html
+- Official apply: https://ajk.gov.pk
+- Summary: Directorate General Mineral Resources AJK ne temporary 8 posts announce ki hain: Stenographer BPS-14 2, Junior Clerk BPS-11 2, Draftsman BPS-10 1 aur Field Inspector BPS-08 3. Open merit hai, umar 18 se 40 saal hai. Application by post ya by hand DG Mineral Resources, Block C, District Complex, Muzaffarabad ko bhejein, last date 25 January 2027 advertisement mein print hai.
+
 ### Quaid-i-Azam University Vice-Chancellor Job - 1 Post
 - Organization: Ministry of Federal Education and Professional Training, Quaid-i-Azam University QAU Islamabad
 - Category: Education
@@ -2758,6 +3010,20 @@
 - Official apply: https://careers.hec.gov.pk
 - Summary: There is 1 Vice-Chancellor post at Quaid-i-Azam University Islamabad, with a tenure of 4 years. A PhD with at least 15 years of experience including 5 years of leadership and administrative experience is mandatory, and age must not exceed 65 years on the last date. Apply online only on the HEC careers portal, a Statement of Intent of up to 1,000 words is also required, and the last date is 27 January 2027.
 
+### Aga Khan University Chair Department of Anaesthesiology Job Karachi - 1 Post
+- Organization: Aga Khan University Karachi
+- Category: Private Hospital
+- Vacancies: 1
+- Qualification: Senior academic aur clinical leadership, anaesthesia faculty leadership experience, tafseel official detail page par hai
+- Location: Karachi, Sindh
+- Scale: Chair, Department of Anaesthesiology, Medical College
+- Posted: 31 December 2026
+- Last date: 2027-01-27
+- Source: Aga Khan University Official Vacancies Portal, live check 31 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/aku-chair-anaesthesiology-karachi-1.html
+- Official apply: https://www.aku.edu/vacancies/pages/job-detail.aspx?JobID=10290&Title=Chair,%20Department%20of%20Anaesthesiology
+- Summary: Aga Khan University Karachi ke Medical College mein Department of Anaesthesiology ke Chair ki 1 post hai. Ye senior academic aur clinical leadership role hai, exact eligibility official job detail page par di gayi hai. Apply sirf Aga Khan University official vacancies portal se online hai, last date 27 January 2027 hai.
+
 ### Ghazi University Dera Ghazi Khan Faculty Jobs - 81 Posts
 - Organization: Ghazi University Dera Ghazi Khan
 - Category: Education
@@ -2771,6 +3037,20 @@
 - Page: https://sarkarijobsdaily.live/job/ghazi-university-faculty-81.html
 - Official apply: https://www.gudgk.edu.pk/jobs
 - Summary: 81 faculty posts at Ghazi University: Professor BS-21, Associate Professor BS-20, Assistant Professor BS-19 and Lecturer CS/IT BS-18. Obtain the form from the university website and send it by registered post or courier to the Registrar Office, not by hand. The last date is 29 January 2027. Advertisement IPL-13491.
+
+### LUMHS Jamshoro Faculty Jobs Psychiatry Biochemistry BPS-19 BPS-20
+- Organization: Liaquat University of Medical and Health Sciences Jamshoro
+- Category: Health
+- Vacancies: Multiple
+- Qualification: Qualification aur criteria official LUMHS website par check karein, sirf Sindh domicile
+- Location: Jamshoro, Sindh, Sindh
+- Scale: Assistant Professor BPS-19, Senior Registrar BPS-19, Associate Professor BPS-20, regular
+- Posted: 29 December 2026
+- Last date: 2027-01-29
+- Source: Official Advertisement, Daily Jang Karachi 29 Dec 2026, LUMHS official website
+- Page: https://sarkarijobsdaily.live/job/lumhs-jamshoro-psychiatry-biochemistry.html
+- Official apply: https://www.lumhs.edu.pk
+- Summary: Liaquat University of Medical and Health Sciences Jamshoro ne regular faculty posts announce ki hain: Assistant Professor Psychiatry BPS-19, Senior Registrar Psychiatry BPS-19 aur Associate Professor Biochemistry BPS-20. Seats advertisement mein print nahi hain, sirf Sindh domicile wale eligible hain, qualification criteria official website par diye gaye hain. Processing fee Rs 2,500 per post non-refundable hai. Prescribed form par application Registrar LUMHS Jamshoro ko bhejein, last date 29 January 2027 hai.
 
 ### Pakistan Army 39th TCC Registration
 - Organization: Pakistan Army
@@ -2870,6 +3150,20 @@
 - Official apply: https://talent.thecityschool.edu.pk/jobs/9Es0pJ-teacher-pre-junior?m=20070
 - Summary: The City School Karachi requires an experienced teacher for Pre Junior children, 1 post. A Bachelor in Education or related degree and at least 3 years of relevant teaching experience are mandatory. Apply online only on The City School official talent portal; the last date is 31 January 2027.
 
+### KP Wildlife Merged Areas Forestry Project Jobs Social Organizer Sub Engineer - 4 Posts
+- Organization: KP Wildlife Department
+- Category: Engineering
+- Vacancies: 4
+- Qualification: Social Organizer graduate, Forestry, Botany, Zoology, Sociology ya Social Work ko tarjeeh, Sub Engineer 2nd class DAE aur AutoCAD, sirf male, KP merged districts domicile
+- Location: North Waziristan, South Waziristan Lower, Kurram aur merged districts, KPK
+- Scale: Social Organizer BPS-16, Sub Engineer BPS-12, project contract June 2028 tak
+- Posted: 25 December 2026
+- Last date: 2027-01-31
+- Source: Official Advertisement INF(P)5988/26, 25 Dec 2026, ETEA
+- Page: https://sarkarijobsdaily.live/job/kp-wildlife-merged-areas-4.html
+- Official apply: https://www.etea.edu.pk
+- Summary: KP Wildlife Department ke Merged Areas Forestry Project mein 4 posts hain: Social Organizer BPS-16 ki 3 posts North Waziristan, South Waziristan Lower aur Kurram ke liye, aur Sub Engineer BPS-12 ki 1 post merged districts ke liye. Sirf male candidates, umar 18 se 30 saal, project contract June 2028 tak hai. Apply sirf ETEA par online hai, pehle profile aur NADRA E-Sahulat se CNIC verification lazmi hai, form 1 January 2027 se khulega aur last date 31 January 2027 hai.
+
 ### ANF Balochistan Special Public Prosecutor Job - 1 Post
 - Organization: Regional Directorate Anti Narcotics Force ANF Balochistan
 - Category: Judiciary
@@ -2897,6 +3191,20 @@
 - Page: https://sarkarijobsdaily.live/job/bzu-multan-lecturer-18.html
 - Official apply: https://bzu.edu.pk/news.php?newsID=1540
 - Summary: In Bahauddin Zakariya University Multan Advertisement 10/2026, there are 18 posts in total, 16 Lecturer BS-18 posts and 2 Business Incubation Centre Manager and Business Development Officer posts. Apply online through the BZU job portal and also send the hard copy; the last date is 15 February 2027 at 4 pm.
+
+### University of Balochistan Quetta Faculty Jobs Professor Associate Assistant Professor
+- Organization: University of Balochistan Quetta
+- Category: Education
+- Vacancies: Multiple
+- Qualification: HEC BPS criteria per grade
+- Location: Main Campus Quetta, Balochistan, Balochistan
+- Scale: Professor BPS-21, Associate Professor BPS-20, Assistant Professor BPS-19
+- Posted: 30 December 2026
+- Last date: 2027-02-15
+- Source: Official Advertisement PID(Q)226/26, Daily Jang Quetta 30 Dec 2026
+- Page: https://sarkarijobsdaily.live/job/university-of-balochistan-faculty.html
+- Official apply: https://www.uob.edu.pk
+- Summary: University of Balochistan Quetta ne Main Campus ke liye Professor BPS-21, Associate Professor BPS-20 aur Assistant Professor BPS-19 ki faculty posts 70 discipline listings mein announce ki hain, har discipline ki seats advertisement mein print nahi hain. Qualification HEC criteria ke mutabiq hai, umar teeno grades ke liye zyada se zyada 55 saal hai, fee Rs 5,000 non-refundable hai. Form official website se download kar ke Establishment Section, Admin Block, University of Balochistan Quetta ko by hand ya by post bhejein, last date 15 February 2027 hai.
 
 ### Rapiox Remote Junior QA and Software Engineering Intern
 - Organization: Rapiox
