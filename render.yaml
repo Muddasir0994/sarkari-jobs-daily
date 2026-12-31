@@ -78,3 +78,85 @@ services:
       - type: redirect
         source: /distribution/*
         destination: /404.html
+      # Kharab screenshots removed 2026-12-31, CDN cache bypass
+      - type: redirect
+        source: /assets/screenshots/ajkpsc-ad-03-2026-11-posts.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/allied-bank-trainee-officers-gb.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/meezan-manager-complaints.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/navy-sailor-a2026.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/opf-girls-college-15.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/punjab-development-program-pmu-9.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/sindh-police-security-unit-9.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/adabistan-soophia-lahore-teachers.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/alfalah-branch-manager.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/basip-34-posts.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/cdc-punjab-nts-359.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/etea-levies-torghar.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/fbr-customs-balochistan-57.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/iom-community-mobilization-consultant.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/kfueit-islamic-studies-visiting-lecturer.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/nfa-islamabad-13-posts.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/oec-bahrain-shipyard-16-posts.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/oec-block-mason-riyadh-saudi-arabia.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/oec-warehouse-worker-uae.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/planning-projects-wing-4.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/qims-quetta-11.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/rescue-1122-security.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/ubl-branch-manager.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/ubl-it-data-roles.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/ubl-senior-relationship-manager.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/screenshots/wasa-lahore-12.jpg
+        destination: /404.html
+      - type: redirect
+        source: /assets/ads/asf-public-school-college-karachi-teachers.png
+        destination: /404.html
