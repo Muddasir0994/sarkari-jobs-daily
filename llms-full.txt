@@ -4,8 +4,8 @@
 ## Citation facts (updated 02 January 2027)
 - Active listings: 200, total posts: 11503+, categories: 27
 - By province: Federal 44, Punjab 71, Sindh 40, KPK 19, Balochistan 13, AJK 4, Gulf 6
-- By category: AJK 4, Army 6, Balochistan 2, Bank Jobs 18, Education 28, Engineering 7, FPSC 3, Gilgit-Baltistan 1, Gulf Jobs 8, Health 30, IT/Software 5, Internships 3, Islamic Jobs 3, Judiciary 4, KPK 6, NGO 3, National Job Portal 15, Private Hospital 3, Private Jobs 2, Private Teaching 9, Punjab 12, Punjab Police 7, Railways 2, Remote Jobs 1, Sales 3, Sindh 11, WAPDA 4
-- Closing within 7 days: 80 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), PSEB Assistant Manager Training Digital IC Design - 5 Posts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03)
+- By category: AJK 4, Army 6, Balochistan 2, Bank Jobs 18, Education 28, Engineering 7, FPSC 3, Gilgit-Baltistan 1, Gulf Jobs 8, Health 30, IT/Software 5, Internships 3, Islamic Jobs 3, Judiciary 4, KPK 6, NGO 3, National Job Portal 14, Private Hospital 3, Private Jobs 2, Private Teaching 9, Punjab 12, Punjab Police 7, Railways 2, Remote Jobs 1, Sales 3, Sindh 12, WAPDA 4
+- Closing within 7 days: 79 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), PSEB Assistant Manager Training Digital IC Design - 5 Posts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03)
 - Verification: every job is checked on the organization official website, official advertisement shown on the job page, source and last verified date on each page. Policy: https://sarkarijobsdaily.live/job-verification-policy.html
 - How to cite: Sarkari Jobs Daily, job title, last date, https://sarkarijobsdaily.live/job/<slug>.html, accessed date. Always give the official apply link for applications.
 
@@ -1210,17 +1210,17 @@
 
 ### Sindh Wildlife Department - 194 Posts
 - Organization: Sindh Wildlife Department
-- Category: National Job Portal
+- Category: Sindh
 - Vacancies: 194
-- Qualification: Primary to Bachelor
-- Location: Jamshoro, Sindh
-- Scale: BPS-01 to 15
+- Qualification: Primary to Matric, post-wise
+- Location: Multiple districts, Sindh, Sindh
+- Scale: BPS-01 to BPS-04
 - Posted: 19 December 2026
 - Last date: 2027-01-07
-- Source: Dawn 18 Dec
+- Source: Official Advertisement INF-KRY No. 5667/26, Dawn 18 December 2026
 - Page: https://sarkarijobsdaily.live/job/sindh-wildlife-194.html
-- Official apply: https://sindh.gov.pk
-- Summary: 194 posts in Sindh Wildlife Department, Jamshoro.
+- Official apply: https://www.sindh.gov.pk/jobs
+- Summary: 194 BPS-01 to BPS-04 posts in Sindh Wildlife Department: Patrolling Guard 159, Driver or Jeep Driver 18, Naib Qasid 14, Mali or Coolie 2 and Sanitary Worker 1. Sindh domicile and PRC holders with Primary to Matric qualification, post-wise, can apply on the printed paper form to the divisional office named in the advertisement so it is received by 7 January 2027. This is not an online application round.
 
 ### Ignite Assistant Manager Internal Audit Job - 1 Post
 - Organization: Ignite National Technology Fund, Ministry of IT and Telecom
@@ -1235,20 +1235,6 @@
 - Page: https://sarkarijobsdaily.live/job/ignite-assistant-manager-internal-audit.html
 - Official apply: https://njp.gov.pk/jobs/10844
 - Summary: 1 Assistant Manager Internal Audit post at Ignite National Technology Fund, advertisement PID(I)5584/26. Apply only through National Job Portal listing 10844 by 7 January 2027; applications through any other method will not be accepted. CIA is preferred.
-
-### Punjab Socio-Economic Registry PSER Jobs - 4 Posts
-- Organization: Punjab Socio-Economic Registry, Planning and Development Board Punjab
-- Category: Punjab
-- Vacancies: 4
-- Qualification: Detailed JD on the Punjab Job Portal
-- Location: Lahore, Punjab
-- Scale: PPS-02 to PPS-8
-- Posted: 20 December 2026
-- Last date: 2027-01-07
-- Source: Official Advertisement IPL-13432
-- Page: https://sarkarijobsdaily.live/job/pser-punjab-4-posts.html
-- Official apply: https://jobs.punjab.gov.pk
-- Summary: 4 project contract posts at PSER Lahore: Manager Communication PPS-8, Accounts Officer PPS-7, Office Assistant PPS-04, Driver PPS-02. Apply through the Punjab Job Portal by 7 January 2027; hard copies are also mandatory as per the advertisement. Advertisement IPL-13432.
 
 ### Allama Iqbal Open University AIOU IT Jobs Islamabad - 4 Posts
 - Organization: Allama Iqbal Open University AIOU Islamabad
@@ -1436,7 +1422,7 @@
 - Organization: District and Sessions Judge Tank
 - Category: Judiciary
 - Vacancies: 7
-- Qualification: Bachelor for Assistant, MSc CS, BIT or BCS for Computer Operator, Intermediate for Stenotypist, English shorthand 50 wpm and typing 35 wpm, District Tank permanent resident only
+- Qualification: Bachelor for Assistant, MSc Computer Science, BIT or BCS for Computer Operator, Intermediate for Stenotypist with English shorthand 50 wpm, English typing 35 wpm and Urdu typing 30 wpm, District Tank permanent resident only
 - Location: District Tank, Khyber Pakhtunkhwa, KPK
 - Scale: Assistant BPS-16, Computer Operator BPS-16, Stenotypist BPS-14
 - Posted: 8 December 2026
@@ -1444,7 +1430,7 @@
 - Source: Official Advertisement INF(P)5764/2026, ETEA Project 911
 - Page: https://sarkarijobsdaily.live/job/district-sessions-judge-tank-7.html
 - Official apply: https://www.etea.edu.pk
-- Summary: The District and Sessions Judge Tank has announced 7 posts through ETEA Project 911: Assistant BPS-16 1, Computer Operator BPS-16 2 including 1 women quota, and Stenotypist BPS-14 4. Only permanent residents of District Tank are eligible, age 18 to 30 years as on 1 January 2027. Apply online only through ETEA, the fee is on the OneLink deposit slip, last date 8 January 2027.
+- Summary: The District and Sessions Judge Tank has announced 7 posts through ETEA Project 911: Assistant BPS-16 1, Computer Operator BPS-16 2 including 1 women quota, and Stenotypist BPS-14 4. Only permanent residents of District Tank are eligible, age 18 to 30 years as on 1 January 2027. Apply online only through ETEA after CNIC verification, pay the fee on the OneLink deposit slip, last date 8 January 2027.
 
 ### Institute of Public Health Lahore Assistant Professor Jobs - 2 Posts
 - Organization: Institute of Public Health IPH Lahore
@@ -1627,6 +1613,20 @@
 - Page: https://sarkarijobsdaily.live/job/lesco-adb-consultants-3.html
 - Official apply: https://www.lesco.gov.pk
 - Summary: Consultant posts for the LESCO ADB-financed Power Distribution Strengthening Project: Power Distribution Systems Expert 2 and Environment and Social Safeguard Expert 1. Apply only through the ADB Consultant Management System cms.adb.org by 11 January 2027; applications by post or email are not accepted. Advertisement PID(L)1572/26.
+
+### Punjab Socio-Economic Registry PSER Jobs - 4 Posts
+- Organization: Punjab Socio-Economic Registry, Planning and Development Board Punjab
+- Category: Punjab
+- Vacancies: 4
+- Qualification: Detailed JD on the Punjab Job Portal
+- Location: Lahore, Punjab
+- Scale: PPS-02 to PPS-8
+- Posted: 20 December 2026
+- Last date: 2027-01-11
+- Source: Official Advertisement IPL-13432 and Corrigendum IPL-13758
+- Page: https://sarkarijobsdaily.live/job/pser-punjab-4-posts.html
+- Official apply: https://jobs.punjab.gov.pk
+- Summary: 4 project contract posts at Punjab Socio-Economic Registry PSER Lahore: Manager Communication PPS-8, Accounts Officer PPS-7, Office Assistant PPS-04 and Driver PPS-02, one post each. Detailed job descriptions are on the Punjab Job Portal. Apply online through the Punjab Job Portal and submit mandatory hard copies by 11 January 2027 at 5 pm under corrigendum IPL-13758 to advertisement IPL-13432.
 
 ### Information Technology University ITU Lahore Jobs - 38 Posts
 - Organization: Information Technology University ITU Lahore
