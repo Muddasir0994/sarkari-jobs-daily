@@ -87,3 +87,5 @@ btn.style.display=visible.length>shown?'':'none';btn.textContent='Show More Jobs
 btn.addEventListener('click',function(){shown+=30;[...grid.querySelectorAll('.paged-out')].forEach(c=>c.style.display='');apply()});
 var origFilter=window.filter;document.addEventListener('input',function(e){if(['q','fCat','fCity','fProv','fEdu','fScale','fSoon','fSaved','sort'].includes(e.target.id)){shown=LIMIT;setTimeout(apply,0)}});
 apply();})();
+// WhatsApp share buttons (no external links in markup, SEO fix 2027-01-02)
+document.addEventListener('click',e=>{let b=e.target.closest('[data-wa-share]');if(!b)return;let t=b.dataset.waShare+' | Sarkari Jobs Daily\n'+b.dataset.waUrl;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank','noopener')});
