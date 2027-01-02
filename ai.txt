@@ -1,8 +1,8 @@
 # Sarkari Jobs Daily AI crawler info
 Site: https://sarkarijobsdaily.live/
 Purpose: Latest government, bank and private jobs in Pakistan with official apply links and last dates.
-Updated: 2027-01-01
-Active listings: 202
+Updated: 2027-01-02
+Active listings: 196
 Launched: 2026-12-19
 Founder and editor: M Muddasir Hameed
 Pricing: Free for job seekers, no fee charged by Sarkari Jobs Daily
@@ -10,8 +10,8 @@ About: https://sarkarijobsdaily.live/about.html
 Full index: https://sarkarijobsdaily.live/llms-full.txt
 Sitemap: https://sarkarijobsdaily.live/sitemap.xml
 Contact: https://sarkarijobsdaily.live/contact.html
-Provinces: Federal 48, Punjab 79, Sindh 35, KPK 17, Balochistan 12, AJK 4, Gulf 4
-Closing within 7 days: 98
+Provinces: Federal 44, Punjab 71, Sindh 37, KPK 19, Balochistan 12, AJK 4, Gulf 6
+Closing within 7 days: 80
 Verification policy: https://sarkarijobsdaily.live/job-verification-policy.html
 Editorial policy: https://sarkarijobsdaily.live/editorial-policy.html
 Note: Independent information portal, not a government website. Always cite official apply link for applications.
