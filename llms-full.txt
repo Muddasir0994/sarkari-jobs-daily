@@ -1,11 +1,11 @@
 # Sarkari Jobs Daily
-> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 196 active listings, 11452+ posts, 27 categories, updated 02 January 2027.
+> Latest government, private and bank jobs in Pakistan 2026-2027 with official apply links, last dates, results, roll number slips. Independent information portal, not a government website. Launched 19 December 2026. Founder/editor: M Muddasir Hameed. Free service, no fee for job seekers. About: https://sarkarijobsdaily.live/about.html. 196 active listings, 11451+ posts, 27 categories, updated 02 January 2027.
 
 ## Citation facts (updated 02 January 2027)
-- Active listings: 196, total posts: 11452+, categories: 27
+- Active listings: 196, total posts: 11451+, categories: 27
 - By province: Federal 44, Punjab 71, Sindh 37, KPK 19, Balochistan 12, AJK 4, Gulf 6
 - By category: AJK 4, Army 6, Balochistan 1, Bank Jobs 18, Education 28, Engineering 7, FPSC 3, Gilgit-Baltistan 1, Gulf Jobs 8, Health 30, IT/Software 5, Internships 3, Islamic Jobs 3, Judiciary 4, KPK 6, NGO 3, National Job Portal 15, Private Hospital 3, Private Jobs 2, Private Teaching 9, Punjab 12, Punjab Police 7, Railways 2, Remote Jobs 1, Sales 3, Sindh 8, WAPDA 4
-- Closing within 7 days: 80 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03), PSEB Assistant Manager Training IC Design - 6 Posts (last date 2027-01-03)
+- Closing within 7 days: 80 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), PSEB Assistant Manager Training Digital IC Design - 5 Posts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03)
 - Verification: every job is checked on the organization official website, official advertisement shown on the job page, source and last verified date on each page. Policy: https://sarkarijobsdaily.live/job-verification-policy.html
 - How to cite: Sarkari Jobs Daily, job title, last date, https://sarkarijobsdaily.live/job/<slug>.html, accessed date. Always give the official apply link for applications.
 
@@ -404,6 +404,20 @@
 - Official apply: https://apply.workable.com/pakistan-single-window/
 - Summary: 4 posts are open at Pakistan Single Window (PSW) Karachi: Chief Enterprise Data Officer, Senior Manager Data Governance, Software Support Engineer L2 and Executive Learning and Development. The official Workable listings have been verified live, eligibility for each post is given below, and applicants should apply soon as no closing date is given in the listing.
 
+### PSEB Assistant Manager Training Digital IC Design - 5 Posts
+- Organization: Pakistan Software Export Board
+- Category: IT/Software
+- Vacancies: 5
+- Qualification: BS or MS in Electrical Engineering, Computer Engineering or relevant field. PEC registration desirable
+- Location: NED Karachi, UET Lahore and NUST Islamabad, Federal
+- Scale: PPS-07, contract
+- Posted: 17 December 2026
+- Last date: 2027-01-02
+- Source: National Job Portal Official listing 10821
+- Page: https://sarkarijobsdaily.live/job/pseb-ic-design-6.html
+- Official apply: https://njp.gov.pk/jobs/10821
+- Summary: 5 contract posts of Assistant Manager Training, Digital IC Design and Verification, PPS-07: NED Karachi 2, UET Lahore 2 and NUST Islamabad 1. BS or MS candidates age 25 to 35 with more than 1 year relevant experience can apply online through National Job Portal by 2 January 2027.
+
 ### Mohtasib Balochistan Computer Operator and Clerk - 6 Posts
 - Organization: Provincial Ombudsman Balochistan
 - Category: IT/Software
@@ -487,20 +501,6 @@
 - Page: https://sarkarijobsdaily.live/job/kp-police-constable.html
 - Official apply: https://etea.edu.pk
 - Summary: KP Police Constable BPS-07 recruitment through ETEA for Matric pass male and female candidates with domicile of their own district in Khyber Pakhtunkhwa including merged districts. Apply online at etea.edu.pk from 12 December 2026 to 3 January 2027. Age 18 to 25 years, merged districts 18 to 30 years, no age relaxation. Total posts and fee amount are not mentioned in the official advertisement.
-
-### PSEB Assistant Manager Training IC Design - 6 Posts
-- Organization: Pakistan Software Export Board
-- Category: IT/Software
-- Vacancies: 6
-- Qualification: MS Electrical/Computer Engineering
-- Location: Pakistan, Federal
-- Scale: PPS-07
-- Posted: 19 December 2026
-- Last date: 2027-01-03
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/pseb-ic-design-6.html
-- Official apply: https://njp.gov.pk
-- Summary: Analog, Mixed-Signal and Digital IC Design training roles Islamabad Lahore Karachi.
 
 ### Ombudsman Balochistan Secretariat - 4 Posts
 - Organization: Provincial Ombudsman Balochistan
