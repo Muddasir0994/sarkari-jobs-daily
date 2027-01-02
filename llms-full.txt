@@ -5,7 +5,7 @@
 - Active listings: 196, total posts: 11452+, categories: 27
 - By province: Federal 44, Punjab 71, Sindh 37, KPK 19, Balochistan 12, AJK 4, Gulf 6
 - By category: AJK 4, Army 6, Balochistan 1, Bank Jobs 18, Education 28, Engineering 7, FPSC 3, Gilgit-Baltistan 1, Gulf Jobs 8, Health 30, IT/Software 5, Internships 3, Islamic Jobs 3, Judiciary 4, KPK 5, NGO 3, National Job Portal 15, Private Hospital 3, Private Jobs 2, Private Teaching 9, Punjab 12, Punjab Police 8, Railways 2, Remote Jobs 1, Sales 3, Sindh 8, WAPDA 4
-- Closing within 7 days: 80 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), Pakistan Railways Senior Manager Contracts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03)
+- Closing within 7 days: 80 jobs. Nearest: SMBBIT Karachi Jobs - 13 Posts (last date 2027-01-02), FPSC Project Staff QA Manager and Procurement Officer PPS-8 - 2 Posts (last date 2027-01-02), Pakistan Single Window PSW Karachi - 4 Posts (last date 2027-01-02), Mohtasib Balochistan Computer Operator and Clerk - 6 Posts (last date 2027-01-02), MTI Nowshera IT Assistant Managers (last date 2027-01-02), Municipal Committee Sanghar Sanitary Workers - 77 Posts (last date 2027-01-02), Punjab Counter Narcotics Force CNF Jobs - 35 Posts (last date 2027-01-02), PSEB Manager Audit, Training and Design Support - 6 Posts (last date 2027-01-02), KP Police Constable BPS-07 via ETEA (last date 2027-01-03), PSEB Assistant Manager Training IC Design - 6 Posts (last date 2027-01-03)
 - Verification: every job is checked on the organization official website, official advertisement shown on the job page, source and last verified date on each page. Policy: https://sarkarijobsdaily.live/job-verification-policy.html
 - How to cite: Sarkari Jobs Daily, job title, last date, https://sarkarijobsdaily.live/job/<slug>.html, accessed date. Always give the official apply link for applications.
 
@@ -404,20 +404,6 @@
 - Official apply: https://apply.workable.com/pakistan-single-window/
 - Summary: 4 posts are open at Pakistan Single Window (PSW) Karachi: Chief Enterprise Data Officer, Senior Manager Data Governance, Software Support Engineer L2 and Executive Learning and Development. The official Workable listings have been verified live, eligibility for each post is given below, and applicants should apply soon as no closing date is given in the listing.
 
-### Pakistan Railways Senior Manager Contracts
-- Organization: Ministry of Railways
-- Category: Railways
-- Vacancies: 1
-- Qualification: Masters, contracts experience
-- Location: Pakistan, Federal
-- Scale: MP-III
-- Posted: 19 December 2026
-- Last date: 2027-01-02
-- Source: Official Portal
-- Page: https://sarkarijobsdaily.live/job/pakistan-railways-senior-manager.html
-- Official apply: https://njp.gov.pk
-- Summary: Senior Manager Contracts MP-III via National Job Portal.
-
 ### Mohtasib Balochistan Computer Operator and Clerk - 6 Posts
 - Organization: Provincial Ombudsman Balochistan
 - Category: IT/Software
@@ -641,6 +627,20 @@
 - Page: https://sarkarijobsdaily.live/job/pesco-managers.html
 - Official apply: https://pesco.gov.pk
 - Summary: Manager Internal Audit, Deputy Manager Legal posts.
+
+### Pakistan Railways Senior Manager Contracts
+- Organization: Ministry of Railways
+- Category: Railways
+- Vacancies: 1
+- Qualification: PhD with 3 years or Masters, LLM with 5 years land and real estate contracts experience
+- Location: Anywhere in Pakistan, preferably Lahore, Federal
+- Scale: MP-III
+- Posted: 21 December 2026
+- Last date: 2027-01-04
+- Source: National Job Portal listing 10843, posted 21 December 2026
+- Page: https://sarkarijobsdaily.live/job/pakistan-railways-senior-manager.html
+- Official apply: https://njp.gov.pk/jobs/10843
+- Summary: Senior Manager Contracts MP-III, 1 post, maximum age 62, posting anywhere in Pakistan preferably Lahore. Apply on NJP listing 10843 by 4 January 2027.
 
 ### PESCO Deputy Manager Legal - 2 Posts
 - Organization: Peshawar Electric Supply Company
